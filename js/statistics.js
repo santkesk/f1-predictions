@@ -142,42 +142,116 @@
     }));
     sortTables();
   }
-  function renderArchive(model){
-    const {seasons,players}=model;
-    const year=document.querySelector('#filter-year'),player=document.querySelector('#filter-player'),category=document.querySelector('#filter-category'),question=document.querySelector('#filter-question');
-    const addOptions=(select,values)=>values.forEach(value=>select.append(new Option(value,value)));
-    addOptions(year,seasons.map(s=>s.year));addOptions(player,players.map(p=>p.name));addOptions(category,[...new Set(seasons.flatMap(s=>s.categories.map(c=>c.name)))]);
-    const seasonNodes=seasons.map(s=>{
-      const groups=s.categories.map(c=>el('details',{class:'archive-category','data-category':c.name,'data-questions':JSON.stringify(c.questions)},el('summary',{},c.name),
-        el('div',{class:'table-wrap',role:'region',tabindex:'0','aria-label':`${c.name} – taulukot`},c.blocks.map(b=>b.table?makeTable(b.table.columns,b.table.rows,{class:b.table.type==='answers'?'answer-table':'correct-table','aria-label':b.table.label,caption:b.table.caption},(_,i)=>b.table.type==='answers'&&i===b.table.columns.length-1?{class:'points'}:{}):el('p',{},b.note)))));
-      const totals=s.archiveTotals||s.standings.map(r=>({player:r.player,points:r.points}));
-      return el('details',{class:'results-section archive-season','data-year':s.year,id:`results-${s.year}`},summary(s.year,`${s.categories.length} kategoriaa`),s.archiveIntro?el('p',{},s.archiveIntro):null,groups,el('p',{class:'results-total'},(s.status==='predictions'?'Pisteytys odottaa vahvistusta. ':'Kokonaistulokset: ')+totals.map(r=>`${r.player} ${r.points}`).join(' • ')));
+  async function renderArchive(model){
+    const archive=await app.load('prediction-archive');
+    const seasons=orderByYear(archive.seasons.filter(s=>s.status==='final'));
+    // Archive entries group multiple questions under one scored category.
+    seasons.forEach(season=>{
+      let number=1;
+      [...season.questions].sort((a,b)=>a.number-b.number).forEach(q=>{
+        const first=number;
+        q.displayText=q.text.split('\n').map(line=>{
+          if(!line.trim()||line.trim().startsWith('(')||q.topic==='Bingo')return line;
+          return `${number++}. ${line}`;
+        }).join('\n');
+        q.questionRange=q.topic==='Bingo'?'Bingo':first===number-1?String(first):`${first}–${number-1}`;
+        q.questionLabel=q.topic==='Bingo'?'Bingo':`${first===number-1?'Kysymys':'Kysymykset'} ${q.questionRange}`;
+      });
     });
-    render('archive',seasonNodes);document.querySelector('.filter-panel').hidden=false;
-    // Filter logic works on the generated data-backed table nodes.
-    const groups=seasonNodes.flatMap(season=>[...season.querySelectorAll('.archive-category')].map(node=>({season,node,questions:JSON.parse(node.dataset.questions),rows:[...node.querySelectorAll('tr[data-player]')]})));
     const params=new URLSearchParams(location.search);
-    const setValue=(select,value)=>{if([...select.options].some(o=>o.value===value))select.value=value;};
-    setValue(year,params.get('year')||'');setValue(player,params.get('player')||'');setValue(category,params.get('category')||'');
-    const groupMatches=g=>(!year.value||g.season.dataset.year===year.value)&&(!player.value||g.rows.some(row=>row.dataset.player===player.value));
-    function refreshCategories(){const selected=category.value;const available=[...new Set(groups.filter(groupMatches).map(g=>g.node.dataset.category))];category.replaceChildren(new Option('Kaikki kategoriat',''),...available.map(v=>new Option(v,v)));setValue(category,selected);}
-    function refreshQuestions(){const selected=question.value;const available=[...new Set(groups.filter(g=>groupMatches(g)&&(!category.value||g.node.dataset.category===category.value)).flatMap(g=>g.questions))];question.replaceChildren(new Option('Kaikki kysymykset',''),...available.map(v=>new Option(v,v)));setValue(question,selected);}
-    function apply(openMatches=false){
-      const active=!!(year.value||player.value||category.value||question.value);let count=0,seasonCount=0;
-      for(const g of groups){
-        const match=groupMatches(g)&&(!category.value||g.node.dataset.category===category.value)&&(!question.value||g.questions.includes(question.value));g.node.hidden=!match;
-        g.rows.forEach(row=>row.hidden=!!player.value&&row.dataset.player!==player.value);
-        g.node.querySelectorAll('[data-question]').forEach(cell=>cell.hidden=!!question.value&&cell.dataset.question!==question.value);
-        if(match){count++;if(openMatches&&active)g.node.open=!!(player.value||category.value||question.value);}
-      }
-      seasonNodes.forEach(season=>{const visible=groups.some(g=>g.season===season&&!g.node.hidden);season.hidden=!visible;if(visible){seasonCount++;if(openMatches&&active)season.open=true;}});
-      document.querySelector('#filter-status').textContent=count?`${seasonCount} ${seasonCount===1?'kausi':'kautta'} · ${count} ${count===1?'kategoriatulos':'kategoriatulosta'}`:'Ei hakuehtoja vastaavia tuloksia.';
+    let selected=seasons.find(s=>String(s.year)===params.get('year'))||seasons[0];
+    const yearSelect=document.querySelector('#filter-year'),player=document.querySelector('#filter-player'),category=document.querySelector('#filter-category'),question=document.querySelector('#filter-question');
+    yearSelect.parentElement.hidden=true;
+    document.querySelector('#expand-results').parentElement.remove();
+    document.querySelector('.filter-panel .stats-note').textContent='Rajaa alla näkyviä vastauksia. Kausitulokset ja pistekertymä näyttävät koko kauden.';
+    document.querySelector('.filter-heading h2').textContent='Etsi vastauksia';
+    const panel=document.querySelector('.filter-panel');panel.classList.add('story-filters');
+    const years=el('nav',{class:'story-years','aria-label':'Valitse kausi'},seasons.map(s=>{
+      const b=el('button',{type:'button','data-year':s.year},String(s.year));
+      b.addEventListener('click',()=>{selected=s;player.value=category.value=question.value='';draw();});return b;
+    }));
+    const story=el('section',{class:'season-story','aria-label':'Kauden tarina'});
+    const cards=el('section',{class:'story-questions','aria-label':'Kysymykset ja vastaukset'});
+    render('archive',el('div',{class:'story-workspace'},years,story,panel,cards));
+    document.querySelector('.stats-hero p').textContent='Valitse vuosi ja seuraa, miten kysymysten pisteet ratkaisivat ennustuspelin.';
+    document.querySelector('.stats-hero .eyebrow').textContent='ARKISTO';
+    function filters(){
+      const old=[player.value,category.value,question.value];
+      player.replaceChildren(new Option('Kaikki pelaajat',''),...selected.standings.map(p=>new Option(p.player,p.player)));
+      category.replaceChildren(new Option('Kaikki kategoriat',''),...selected.questions.map(q=>new Option(q.topic,q.topic)));
+      question.replaceChildren(new Option('Kaikki kysymykset',''),...selected.questions.map(q=>new Option(`${q.questionLabel} · ${q.topic}`,q.id)));
+      [player,category,question].forEach((s,i)=>{if([...s.options].some(o=>o.value===old[i]))s.value=old[i];});
     }
-    refreshCategories();refreshQuestions();setValue(question,params.get('question')||'');apply(true);
-    [year,player,category,question].forEach(select=>select.addEventListener('change',()=>{if(select===year||select===player)refreshCategories();if(select!==question)refreshQuestions();apply(true);}));
-    document.querySelector('#reset-filters').addEventListener('click',()=>{[year,player,category,question].forEach(s=>s.value='');refreshCategories();refreshQuestions();apply();seasonNodes.forEach(s=>s.open=false);groups.forEach(g=>g.node.open=false);});
-    document.querySelector('#expand-results').addEventListener('click',()=>{seasonNodes.filter(s=>!s.hidden).forEach(s=>s.open=true);groups.filter(g=>!g.node.hidden).forEach(g=>g.node.open=true);});
-    document.querySelector('#collapse-results').addEventListener('click',()=>{seasonNodes.forEach(s=>s.open=false);groups.forEach(g=>g.node.open=false);});
+    function answerLines(text){
+      return (text||'Ei kirjattua vastausta').replace(/\s+(?=\d+\.\s+[A-ZÄÖÅ])/g,'\n')
+        .replace(/;\s*/g,'\n').replace(/\s+(?=(?:A:|K:|ilman:|eniten:|uudet:|eri:))/gi,'\n')
+        .replace(/(\))\s+(?=[A-ZÄÖÅ])/g,'$1\n').split(/\n+/).map(t=>t.trim()).filter(Boolean);
+    }
+    function bingoGrid(bingo){
+      const squares=[...bingo.squares].sort((a,b)=>a.row-b.row||a.column-b.column);
+      const candidates=[];
+      for(let i=0;i<3;i++)candidates.push([i*3,i*3+1,i*3+2],[i,i+3,i+6]);
+      if(bingo.diagonalsAllowed)candidates.push([0,4,8],[2,4,6]);
+      const lines=candidates.filter(indices=>indices.every(i=>squares[i]?.correct===true));
+      const overlay=svg('svg',{viewBox:'0 0 300 300',preserveAspectRatio:'none',class:'story-bingo-lines','aria-hidden':'true'});
+      lines.forEach(indices=>{const a=indices[0],b=indices[2];overlay.append(svg('line',{x1:a%3*100+50,y1:Math.floor(a/3)*100+50,x2:b%3*100+50,y2:Math.floor(b/3)*100+50}));});
+      return el('div',{},el('div',{class:'story-bingo'},squares.map(cell=>el('div',{class:`story-bingo-cell${cell.correct?' is-correct':''}`},el('span',{class:'bingo-status'},cell.correct?'✓ Oikein':'Ei osumaa'),el('span',{},cell.prediction))),overlay),
+        el('p',{class:'bingo-summary'},`${bingo.numberCorrect}/9 oikein · ${lines.length} ${lines.length===1?'bingo':'bingoa'}`));
+    }
+    function drawCards(){
+      const qs=selected.questions.filter(q=>(!category.value||category.value===q.topic)&&(!question.value||question.value===q.id));
+      cards.replaceChildren(...qs.map(q=>{
+        const answers=q.answers.filter(a=>!player.value||a.player===player.value);
+        return el('article',{class:'story-question',id:q.id},el('div',{class:'story-question-header'},el('span',{class:'eyebrow'},q.topic),el('h2',{},q.displayText)),
+          el('div',{class:'story-correct'},el('strong',{},'Oikea vastaus'),el('p',{},q.topic==='Bingo'?'Vihreät ruudut ovat oikein. Viivat näyttävät kauden sääntöjen mukaiset bingot.':answerLines(q.correctAnswer||'Katso kysymyksen pisteytys ja vastaukset.').join('\n'))),
+          el('div',{class:'story-answer-grid'},answers.map(a=>el('div',{class:'story-answer',style:{'--player':playerToken(a.playerId)}},el('div',{class:'story-answer-heading'},playerLink(a.player),el('strong',{},`${a.points} p`)),el('span',{class:'story-answer-number'},q.questionLabel),a.bingo?.validGrid?bingoGrid(a.bingo):el('div',{class:'story-answer-lines'},answerLines(a.answer).map(line=>el('p',{},line)))))),
+          el('details',{class:'story-scoring'},el('summary',{},'Pisteytys'),el('p',{},q.scoring.applied),q.notes?el('p',{},q.notes):null));
+      }));
+      if(!qs.length)cards.append(el('p',{},'Ei hakuehtoja vastaavia vastauksia. Tyhjennä rajaukset nähdäksesi kaikki kysymykset.'));
+      document.querySelector('#filter-status').textContent=`${qs.length} ${qs.length===1?'kategoria':'kategoriaa'}${player.value?' · '+player.value:''}`;
+      const query=new URLSearchParams({year:String(selected.year)});if(player.value)query.set('player',player.value);if(category.value)query.set('category',category.value);if(question.value)query.set('question',question.value);history.replaceState(null,'',`${location.pathname}?${query}`);
+    }
+    function draw(){
+      years.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.year===String(selected.year))));
+      const ranks=[...selected.standings].sort((a,b)=>a.rank-b.rank),qs=[...selected.questions].sort((a,b)=>a.number-b.number);
+      const series=ranks.map(p=>{let total=0;return {...p,values:[0,...qs.map(q=>{total+=q.answers.find(a=>a.playerId===p.playerId)?.points||0;return total;})]};});
+      const winner=ranks[0],gap=winner.points-ranks[1].points;
+      const best=qs.flatMap(q=>q.answers.map(a=>({q,a}))).sort((a,b)=>b.a.points-a.a.points)[0];
+      const biggest=qs.flatMap(q=>q.answers.filter(a=>a.points===best.a.points).map(a=>`${a.player} (${q.topic})`));
+      const headline=gap?`${winner.player} voitti ${gap} pisteen erolla.`:`${winner.player} voitti tasapisteissä.`;
+      const intro=gap?'Jokainen vastaus vaikutti lopputulokseen. Katso pistekertymä ja vertaa pelaajien suorituksia.':'Lopullinen järjestys ratkaistiin tasapistesäännöillä. Kuvaaja näyttää pelaajien pisteet ilman tasapistevertailua.';
+      const finish=el('ol',{class:'story-finish'},ranks.map(p=>el('li',{style:{'--player':playerToken(p.playerId)}},el('span',{class:'finish-rank'},p.rank),playerLink(p.player),el('strong',{},`${p.points} p`),el('span',{class:'finish-percent'},percent(p.percent)))));
+      const graph=svg('svg',{viewBox:'0 0 960 380',class:'story-chart',role:'img','aria-label':`Kauden ${selected.year} pistekertymä kysymysjärjestyksessä`});
+      const max=Math.max(...series.flatMap(p=>p.values),1),top=Math.ceil(max/20)*20;
+      const X=i=>55+i/qs.length*760,Y=v=>320-v/top*280;
+      graph.append(svg('title',{},'Pistekertymä kysymysjärjestyksessä'),svg('desc',{},'Pelaajien pisteet lasketaan yhteen kysymys kerrallaan. Tarkat pisteet ovat kuvaajan alla olevassa vaihevalinnassa.'));
+      for(let i=0;i<=4;i++){const v=top*i/4;graph.append(svg('line',{x1:55,x2:815,y1:Y(v),y2:Y(v),class:'chart-grid'}),svg('text',{x:43,y:Y(v)+4,'text-anchor':'end'},v));}
+      graph.append(svg('text',{x:55,y:18},'Pisteet'));
+      qs.forEach((q,i)=>graph.append(svg('text',{x:X(i+1),y:345,'text-anchor':'middle'},q.questionRange)));
+      graph.append(svg('text',{x:430,y:373,'text-anchor':'middle'},'Kysymykset'));
+      series.forEach((p,pi)=>{
+        const line=svg('g',{style:`--series:${playerToken(p.playerId)}`});
+        line.append(svg('path',{d:p.values.map((v,i)=>`${i?'L':'M'} ${X(i)} ${Y(v)}`).join(' '),class:'chart-line','stroke-dasharray':'none'}));
+        p.values.forEach((v,i)=>line.append(svg('circle',{cx:X(i),cy:Y(v),r:3,class:'chart-point'},svg('title',{},`${p.player} · ${i?qs[i-1].topic:'Alku'}: ${v} p`))));
+        graph.append(line);
+      });
+      // Separate end labels avoid overlap when players finish on equal points.
+      const labels=[...series].sort((a,b)=>b.points-a.points);let last=-Infinity;
+      labels.forEach(p=>{const y=Math.max(Y(p.points),last+18);last=y;graph.append(svg('line',{x1:815,y1:Y(p.points),x2:833,y2:y,stroke:playerToken(p.playerId)}),svg('text',{x:839,y:y+4,fill:playerToken(p.playerId)},`${p.player} ${p.points}`));});
+      const cursor=svg('line',{x1:X(qs.length),x2:X(qs.length),y1:34,y2:320,class:'story-cursor'});graph.append(cursor);
+      const stage=el('div',{class:'story-stage','aria-live':'polite'});
+      const slider=el('input',{type:'range',id:'story-step',min:0,max:qs.length,value:qs.length,step:1});
+      function stageUpdate(){const i=Number(slider.value);cursor.setAttribute('x1',X(i));cursor.setAttribute('x2',X(i));slider.setAttribute('aria-valuetext',i?`${qs[i-1].questionLabel}: ${qs[i-1].topic}`:'Ennen ensimmäistä kysymystä');stage.replaceChildren(el('h3',{},i?`${qs[i-1].questionLabel} · ${qs[i-1].topic}`:'Lähtötilanne'),el('div',{class:'story-stage-scores'},series.map(p=>el('span',{style:{'--player':playerToken(p.playerId)}},playerLink(p.player),el('strong',{},`${p.values[i]} p`)))));}
+      slider.addEventListener('input',stageUpdate);stageUpdate();
+      story.replaceChildren(el('span',{class:'eyebrow'},`KAUSI ${selected.year} · ${ranks.length} PELAAJAA`),el('h2',{class:'story-headline'},headline),el('p',{class:'story-intro'},intro),finish,
+        el('section',{class:'story-chart-panel'},el('h2',{},'Näin pisteet kertyivät'),el('p',{class:'stats-note'},'Pisteet kertyvät kategorioittain kysymysjärjestyksessä, eivät kilpailukalenterin mukaan. Vaaka-akselilla näkyvät kysymysnumerot. Bingo on mukana omana kategorianaan.'),el('div',{class:'story-chart-scroll',tabindex:'0','aria-label':'Vieritettävä pistekertymäkuvaaja'},graph),el('label',{for:'story-step'},'Tutki kategoria kerrallaan'),slider,stage),
+        el('aside',{class:'story-highlight'},el('span',{class:'eyebrow'},'SUURIN PISTESAALIS'),el('h3',{},`${best.a.points} pistettä yhdestä kategoriasta`),el('p',{},biggest.join(' · '))));
+      panel.hidden=false;filters();drawCards();
+    }
+    draw();
+    [player,category,question].forEach((control,i)=>{const value=params.get(['player','category','question'][i]);if([...control.options].some(o=>o.value===value))control.value=value;});drawCards();
+    [player,category,question].forEach(s=>s.addEventListener('change',drawCards));
+    document.querySelector('#reset-filters').addEventListener('click',()=>{player.value=category.value=question.value='';drawCards();});
   }
   function renderPlayers(model){
     document.querySelector('.stats-hero p').textContent=`${model.players.length} pelaajaa, ${model.seasons.length} päättynyttä kautta. Valitse pelaaja ja tutustu hänen ennustushistoriaansa.`;
@@ -242,7 +316,7 @@
       const model=gameModel(await app.load('results'));
       const eyebrow=document.querySelector('.stats-hero .eyebrow');
       if(eyebrow&&model.years.length)eyebrow.textContent=`${eyebrow.textContent.split(' / ')[0]} / ${model.years[0]}–${model.years.at(-1)}`;
-      if(page==='statistics')renderStatistics(model);else if(page==='results')renderArchive(model);else if(page==='players')renderPlayers(model);else if(page==='player-profile')renderProfile(model);
+      if(page==='statistics')renderStatistics(model);else if(page==='results')await renderArchive(model);else if(page==='players')renderPlayers(model);else if(page==='player-profile')renderProfile(model);
     }
   }catch(error){app.showError(error);}
 })();
