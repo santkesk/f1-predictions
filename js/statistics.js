@@ -316,7 +316,18 @@
   function renderHistory(data){
     const categories=data.historicalResults;
     document.querySelector('.section-index').replaceChildren(...categories.map(cat=>el('a',{href:`#${cat.id}`},cat.title)));
-    render('historical-results',categories.map(cat=>el('section',{class:'season-panel',id:cat.id},el('h2',{},cat.title),el('p',{},cat.description),el('div',{class:'championship-tables'},orderByYear(cat.seasons).filter(s=>s.year<data.referenceSeason).slice(0,3).map(season=>el('div',{class:'table-wrapper'},el('h3',{},season.year),makeTable(season.columns,season.rows,{class:season.tableClass})))))));
+    render('historical-results',
+      el('p',{class:'stats-note'},'* = ei osallistunut kaikkiin kauden kilpailuihin.'),
+      categories.map(cat=>el('section',{class:'season-panel',id:cat.id},
+        el('h2',{},cat.title),el('p',{},cat.description),
+        cat.note?el('p',{class:'stats-note'},cat.note):null,
+        el('div',{class:'championship-tables'},orderByYear(cat.seasons).filter(s=>s.year<data.referenceSeason).slice(0,3).map(season=>el('div',{class:'table-wrapper'},
+          el('h3',{},season.year),
+          season.raceCount?el('p',{class:'stats-note'},`${season.raceCount} GP-kilpailua`):null,
+          makeTable(season.columns,season.rows,{class:season.tableClass+ (cat.id==='kausitilasto-6'||cat.id==='kausitilasto-7'?' teammates-table':''),'aria-label':`${cat.title} ${season.year}`})
+        ))),
+        el('p',{class:'stats-note',style:{textAlign:'right'}},el('a',{href:'#top'},'Takaisin ylös ↑'))
+      )));
     if(location.hash)document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
   }
   try {
