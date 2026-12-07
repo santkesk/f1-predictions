@@ -18,12 +18,13 @@ window.setupPredictionSubmission = function(config, players, connection) {
     a.bingo=[...form.querySelectorAll('.bingo-cell')].map(c=>({event:c.dataset.event||'',result:c.dataset.result==='true'?true:c.dataset.result==='false'?false:null}));return a;
   };
   function save() {
-    try {localStorage.setItem(key,JSON.stringify({answers:read(),playerId:player.value,pending,lastReceipt}));draftStatus.textContent='Luonnos tallennettu tähän selaimeen. Luonnos ei ole lähetetty ennustus.';}
+    try {localStorage.setItem(key,JSON.stringify({savedAt:Date.now(),answers:read(),playerId:player.value,pending,lastReceipt}));draftStatus.textContent='Luonnos tallennettu tähän selaimeen. Luonnos ei ole lähetetty ennustus.';}
     catch {draftStatus.textContent='Selain ei salli luonnoksen tallennusta. Pidä sivu auki lähetykseen asti.';}
   }
   try {
     const saved=JSON.parse(localStorage.getItem(key)||'null');
-    if(saved?.answers){
+    if(saved?.answers && (!saved.savedAt||Date.now()-saved.savedAt>30*86400000)){localStorage.removeItem(key);}
+    else if(saved?.answers){
       core.fields(config).forEach(f=>{
         const value=saved.answers[f.name];
         [...form.elements].filter(e=>e.name===f.name).forEach(e=>{if(e.type==='checkbox')e.checked=Array.isArray(value)&&value.includes(e.value);else if(value!==undefined)e.value=value;});
@@ -40,6 +41,8 @@ window.setupPredictionSubmission = function(config, players, connection) {
       if(lastReceipt){status.hidden=false;status.textContent='Viimeisin vastaanottokuitti: '+lastReceipt.receipt+'. Myöhemmät luonnosmuutokset täytyy lähettää erikseen.';}
     }
   } catch {draftStatus.textContent='Luonnosta ei voitu palauttaa. Täytä lomake uudelleen.';}
+  const clear=document.createElement('button');clear.type='button';clear.textContent='Poista tämän selaimen luonnos';draftStatus.after(clear);clear.addEventListener('click',()=>{try{localStorage.removeItem(key);location.reload();}catch{draftStatus.textContent='Luonnoksen poistaminen epäonnistui.';}});
+  draftStatus.append(' Luonnos säilyy 30 päivää viimeisestä muutoksesta. Yhteiskäyttöisellä laitteella poista luonnos lopuksi.');
   form.addEventListener('input',save);form.addEventListener('change',save);player.addEventListener('change',save);
   function close(){if(busy)return;modal.hidden=true;code.value='';returnFocus?.focus();}
   cancel.addEventListener('click',close);

@@ -144,7 +144,19 @@
   }
   async function renderArchive(model){
     const archive=await app.load('prediction-archive');
-    const seasons=orderByYear(archive.seasons.filter(s=>s.status==='final'));
+    const merged=new Map(archive.seasons.filter(s=>s.status==='final').map(s=>[s.year,s]));
+    model.seasons.forEach(s=>{
+      if(s.archive){merged.set(s.year,s.archive);return;}
+      if(merged.has(s.year))return;
+      let number=0;
+      const questions=s.categories.flatMap(c=>c.blocks.filter(b=>b.table?.type==='answers').map(b=>({
+        id:`${s.year}-q${++number}`,number,topic:c.name,text:b.table.label||c.questions.join('\n'),scoring:{applied:'Katso kauden alkuperäiset pisteytysohjeet.'},correctAnswer:'',
+        answers:b.table.rows.map(r=>({player:r.player,playerId:model.players.find(p=>p.name===r.player)?.id,answer:r.values.slice(1,-1).map(v=>v??'').join('\n'),points:s.status==='final'?r.values.at(-1):null}))
+      })));
+      if(questions.length)merged.set(s.year,{year:s.year,status:s.status,standings:s.standings.map(r=>({...r,playerId:model.players.find(p=>p.name===r.player)?.id})),questions});
+    });
+    const seasons=orderByYear([...merged.values()]);
+    if(!seasons.length){render('archive',el('p',{},'Ei vielä julkaistuja ennustuksia.'));return;}
     // Archive entries group multiple questions under one scored category.
     seasons.forEach(season=>{
       let number=1;
@@ -177,15 +189,13 @@
     document.querySelector('.stats-hero .eyebrow').textContent='ARKISTO';
     function filters(){
       const old=[player.value,category.value,question.value];
-      player.replaceChildren(new Option('Kaikki pelaajat',''),...selected.standings.map(p=>new Option(p.player,p.player)));
+      player.replaceChildren(new Option('Kaikki pelaajat',''),...[...new Set(selected.questions.flatMap(q=>q.answers.map(a=>a.player)))].map(name=>new Option(name,name)));
       category.replaceChildren(new Option('Kaikki kategoriat',''),...selected.questions.map(q=>new Option(q.topic,q.topic)));
       question.replaceChildren(new Option('Kaikki kysymykset',''),...selected.questions.map(q=>new Option(`${q.questionLabel} · ${q.topic}`,q.id)));
       [player,category,question].forEach((s,i)=>{if([...s.options].some(o=>o.value===old[i]))s.value=old[i];});
     }
     function answerLines(text){
-      return (text||'Ei kirjattua vastausta').replace(/\s+(?=\d+\.\s+[A-ZÄÖÅ])/g,'\n')
-        .replace(/;\s*/g,'\n').replace(/\s+(?=(?:A:|K:|ilman:|eniten:|uudet:|eri:))/gi,'\n')
-        .replace(/(\))\s+(?=[A-ZÄÖÅ])/g,'$1\n').split(/\n+/).map(t=>t.trim()).filter(Boolean);
+      return (text||'Ei kirjattua vastausta').split(/\n+/).map(t=>t.trim()).filter(Boolean);
     }
     function bingoGrid(bingo){
       const squares=[...bingo.squares].sort((a,b)=>a.row-b.row||a.column-b.column);
@@ -204,7 +214,7 @@
         const answers=q.answers.filter(a=>!player.value||a.player===player.value);
         return el('article',{class:'story-question',id:q.id},el('div',{class:'story-question-header'},el('span',{class:'eyebrow'},q.topic),el('h2',{},q.displayText)),
           el('div',{class:'story-correct'},el('strong',{},'Oikea vastaus'),el('p',{},q.topic==='Bingo'?'Vihreät ruudut ovat oikein. Viivat näyttävät kauden sääntöjen mukaiset bingot.':answerLines(q.correctAnswer||'Katso kysymyksen pisteytys ja vastaukset.').join('\n'))),
-          el('div',{class:'story-answer-grid'},answers.map(a=>el('div',{class:'story-answer',style:{'--player':playerToken(a.playerId)}},el('div',{class:'story-answer-heading'},playerLink(a.player),el('strong',{},`${a.points} p`)),el('span',{class:'story-answer-number'},q.questionLabel),a.bingo?.validGrid?bingoGrid(a.bingo):el('div',{class:'story-answer-lines'},answerLines(a.answer).map(line=>el('p',{},line)))))),
+          el('div',{class:'story-answer-grid'},answers.map(a=>el('div',{class:'story-answer',style:{'--player':playerToken(a.playerId)}},el('div',{class:'story-answer-heading'},playerLink(a.player),el('strong',{},a.points===null?'Ei pisteytetty':`${a.points} p`)),el('span',{class:'story-answer-number'},q.questionLabel),a.bingo?.validGrid?bingoGrid(a.bingo):el('div',{class:'story-answer-lines'},answerLines(a.answer).map(line=>el('p',{},line)))))),
           el('details',{class:'story-scoring'},el('summary',{},'Pisteytys'),el('p',{},q.scoring.applied),q.notes?el('p',{},q.notes):null));
       }));
       if(!qs.length)cards.append(el('p',{},'Ei hakuehtoja vastaavia vastauksia. Tyhjennä rajaukset nähdäksesi kaikki kysymykset.'));
@@ -215,11 +225,12 @@
       years.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.year===String(selected.year))));
       const ranks=[...selected.standings].sort((a,b)=>a.rank-b.rank),qs=[...selected.questions].sort((a,b)=>a.number-b.number);
       const series=ranks.map(p=>{let total=0;return {...p,values:[0,...qs.map(q=>{total+=q.answers.find(a=>a.playerId===p.playerId)?.points||0;return total;})]};});
-      const winner=ranks[0],gap=winner.points-ranks[1].points;
+      if(selected.status!=='final'||!ranks.length||!qs.some(q=>q.answers.length)){story.replaceChildren(el('h2',{},`Kausi ${selected.year}`),el('p',{},selected.status==='final'?'Ei vielä tuloksia.':'Ennustukset on julkaistu. Pisteytys odottaa kauden päättymistä.'));panel.hidden=false;filters();drawCards();return;}
+      const winner=ranks[0],gap=ranks.length>1?winner.points-ranks[1].points:null;
       const best=qs.flatMap(q=>q.answers.map(a=>({q,a}))).sort((a,b)=>b.a.points-a.a.points)[0];
       const biggest=qs.flatMap(q=>q.answers.filter(a=>a.points===best.a.points).map(a=>`${a.player} (${q.topic})`));
-      const headline=gap?`${winner.player} voitti ${gap} pisteen erolla.`:`${winner.player} voitti tasapisteissä.`;
-      const intro=gap?'Jokainen vastaus vaikutti lopputulokseen. Katso pistekertymä ja vertaa pelaajien suorituksia.':'Lopullinen järjestys ratkaistiin tasapistesäännöillä. Kuvaaja näyttää pelaajien pisteet ilman tasapistevertailua.';
+      const headline=ranks.length===1?`${winner.player}: ${winner.points} pistettä.`:gap?`${winner.player} voitti ${gap} pisteen erolla.`:ranks.filter(p=>p.rank===1).length>1?'Jaettu ensimmäinen sija.':`${winner.player} voitti tasapisteissä.`;
+      const intro=gap?'Jokainen vastaus vaikutti lopputulokseen. Katso pistekertymä ja vertaa pelaajien suorituksia.':'Kuvaaja näyttää pelaajien pistekertymän. Tasapisteissä sijoitus määräytyy kauden sääntöjen mukaan.';
       const finish=el('ol',{class:'story-finish'},ranks.map(p=>el('li',{style:{'--player':playerToken(p.playerId)}},el('span',{class:'finish-rank'},p.rank),playerLink(p.player),el('strong',{},`${p.points} p`),el('span',{class:'finish-percent'},percent(p.percent)))));
       const graph=svg('svg',{viewBox:'0 0 960 380',class:'story-chart',role:'img','aria-label':`Kauden ${selected.year} pistekertymä kysymysjärjestyksessä`});
       const max=Math.max(...series.flatMap(p=>p.values),1),top=Math.ceil(max/20)*20;

@@ -760,20 +760,20 @@
     {
       "id": "oskari",
       "name": "Oskari",
-      "overallPercent": 29,
-      "totalMaximumPoints": 658
+      "overallPercent": 32,
+      "totalMaximumPoints": 972
     },
     {
       "id": "ducky",
       "name": "Ducky",
-      "overallPercent": 43,
-      "totalMaximumPoints": 894
+      "overallPercent": 41,
+      "totalMaximumPoints": 1208
     },
     {
       "id": "annika",
       "name": "Annika",
       "overallPercent": 29,
-      "totalMaximumPoints": 452
+      "totalMaximumPoints": 766
     },
     {
       "id": "roope",
@@ -784,20 +784,20 @@
     {
       "id": "santeri",
       "name": "Santeri",
-      "overallPercent": 44,
-      "totalMaximumPoints": 1295
+      "overallPercent": 42,
+      "totalMaximumPoints": 1609
     },
     {
       "id": "marjo",
       "name": "Marjo",
-      "overallPercent": 37,
-      "totalMaximumPoints": 1295
+      "overallPercent": 34,
+      "totalMaximumPoints": 1609
     },
     {
       "id": "kalle",
       "name": "Kalle",
-      "overallPercent": 31,
-      "totalMaximumPoints": 1295
+      "overallPercent": 30,
+      "totalMaximumPoints": 1609
     }
   ],
   "overallOrder": [
@@ -821,6 +821,2504 @@
     ]
   },
   "seasons": [
+    {
+      "year": 2026,
+      "status": "final",
+      "standings": [
+        {
+          "playerId": "oskari",
+          "player": "Oskari",
+          "points": 114,
+          "percent": 36,
+          "questionsPlayed": 11,
+          "countback": {
+            "first": 4,
+            "second": 1,
+            "third": 2,
+            "places": {
+              "1": 4,
+              "2": 1,
+              "3": 2,
+              "4": 3,
+              "5": 1,
+              "6": 0,
+              "7": 0
+            }
+          },
+          "rank": 1
+        },
+        {
+          "playerId": "ducky",
+          "player": "Ducky",
+          "points": 111,
+          "percent": 35,
+          "questionsPlayed": 11,
+          "countback": {
+            "first": 3,
+            "second": 2,
+            "third": 2,
+            "places": {
+              "1": 3,
+              "2": 2,
+              "3": 2,
+              "4": 2,
+              "5": 2,
+              "6": 0,
+              "7": 0
+            }
+          },
+          "rank": 2
+        },
+        {
+          "playerId": "santeri",
+          "player": "Santeri",
+          "points": 104,
+          "percent": 33,
+          "questionsPlayed": 11,
+          "countback": {
+            "first": 2,
+            "second": 3,
+            "third": 4,
+            "places": {
+              "1": 2,
+              "2": 3,
+              "3": 4,
+              "4": 1,
+              "5": 0,
+              "6": 1,
+              "7": 0
+            }
+          },
+          "rank": 3
+        },
+        {
+          "playerId": "annika",
+          "player": "Annika",
+          "points": 92,
+          "percent": 29,
+          "questionsPlayed": 11,
+          "countback": {
+            "first": 5,
+            "second": 2,
+            "third": 2,
+            "places": {
+              "1": 5,
+              "2": 2,
+              "3": 2,
+              "4": 1,
+              "5": 0,
+              "6": 1,
+              "7": 0
+            }
+          },
+          "rank": 4
+        },
+        {
+          "playerId": "kalle",
+          "player": "Kalle",
+          "points": 88,
+          "percent": 28,
+          "questionsPlayed": 11,
+          "countback": {
+            "first": 3,
+            "second": 1,
+            "third": 1,
+            "places": {
+              "1": 3,
+              "2": 1,
+              "3": 1,
+              "4": 2,
+              "5": 2,
+              "6": 2,
+              "7": 0
+            }
+          },
+          "rank": 5
+        },
+        {
+          "playerId": "marjo",
+          "player": "Marjo",
+          "points": 66,
+          "percent": 21,
+          "questionsPlayed": 11,
+          "countback": {
+            "first": 3,
+            "second": 1,
+            "third": 3,
+            "places": {
+              "1": 3,
+              "2": 1,
+              "3": 3,
+              "4": 1,
+              "5": 0,
+              "6": 3,
+              "7": 0
+            }
+          },
+          "rank": 6
+        }
+      ],
+      "archive": {
+        "schemaVersion": 1,
+        "year": 2026,
+        "status": "final",
+        "scoringPolicy": "Presentation scores reviewed; Annika podium duplicate corrected with owner confirmation. Bingo: correct square +1, line +5 including diagonals.",
+        "standings": [
+          {
+            "playerId": "oskari",
+            "player": "Oskari",
+            "points": 114,
+            "percent": 36,
+            "questionsPlayed": 11,
+            "countback": {
+              "first": 4,
+              "second": 1,
+              "third": 2,
+              "places": {
+                "1": 4,
+                "2": 1,
+                "3": 2,
+                "4": 3,
+                "5": 1,
+                "6": 0,
+                "7": 0
+              }
+            },
+            "rank": 1
+          },
+          {
+            "playerId": "ducky",
+            "player": "Ducky",
+            "points": 111,
+            "percent": 35,
+            "questionsPlayed": 11,
+            "countback": {
+              "first": 3,
+              "second": 2,
+              "third": 2,
+              "places": {
+                "1": 3,
+                "2": 2,
+                "3": 2,
+                "4": 2,
+                "5": 2,
+                "6": 0,
+                "7": 0
+              }
+            },
+            "rank": 2
+          },
+          {
+            "playerId": "santeri",
+            "player": "Santeri",
+            "points": 104,
+            "percent": 33,
+            "questionsPlayed": 11,
+            "countback": {
+              "first": 2,
+              "second": 3,
+              "third": 4,
+              "places": {
+                "1": 2,
+                "2": 3,
+                "3": 4,
+                "4": 1,
+                "5": 0,
+                "6": 1,
+                "7": 0
+              }
+            },
+            "rank": 3
+          },
+          {
+            "playerId": "annika",
+            "player": "Annika",
+            "points": 92,
+            "percent": 29,
+            "questionsPlayed": 11,
+            "countback": {
+              "first": 5,
+              "second": 2,
+              "third": 2,
+              "places": {
+                "1": 5,
+                "2": 2,
+                "3": 2,
+                "4": 1,
+                "5": 0,
+                "6": 1,
+                "7": 0
+              }
+            },
+            "rank": 4
+          },
+          {
+            "playerId": "kalle",
+            "player": "Kalle",
+            "points": 88,
+            "percent": 28,
+            "questionsPlayed": 11,
+            "countback": {
+              "first": 3,
+              "second": 1,
+              "third": 1,
+              "places": {
+                "1": 3,
+                "2": 1,
+                "3": 1,
+                "4": 2,
+                "5": 2,
+                "6": 2,
+                "7": 0
+              }
+            },
+            "rank": 5
+          },
+          {
+            "playerId": "marjo",
+            "player": "Marjo",
+            "points": 66,
+            "percent": 21,
+            "questionsPlayed": 11,
+            "countback": {
+              "first": 3,
+              "second": 1,
+              "third": 3,
+              "places": {
+                "1": 3,
+                "2": 1,
+                "3": 3,
+                "4": 1,
+                "5": 0,
+                "6": 3,
+                "7": 0
+              }
+            },
+            "rank": 6
+          }
+        ],
+        "questions": [
+          {
+            "id": "2026-q01",
+            "number": 1,
+            "topic": "Maailmanmestaruus 2026",
+            "text": "Ketkä ovat kolme parasta kuljettajaa?\nKuka on 11. kuljettaja loppupisteissä?",
+            "scoring": {
+              "original": "Kuljettaja +3, sija +1, kaikki +1\nKuljettaja +5 (1 ohi +3, 2 ohi +1)",
+              "resultsPresentation": "",
+              "applied": "Kuljettaja +3, sija +1, kaikki +1\nKuljettaja +5 (1 ohi +3, 2 ohi +1)"
+            },
+            "correctAnswer": "1. Antonelli, 2. Verstappen, 3. Russell\n11. Lindblad",
+            "bingoStatements": "",
+            "notes": "",
+            "sources": {
+              "questions": "F1-ennustukset 2026.pptx / dia 3",
+              "results": "F1-ennustustulokset 2026.pptx / dia 3"
+            },
+            "answers": [
+              {
+                "playerId": "oskari",
+                "player": "Oskari",
+                "answer": "1. Verstappen 2. Norris 3. Russell\n11. Alonso",
+                "points": 7,
+                "publishedPoints": 7,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 3",
+                "questionRank": 1
+              },
+              {
+                "playerId": "ducky",
+                "player": "Ducky",
+                "answer": "1. Verstappen 2. Norris 3. Leclerc\n11. Gasly",
+                "points": 6,
+                "publishedPoints": 6,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 3",
+                "questionRank": 3
+              },
+              {
+                "playerId": "annika",
+                "player": "Annika",
+                "answer": "1. Russell 2. Norris 3. Verstappen\n11. Lawson",
+                "points": 7,
+                "publishedPoints": 7,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 3",
+                "questionRank": 1
+              },
+              {
+                "playerId": "santeri",
+                "player": "Santeri",
+                "answer": "1. Piastri 2. Russell 3. Verstappen\n11. Stroll",
+                "points": 6,
+                "publishedPoints": 6,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 3",
+                "questionRank": 3
+              },
+              {
+                "playerId": "marjo",
+                "player": "Marjo",
+                "answer": "1. Piastri 2. Russell 3. Verstappen\n11. Bottas",
+                "points": 6,
+                "publishedPoints": 6,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 3",
+                "questionRank": 3
+              },
+              {
+                "playerId": "kalle",
+                "player": "Kalle",
+                "answer": "1. Leclerc 2. Piastri 3. Norris\n11. Hamilton",
+                "points": 0,
+                "publishedPoints": 0,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 3",
+                "questionRank": 6
+              }
+            ]
+          },
+          {
+            "id": "2026-q02",
+            "number": 2,
+            "topic": "Voitot",
+            "text": "Kuka voittaa eniten kilpailuja ja kuinka monta?\nKetkä kaikki voittavat vähintään yhden kilpailun?",
+            "scoring": {
+              "original": "Kuljettaja +1, määrä +5 (lähin +1)\nOikea +3, väärä -1, puuttuva -2",
+              "resultsPresentation": "",
+              "applied": "Kuljettaja +1, määrä +5 (lähin +1)\nOikea +3, väärä -1, puuttuva -2"
+            },
+            "correctAnswer": "Antonelli (10)\nAntonelli, Verstappen, Norris, Piastri, Russell, Leclerc, Hamilton",
+            "bingoStatements": "",
+            "notes": "",
+            "sources": {
+              "questions": "F1-ennustukset 2026.pptx / dia 4",
+              "results": "F1-ennustustulokset 2026.pptx / dia 4"
+            },
+            "answers": [
+              {
+                "playerId": "oskari",
+                "player": "Oskari",
+                "answer": "1. Verstappen (7)\nPiastri, Norris, Russell, Leclerc",
+                "points": 7,
+                "publishedPoints": 7,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 4",
+                "questionRank": 2
+              },
+              {
+                "playerId": "ducky",
+                "player": "Ducky",
+                "answer": "1. Verstappen (18)\nPiastri, Norris, Leclerc, Hamilton",
+                "points": 7,
+                "publishedPoints": 7,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 4",
+                "questionRank": 2
+              },
+              {
+                "playerId": "annika",
+                "player": "Annika",
+                "answer": "1. Norris (8)\nVerstappen, Russell, Leclerc, Hülkenberg, Bottas",
+                "points": 7,
+                "publishedPoints": 7,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 4",
+                "questionRank": 2
+              },
+              {
+                "playerId": "santeri",
+                "player": "Santeri",
+                "answer": "1. Piastri (7)\nNorris, Russell, Verstappen, Leclerc, Alonso",
+                "points": 7,
+                "publishedPoints": 7,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 4",
+                "questionRank": 2
+              },
+              {
+                "playerId": "marjo",
+                "player": "Marjo",
+                "answer": "1. Piastri (8)\nNorris, Russell, Verstappen, Leclerc, Alonso",
+                "points": 8,
+                "publishedPoints": 8,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 4",
+                "questionRank": 1
+              },
+              {
+                "playerId": "kalle",
+                "player": "Kalle",
+                "answer": "1. Piastri (6)\nVerstappen, Leclerc, Hamilton",
+                "points": 3,
+                "publishedPoints": 3,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 4",
+                "questionRank": 6
+              }
+            ]
+          },
+          {
+            "id": "2026-q03",
+            "number": 3,
+            "topic": "Podiumit",
+            "text": "Kuka saa eniten podiumeja ja kuinka monta?\nKetkä kaikki ovat vähintään kerran podiumilla?",
+            "scoring": {
+              "original": "Kuljettaja +1, määrä +5 (lähin +1)\nOikea +3, väärä -1, puuttuva -2",
+              "resultsPresentation": "",
+              "applied": "Kuljettaja +1, määrä +5 (lähin +1)\nOikea +3, väärä -1, puuttuva -2"
+            },
+            "correctAnswer": "Antonelli (18)\nAntonelli, Verstappen, Norris, Piastri, Russell, Leclerc, Hamilton, Hadjar",
+            "bingoStatements": "",
+            "notes": "",
+            "sources": {
+              "questions": "F1-ennustukset 2026.pptx / dia 5",
+              "results": "F1-ennustustulokset 2026.pptx / dia 5"
+            },
+            "answers": [
+              {
+                "playerId": "oskari",
+                "player": "Oskari",
+                "answer": "1. Norris (19)\nPiastri, Russell, Antonelli, Verstappen, Leclerc",
+                "points": 14,
+                "publishedPoints": 14,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 5",
+                "questionRank": 3
+              },
+              {
+                "playerId": "ducky",
+                "player": "Ducky",
+                "answer": "1. Verstappen (18)\nPiastri, Norris, Russell, Leclerc, Hamilton",
+                "points": 19,
+                "publishedPoints": 19,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 5",
+                "questionRank": 2
+              },
+              {
+                "playerId": "annika",
+                "player": "Annika",
+                "answer": "1. Russell (15)\nNorris, Verstappen, Leclerc, Hamilton, Sainz, Hülkenberg, Bottas, Perez",
+                "points": 5,
+                "publishedPoints": 8,
+                "pointsDelta": -3,
+                "source": "F1-ennustustulokset 2026.pptx / dia 5",
+                "questionRank": 6
+              },
+              {
+                "playerId": "santeri",
+                "player": "Santeri",
+                "answer": "1. Verstappen (15)\nPiastri, Norris, Russell, Antonelli, Hadjar, Leclerc, Hamilton, Alonso, Sainz, Gasly",
+                "points": 21,
+                "publishedPoints": 21,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 5",
+                "questionRank": 1
+              },
+              {
+                "playerId": "marjo",
+                "player": "Marjo",
+                "answer": "1. Norris (15)\nPiastri, Russell, Antonelli, Verstappen, Leclerc, Alonso, Bottas",
+                "points": 12,
+                "publishedPoints": 12,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 5",
+                "questionRank": 4
+              },
+              {
+                "playerId": "kalle",
+                "player": "Kalle",
+                "answer": "1. Piastri (15)\nNorris, Verstappen, Leclerc, Hamilton",
+                "points": 9,
+                "publishedPoints": 9,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 5",
+                "questionRank": 5
+              }
+            ]
+          },
+          {
+            "id": "2026-q04",
+            "number": 4,
+            "topic": "Paalupaikat",
+            "text": "Ketkä kolme saavat eniten paalupaikkoja?\nKuka keskikastin kuljettajista pääsee lähimmäs paalupaikkaa?\n(Muut tallit paitsi McLaren, Mercedes, Red Bull ja Ferrari)",
+            "scoring": {
+              "original": "Paalupaikka +1\nKuljettaja +5 (1 ohi +3, 2 ohi +1)",
+              "resultsPresentation": "",
+              "applied": "Paalupaikka +1\nKuljettaja +5 (1 ohi +3, 2 ohi +1)"
+            },
+            "correctAnswer": "Antonelli (7), Russell (6), Norris (4)\nGasly",
+            "bingoStatements": "",
+            "notes": "",
+            "sources": {
+              "questions": "F1-ennustukset 2026.pptx / dia 6",
+              "results": "F1-ennustustulokset 2026.pptx / dia 6"
+            },
+            "answers": [
+              {
+                "playerId": "oskari",
+                "player": "Oskari",
+                "answer": "Piastri (0), Norris (4), Verstappen (3)\nAlbon",
+                "points": 7,
+                "publishedPoints": 7,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 6",
+                "questionRank": 4
+              },
+              {
+                "playerId": "ducky",
+                "player": "Ducky",
+                "answer": "Piastri (0), Norris (4), Verstappen (3)\nSainz",
+                "points": 7,
+                "publishedPoints": 7,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 6",
+                "questionRank": 4
+              },
+              {
+                "playerId": "annika",
+                "player": "Annika",
+                "answer": "Norris (4), Russell (6), Bottas (0)\nAlonso",
+                "points": 10,
+                "publishedPoints": 10,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 6",
+                "questionRank": 1
+              },
+              {
+                "playerId": "santeri",
+                "player": "Santeri",
+                "answer": "Piastri (0), Verstappen (3), Russell (6)\nSainz",
+                "points": 9,
+                "publishedPoints": 9,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 6",
+                "questionRank": 3
+              },
+              {
+                "playerId": "marjo",
+                "player": "Marjo",
+                "answer": "Piastri (0), Norris (4), Russell (6)\nAlonso",
+                "points": 10,
+                "publishedPoints": 10,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 6",
+                "questionRank": 1
+              },
+              {
+                "playerId": "kalle",
+                "player": "Kalle",
+                "answer": "Piastri (0), Norris (4), Verstappen (3)\nOcon",
+                "points": 7,
+                "publishedPoints": 7,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 6",
+                "questionRank": 4
+              }
+            ]
+          },
+          {
+            "id": "2026-q05",
+            "number": 5,
+            "topic": "Nopeimmat kierrokset ja sprintit",
+            "text": "Ketkä kolme ajavat eniten nopeimpia kierroksia?\nKetkä ovat kolme parasta sprinteissä?",
+            "scoring": {
+              "original": "Nopein kierros +1\nKuljettaja +3, sija +1",
+              "resultsPresentation": "",
+              "applied": "Nopein kierros +1\nKuljettaja +3, sija +1"
+            },
+            "correctAnswer": "Antonelli (9), Leclerc (4), Verstappen (3)\n1. Russell (34/3), 2. Leclerc (34/0), 3. Norris (33/1)",
+            "bingoStatements": "",
+            "notes": "",
+            "sources": {
+              "questions": "F1-ennustukset 2026.pptx / dia 7",
+              "results": "F1-ennustustulokset 2026.pptx / dia 7"
+            },
+            "answers": [
+              {
+                "playerId": "oskari",
+                "player": "Oskari",
+                "answer": "Piastri (0), Norris (2), Verstappen (3)\n1. Verstappen 2. Piastri 3. Russell",
+                "points": 8,
+                "publishedPoints": 8,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 7",
+                "questionRank": 5
+              },
+              {
+                "playerId": "ducky",
+                "player": "Ducky",
+                "answer": "Norris (2), Verstappen (3), Leclerc (4)\n1. Verstappen 2. Norris 3. Russell",
+                "points": 15,
+                "publishedPoints": 15,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 7",
+                "questionRank": 1
+              },
+              {
+                "playerId": "annika",
+                "player": "Annika",
+                "answer": "Verstappen (3), Leclerc (4), Perez (0)\n1. Sainz 2. Hamilton 3. Norris",
+                "points": 11,
+                "publishedPoints": 11,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 7",
+                "questionRank": 2
+              },
+              {
+                "playerId": "santeri",
+                "player": "Santeri",
+                "answer": "Norris (2), Verstappen (3), Leclerc (4)\n1. Piastri 2. Verstappen 3. Sainz",
+                "points": 9,
+                "publishedPoints": 9,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 7",
+                "questionRank": 4
+              },
+              {
+                "playerId": "marjo",
+                "player": "Marjo",
+                "answer": "Piastri (0), Norris (2), Verstappen (3)\n1. Verstappen 2. Antonelli 3. Piastri",
+                "points": 5,
+                "publishedPoints": 5,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 7",
+                "questionRank": 6
+              },
+              {
+                "playerId": "kalle",
+                "player": "Kalle",
+                "answer": "Piastri (0), Verstappen (3), Leclerc (4)\n1. Verstappen 2. Piastri 3. Leclerc",
+                "points": 10,
+                "publishedPoints": 10,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 7",
+                "questionRank": 3
+              }
+            ]
+          },
+          {
+            "id": "2026-q06",
+            "number": 6,
+            "topic": "Tallit",
+            "text": "Mitkä ovat viisi parasta tallia?\nMikä talli saa vähiten pisteitä ja montako?",
+            "scoring": {
+              "original": "Talli +3, sija +1\nTalli +3 (1 ohi +2, 2 ohi +1), pisteet +5",
+              "resultsPresentation": "",
+              "applied": "Talli +3, sija +1\nTalli +3 (1 ohi +2, 2 ohi +1), pisteet +5"
+            },
+            "correctAnswer": "1. Mercedes, 2. Ferrari, 3. Red Bull, 4. McLaren, 5. Racing Bulls\n11. Cadillac (0), 10. Aston Martin, 9. Williams",
+            "bingoStatements": "",
+            "notes": "",
+            "sources": {
+              "questions": "F1-ennustukset 2026.pptx / dia 8",
+              "results": "F1-ennustustulokset 2026.pptx / dia 8"
+            },
+            "answers": [
+              {
+                "playerId": "oskari",
+                "player": "Oskari",
+                "answer": "1. McLaren 2. Red Bull 3. Mercedes 4. Ferrari 5. Williams\n11. Alpine (8)",
+                "points": 8,
+                "publishedPoints": 8,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 8",
+                "questionRank": 4
+              },
+              {
+                "playerId": "ducky",
+                "player": "Ducky",
+                "answer": "1. McLaren 2. Red Bull 3. Mercedes 4. Ferrari 5. Aston Martin\n11. Alpine (10)",
+                "points": 8,
+                "publishedPoints": 8,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 8",
+                "questionRank": 4
+              },
+              {
+                "playerId": "annika",
+                "player": "Annika",
+                "answer": "1. Mercedes 2. Red Bull 3. McLaren 4. Aston Martin 5. Ferrari\n11. Audi (5)",
+                "points": 10,
+                "publishedPoints": 10,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 8",
+                "questionRank": 1
+              },
+              {
+                "playerId": "santeri",
+                "player": "Santeri",
+                "answer": "1. Mercedes 2. McLaren 3. Ferrari 4. Aston Martin 5. Red Bull\n11. Racing Bulls (6)",
+                "points": 9,
+                "publishedPoints": 9,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 8",
+                "questionRank": 2
+              },
+              {
+                "playerId": "marjo",
+                "player": "Marjo",
+                "answer": "1. McLaren 2. Mercedes 3. Red Bull 4. Ferrari 5. Aston Martin\n11. Audi (6)",
+                "points": 9,
+                "publishedPoints": 9,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 8",
+                "questionRank": 2
+              },
+              {
+                "playerId": "kalle",
+                "player": "Kalle",
+                "answer": "1. McLaren 2. Red Bull 3. Ferrari 4. Williams 5. Mercedes\n11. ()",
+                "points": 8,
+                "publishedPoints": 8,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 8",
+                "questionRank": 4
+              }
+            ]
+          },
+          {
+            "id": "2026-q07",
+            "number": 7,
+            "topic": "Tallikaverit",
+            "text": "Kuka voittaa tallikaverinsa useimmin aika-ajoissa?\nKuka voittaa tallikaverinsa useimmin kilpailuissa?\nMinkä tallin kuljettajien piste-ero on suurin (%)?\n(Kun molemmat ovat osallistuneet aika-ajoon ja kilpailuun)",
+            "scoring": {
+              "original": "Voitot – häviöt = (-24 - +24)\nVoitot – häviöt = (-24 - +24)\nTalli +5 (toinen +3, kolmas +1)",
+              "resultsPresentation": "",
+              "applied": "Voitot – häviöt = (-24 - +24)\nVoitot – häviöt = (-24 - +24)\nTalli +5 (toinen +3, kolmas +1)"
+            },
+            "correctAnswer": "Alonso (19–2)\nVerstappen (19–4)\nAston Martin (100 %)",
+            "bingoStatements": "",
+            "notes": "",
+            "sources": {
+              "questions": "F1-ennustukset 2026.pptx / dia 9",
+              "results": "F1-ennustustulokset 2026.pptx / dia 9"
+            },
+            "answers": [
+              {
+                "playerId": "oskari",
+                "player": "Oskari",
+                "answer": "A: Verstappen (16-6) = +10\nK: Verstappen (19-4) = +15\nRed Bull",
+                "points": 26,
+                "publishedPoints": 26,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 9",
+                "questionRank": 1
+              },
+              {
+                "playerId": "ducky",
+                "player": "Ducky",
+                "answer": "A: Verstappen (16-6) = +10\nK: Verstappen (19-4) = +15\nRed Bull",
+                "points": 26,
+                "publishedPoints": 26,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 9",
+                "questionRank": 1
+              },
+              {
+                "playerId": "annika",
+                "player": "Annika",
+                "answer": "A: Gasly (18-5) = +13\nK: Ocon (7-10) = -3\nRed Bull",
+                "points": 11,
+                "publishedPoints": 11,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 9",
+                "questionRank": 4
+              },
+              {
+                "playerId": "santeri",
+                "player": "Santeri",
+                "answer": "A: Russell (10-13) = -3\nK: Verstappen (19-4) = +15\nAlpine",
+                "points": 12,
+                "publishedPoints": 12,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 9",
+                "questionRank": 3
+              },
+              {
+                "playerId": "marjo",
+                "player": "Marjo",
+                "answer": "A: Lawson (10-10) = +0\nK: Ocon (7-10) = -3\nAlpine",
+                "points": -3,
+                "publishedPoints": -3,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 9",
+                "questionRank": 6
+              },
+              {
+                "playerId": "kalle",
+                "player": "Kalle",
+                "answer": "A: Verstappen (16-6) = +10\nK: Leclerc (10-13) = -3\nRed Bull",
+                "points": 8,
+                "publishedPoints": 8,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 9",
+                "questionRank": 5
+              }
+            ]
+          },
+          {
+            "id": "2026-q08",
+            "number": 8,
+            "topic": "Keskeytykset",
+            "text": "Ketkä kolme keskeyttävät useimmin?\nKuinka monta kilpailua ilman yhtäkään keskeytystä?\nMikä on suurin määrä keskeytyksiä yhdessä kilpailussa?\n(Riittää kun ajaa yli 90% kisapituudesta)",
+            "scoring": {
+              "original": "Keskeytys +1\nOikein +3 (lähin +1)\nOikein +3 (lähin +1)",
+              "resultsPresentation": "",
+              "applied": "Keskeytys +1\nOikein +3 (lähin +1)\nOikein +3 (lähin +1)"
+            },
+            "correctAnswer": "Stroll (14), Bottas (12), Alonso (9)\nIlman keskeytyksiä: 0\nEniten keskeytyksiä: 7",
+            "bingoStatements": "",
+            "notes": "",
+            "sources": {
+              "questions": "F1-ennustukset 2026.pptx / dia 10",
+              "results": "F1-ennustustulokset 2026.pptx / dia 10"
+            },
+            "answers": [
+              {
+                "playerId": "oskari",
+                "player": "Oskari",
+                "answer": "Stroll (14), Alonso (9), Colapinto (3)\nIlman: 3\nEniten: 8",
+                "points": 27,
+                "publishedPoints": 27,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 10",
+                "questionRank": 1
+              },
+              {
+                "playerId": "ducky",
+                "player": "Ducky",
+                "answer": "Albon (8), Lindblad (5), Ocon (1)\nIlman: 6\nEniten: 3",
+                "points": 14,
+                "publishedPoints": 14,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 10",
+                "questionRank": 5
+              },
+              {
+                "playerId": "annika",
+                "player": "Annika",
+                "answer": "Lindblad (5), Bearman (6), Bortoleto (3)\nIlman: 3\nEniten: 5",
+                "points": 15,
+                "publishedPoints": 15,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 10",
+                "questionRank": 3
+              },
+              {
+                "playerId": "santeri",
+                "player": "Santeri",
+                "answer": "Hamilton (1), Lindblad (5), Colapinto (3)\nIlman: 3\nEniten: 7",
+                "points": 13,
+                "publishedPoints": 13,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 10",
+                "questionRank": 6
+              },
+              {
+                "playerId": "marjo",
+                "player": "Marjo",
+                "answer": "Lindblad (5), Bearman (6), Colapinto (3)\nIlman: 3\nEniten: 6",
+                "points": 15,
+                "publishedPoints": 15,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 10",
+                "questionRank": 3
+              },
+              {
+                "playerId": "kalle",
+                "player": "Kalle",
+                "answer": "Bottas (12), Perez (6)\nIlman: 3\nEniten: 11",
+                "points": 19,
+                "publishedPoints": 19,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 10",
+                "questionRank": 2
+              }
+            ]
+          },
+          {
+            "id": "2026-q09",
+            "number": 9,
+            "topic": "Kehitys",
+            "text": "Mikä talli kehittyy eniten kaudesta 2025?\nKetkä 3 kuljettajaa kehittyvät eniten kaudesta 2025?\nKuka kuljettajista kehittyy vähiten kaudesta 2025?",
+            "scoring": {
+              "original": "Talli +5 (toinen +3, kolmas +1)\nKuljettaja +5, sija +1\nKuljettaja +10 (1 ohi +8, 2: +5, 3: +3, 4: +2, 5: +1)",
+              "resultsPresentation": "",
+              "applied": "Talli +5 (toinen +3, kolmas +1)\nKuljettaja +5, sija +1\nKuljettaja +10 (1 ohi +8, 2: +5, 3: +3, 4: +2, 5: +1)"
+            },
+            "correctAnswer": "Alpine\n1. Antonelli, 2. Hadjar, 3. Gasly\nStroll",
+            "bingoStatements": "",
+            "notes": "",
+            "sources": {
+              "questions": "F1-ennustukset 2026.pptx / dia 11",
+              "results": "F1-ennustustulokset 2026.pptx / dia 11"
+            },
+            "answers": [
+              {
+                "playerId": "oskari",
+                "player": "Oskari",
+                "answer": "1. Audi\n1. Hülkenberg 2. Colapinto 3. Bortoleto\n22. Norris",
+                "points": 0,
+                "publishedPoints": 0,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 11",
+                "questionRank": 3
+              },
+              {
+                "playerId": "ducky",
+                "player": "Ducky",
+                "answer": "1. Audi\n1. Leclerc 2. Lawson 3. Verstappen\n22. Piastri",
+                "points": 0,
+                "publishedPoints": 0,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 11",
+                "questionRank": 3
+              },
+              {
+                "playerId": "annika",
+                "player": "Annika",
+                "answer": "1. Red Bull\n1.",
+                "points": 0,
+                "publishedPoints": 0,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 11",
+                "questionRank": 3
+              },
+              {
+                "playerId": "santeri",
+                "player": "Santeri",
+                "answer": "1. Aston Martin\n1. Hülkenberg 2. Gasly 3. Alonso\n22. Verstappen",
+                "points": 3,
+                "publishedPoints": 3,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 11",
+                "questionRank": 2
+              },
+              {
+                "playerId": "marjo",
+                "player": "Marjo",
+                "answer": "1. Racing Bulls\n1. Piastri 2. Russell 3. Norris\n22. Verstappen",
+                "points": 0,
+                "publishedPoints": 0,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 11",
+                "questionRank": 3
+              },
+              {
+                "playerId": "kalle",
+                "player": "Kalle",
+                "answer": "1. Alpine\n1. Albon 2. Hamilton 3. Hadjar\n22. Alonso",
+                "points": 8,
+                "publishedPoints": 8,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 11",
+                "questionRank": 1
+              }
+            ]
+          },
+          {
+            "id": "2026-q10",
+            "number": 10,
+            "topic": "Muutokset",
+            "text": "Minkä kolmen tallin kuljettajat vaihtuvat?\nKuinka monta uutta kuljettajaa ajaa kauden 2026 jälkeen?\nKuinka monta eri kuljettajaa ajaa kaudella 2026?",
+            "scoring": {
+              "original": "Kuljettaja +3\nOikein +5\nOikein +5",
+              "resultsPresentation": "",
+              "applied": "Kuljettaja +3\nOikein +5\nOikein +5"
+            },
+            "correctAnswer": "Haas (Ocon → Camara)\nUusia kuljettajia: 1\nEri kuljettajia: 25",
+            "bingoStatements": "",
+            "notes": "",
+            "sources": {
+              "questions": "F1-ennustukset 2026.pptx / dia 12",
+              "results": "F1-ennustustulokset 2026.pptx / dia 12"
+            },
+            "answers": [
+              {
+                "playerId": "oskari",
+                "player": "Oskari",
+                "answer": "Williams (0), Racing Bulls (), Aston Martin (0)\nUudet: 2\nEri: 24",
+                "points": 0,
+                "publishedPoints": 0,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 12",
+                "questionRank": 1
+              },
+              {
+                "playerId": "ducky",
+                "player": "Ducky",
+                "answer": "Red Bull (0), Ferrari (0), Audi (0)\nUudet: 3\nEri: 23",
+                "points": 0,
+                "publishedPoints": 0,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 12",
+                "questionRank": 1
+              },
+              {
+                "playerId": "annika",
+                "player": "Annika",
+                "answer": "Aston Martin (0), Audi (0), Alpine (0)\nUudet: 3\nEri: 23",
+                "points": 0,
+                "publishedPoints": 0,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 12",
+                "questionRank": 1
+              },
+              {
+                "playerId": "santeri",
+                "player": "Santeri",
+                "answer": "Ferrari (0), Racing Bulls (), Audi (0)\nUudet: 2\nEri: 22",
+                "points": 0,
+                "publishedPoints": 0,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 12",
+                "questionRank": 1
+              },
+              {
+                "playerId": "marjo",
+                "player": "Marjo",
+                "answer": "Ferrari (0), Aston Martin (0), Alpine (0)\nUudet: 4\nEri: 23",
+                "points": 0,
+                "publishedPoints": 0,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 12",
+                "questionRank": 1
+              },
+              {
+                "playerId": "kalle",
+                "player": "Kalle",
+                "answer": "Ferrari (0), Aston Martin (0), Audi (0)\nUudet: 4\nEri: 23",
+                "points": 0,
+                "publishedPoints": 0,
+                "pointsDelta": 0,
+                "source": "F1-ennustustulokset 2026.pptx / dia 12",
+                "questionRank": 1
+              }
+            ]
+          },
+          {
+            "id": "2026-q11",
+            "number": 11,
+            "topic": "Bingo",
+            "text": "Laita haluamasi tapahtumat 3x3 ruudukkoon haluamaasi järjestykseen.",
+            "scoring": {
+              "original": "Oikea +1, Bingo +5",
+              "resultsPresentation": "",
+              "applied": "Bingo +5; vaaka/pysty/diagonaali ja +1/oikea ruutu"
+            },
+            "correctAnswer": "Vihreät ruudut: oikein. Bingo +5, oikea ruutu +1.",
+            "bingoStatements": "(Sk, Se)\nBottas voittaa Perezin aika-ajoissa ja kisoissa. (Bk, Be)\nKaikille eri moottoreille podium. (Pk, Pe)\nMcLaren saa puolet vähemmän pisteitä kuin 2025. (Mk, Me)\nEnsimmäiset 5 kisaa: 5 eri voittajaa tai sama voittaja. (5k, 5e)\nCadillac saa enemmän pisteitä kuin Haas 2016. (Ck, Ce)\nJoku kuski jää joka aika-ajossa ensimmäiseen osioon. (Jk, Je)\nVerstappen voittaa sadekilpailun. (Vk, Ve)\nJoku kuski voittaa 1. maailmanmestaruutensa (1k, 1e)\nFerrarille tuplakeskeytys tai -hylkäys. (Fk, Fe)\nVähintään 1 podium ilman alle 30-vuotiaita kuskeja. (30k, 30e)\nMolemmat Red Bull -kuskit voittavat kisan. (Rk, Re)",
+            "notes": "Ruudut tarkistettu esityksen värimerkinnöistä; vaaka-, pysty- ja vinorivit lasketaan.",
+            "sources": {
+              "questions": "F1-ennustukset 2026.pptx / dia 13",
+              "results": ""
+            },
+            "answers": [
+              {
+                "playerId": "ducky",
+                "player": "Ducky",
+                "answer": "Voitto/paalu sprintissä eikä kisassa | Cadillacille enemmän pisteitä | McLarenille ei puolet vähemmän\nKaikille moottoreille podium | Bottas ei voita Pereziä | Ei podiumia ilman alle 30-vuotiaita\nMolemmille Red Bulleille voitto | 5 kisassa sama tai eri voittaja | Joku jää aina aika-ajon 1. osioon",
+                "points": 9,
+                "publishedPoints": 9,
+                "pointsDelta": 0,
+                "bingo": {
+                  "squares": [
+                    {
+                      "row": 1,
+                      "column": 1,
+                      "prediction": "Voitto/paalu sprintissä eikä kisassa",
+                      "correct": false
+                    },
+                    {
+                      "row": 1,
+                      "column": 2,
+                      "prediction": "Cadillacille enemmän pisteitä",
+                      "correct": false
+                    },
+                    {
+                      "row": 1,
+                      "column": 3,
+                      "prediction": "McLarenille ei puolet vähemmän",
+                      "correct": true
+                    },
+                    {
+                      "row": 2,
+                      "column": 1,
+                      "prediction": "Kaikille moottoreille podium",
+                      "correct": false
+                    },
+                    {
+                      "row": 2,
+                      "column": 2,
+                      "prediction": "Bottas ei voita Pereziä",
+                      "correct": true
+                    },
+                    {
+                      "row": 2,
+                      "column": 3,
+                      "prediction": "Ei podiumia ilman alle 30-vuotiaita",
+                      "correct": true
+                    },
+                    {
+                      "row": 3,
+                      "column": 1,
+                      "prediction": "Molemmille Red Bulleille voitto",
+                      "correct": false
+                    },
+                    {
+                      "row": 3,
+                      "column": 2,
+                      "prediction": "5 kisassa sama tai eri voittaja",
+                      "correct": false
+                    },
+                    {
+                      "row": 3,
+                      "column": 3,
+                      "prediction": "Joku jää aina aika-ajon 1. osioon",
+                      "correct": true
+                    }
+                  ],
+                  "validGrid": true,
+                  "numberCorrect": 4,
+                  "lines": 1,
+                  "calculatedPoints": 9,
+                  "pointsPerCorrectSquare": 1,
+                  "diagonalsAllowed": true
+                },
+                "questionRank": 5
+              },
+              {
+                "playerId": "annika",
+                "player": "Annika",
+                "answer": "Kaikille moottoreille ei podiumia | Cadillacille vähemmän pisteitä | Joku jää aina aika-ajon 1. osioon\nEi podiumia ilman alle 30-vuotiaita | Bottas voittaa Perezin | Ferrarille ei tuplahylkäystai keskeytys\nVerstappen voittaa sadekisan | Molemmille Red Bulleille voitto | Kukaan ei voita 1. mestaruutta",
+                "points": 16,
+                "publishedPoints": 16,
+                "pointsDelta": 0,
+                "bingo": {
+                  "squares": [
+                    {
+                      "row": 1,
+                      "column": 1,
+                      "prediction": "Kaikille moottoreille ei podiumia",
+                      "correct": true
+                    },
+                    {
+                      "row": 1,
+                      "column": 2,
+                      "prediction": "Cadillacille vähemmän pisteitä",
+                      "correct": true
+                    },
+                    {
+                      "row": 1,
+                      "column": 3,
+                      "prediction": "Joku jää aina aika-ajon 1. osioon",
+                      "correct": true
+                    },
+                    {
+                      "row": 2,
+                      "column": 1,
+                      "prediction": "Ei podiumia ilman alle 30-vuotiaita",
+                      "correct": true
+                    },
+                    {
+                      "row": 2,
+                      "column": 2,
+                      "prediction": "Bottas voittaa Perezin",
+                      "correct": false
+                    },
+                    {
+                      "row": 2,
+                      "column": 3,
+                      "prediction": "Ferrarille ei tuplahylkäystai keskeytys",
+                      "correct": true
+                    },
+                    {
+                      "row": 3,
+                      "column": 1,
+                      "prediction": "Verstappen voittaa sadekisan",
+                      "correct": true
+                    },
+                    {
+                      "row": 3,
+                      "column": 2,
+                      "prediction": "Molemmille Red Bulleille voitto",
+                      "correct": false
+                    },
+                    {
+                      "row": 3,
+                      "column": 3,
+                      "prediction": "Kukaan ei voita 1. mestaruutta",
+                      "correct": false
+                    }
+                  ],
+                  "validGrid": true,
+                  "numberCorrect": 6,
+                  "lines": 2,
+                  "calculatedPoints": 16,
+                  "pointsPerCorrectSquare": 1,
+                  "diagonalsAllowed": true
+                },
+                "questionRank": 1
+              },
+              {
+                "playerId": "santeri",
+                "player": "Santeri",
+                "answer": "Kaikille moottoreille podium | Bottas voittaa Perezin | Ei podiumia ilman alle 30-vuotiaita\n5 kisassa ei samaa tai eri voittajaa | McLarenille ei puolet vähemmän | Cadillacille vähemmän pisteitä\nMolemmille Red Bulleille ei voittoa | Ferrarille tuplahylkäystai keskeytys | Kukaan ei jää aika-ajon 1. osioon aina",
+                "points": 15,
+                "publishedPoints": 15,
+                "pointsDelta": 0,
+                "bingo": {
+                  "squares": [
+                    {
+                      "row": 1,
+                      "column": 1,
+                      "prediction": "Kaikille moottoreille podium",
+                      "correct": false
+                    },
+                    {
+                      "row": 1,
+                      "column": 2,
+                      "prediction": "Bottas voittaa Perezin",
+                      "correct": false
+                    },
+                    {
+                      "row": 1,
+                      "column": 3,
+                      "prediction": "Ei podiumia ilman alle 30-vuotiaita",
+                      "correct": true
+                    },
+                    {
+                      "row": 2,
+                      "column": 1,
+                      "prediction": "5 kisassa ei samaa tai eri voittajaa",
+                      "correct": true
+                    },
+                    {
+                      "row": 2,
+                      "column": 2,
+                      "prediction": "McLarenille ei puolet vähemmän",
+                      "correct": true
+                    },
+                    {
+                      "row": 2,
+                      "column": 3,
+                      "prediction": "Cadillacille vähemmän pisteitä",
+                      "correct": true
+                    },
+                    {
+                      "row": 3,
+                      "column": 1,
+                      "prediction": "Molemmille Red Bulleille ei voittoa",
+                      "correct": true
+                    },
+                    {
+                      "row": 3,
+                      "column": 2,
+                      "prediction": "Ferrarille tuplahylkäystai keskeytys",
+                      "correct": false
+                    },
+                    {
+                      "row": 3,
+                      "column": 3,
+                      "prediction": "Kukaan ei jää aika-ajon 1. osioon aina",
+                      "correct": false
+                    }
+                  ],
+                  "validGrid": true,
+                  "numberCorrect": 5,
+                  "lines": 2,
+                  "calculatedPoints": 15,
+                  "pointsPerCorrectSquare": 1,
+                  "diagonalsAllowed": true
+                },
+                "questionRank": 3
+              },
+              {
+                "playerId": "oskari",
+                "player": "Oskari",
+                "answer": "Kukaan ei voita 1. mestaruutta | Joku jää aina aika-ajon 1. osioon | Ferrarille ei tuplahylkäystai keskeytys\nMcLarenille ei puolet vähemmän | Kaikille moottoreille ei podiumia | Cadillacille vähemmän pisteitä\nVoitto/paalu sprintissä eikä kisassa | Podium ilman alle 30-vuotiaita | Bottas voittaa Perezin",
+                "points": 10,
+                "publishedPoints": 10,
+                "pointsDelta": 0,
+                "bingo": {
+                  "squares": [
+                    {
+                      "row": 1,
+                      "column": 1,
+                      "prediction": "Kukaan ei voita 1. mestaruutta",
+                      "correct": false
+                    },
+                    {
+                      "row": 1,
+                      "column": 2,
+                      "prediction": "Joku jää aina aika-ajon 1. osioon",
+                      "correct": true
+                    },
+                    {
+                      "row": 1,
+                      "column": 3,
+                      "prediction": "Ferrarille ei tuplahylkäystai keskeytys",
+                      "correct": true
+                    },
+                    {
+                      "row": 2,
+                      "column": 1,
+                      "prediction": "McLarenille ei puolet vähemmän",
+                      "correct": true
+                    },
+                    {
+                      "row": 2,
+                      "column": 2,
+                      "prediction": "Kaikille moottoreille ei podiumia",
+                      "correct": true
+                    },
+                    {
+                      "row": 2,
+                      "column": 3,
+                      "prediction": "Cadillacille vähemmän pisteitä",
+                      "correct": true
+                    },
+                    {
+                      "row": 3,
+                      "column": 1,
+                      "prediction": "Voitto/paalu sprintissä eikä kisassa",
+                      "correct": false
+                    },
+                    {
+                      "row": 3,
+                      "column": 2,
+                      "prediction": "Podium ilman alle 30-vuotiaita",
+                      "correct": false
+                    },
+                    {
+                      "row": 3,
+                      "column": 3,
+                      "prediction": "Bottas voittaa Perezin",
+                      "correct": false
+                    }
+                  ],
+                  "validGrid": true,
+                  "numberCorrect": 5,
+                  "lines": 1,
+                  "calculatedPoints": 10,
+                  "pointsPerCorrectSquare": 1,
+                  "diagonalsAllowed": true
+                },
+                "questionRank": 4
+              },
+              {
+                "playerId": "kalle",
+                "player": "Kalle",
+                "answer": "Bottas voittaa Perezin | Verstappen voittaa sadekisan | Ferrarille ei tuplahylkäystai keskeytys\nMcLarenille ei puolet vähemmän | Molemmille Red Bulleille ei voittoa | Kaikille moottoreille ei podiumia\nCadillacille enemmän pisteitä | Kellekään ei vain sprintti- paalu/voitto | Podium ilman alle 30-vuotiaita",
+                "points": 16,
+                "publishedPoints": 16,
+                "pointsDelta": 0,
+                "bingo": {
+                  "squares": [
+                    {
+                      "row": 1,
+                      "column": 1,
+                      "prediction": "Bottas voittaa Perezin",
+                      "correct": false
+                    },
+                    {
+                      "row": 1,
+                      "column": 2,
+                      "prediction": "Verstappen voittaa sadekisan",
+                      "correct": true
+                    },
+                    {
+                      "row": 1,
+                      "column": 3,
+                      "prediction": "Ferrarille ei tuplahylkäystai keskeytys",
+                      "correct": true
+                    },
+                    {
+                      "row": 2,
+                      "column": 1,
+                      "prediction": "McLarenille ei puolet vähemmän",
+                      "correct": true
+                    },
+                    {
+                      "row": 2,
+                      "column": 2,
+                      "prediction": "Molemmille Red Bulleille ei voittoa",
+                      "correct": true
+                    },
+                    {
+                      "row": 2,
+                      "column": 3,
+                      "prediction": "Kaikille moottoreille ei podiumia",
+                      "correct": true
+                    },
+                    {
+                      "row": 3,
+                      "column": 1,
+                      "prediction": "Cadillacille enemmän pisteitä",
+                      "correct": false
+                    },
+                    {
+                      "row": 3,
+                      "column": 2,
+                      "prediction": "Kellekään ei vain sprintti- paalu/voitto",
+                      "correct": true
+                    },
+                    {
+                      "row": 3,
+                      "column": 3,
+                      "prediction": "Podium ilman alle 30-vuotiaita",
+                      "correct": false
+                    }
+                  ],
+                  "validGrid": true,
+                  "numberCorrect": 6,
+                  "lines": 2,
+                  "calculatedPoints": 16,
+                  "pointsPerCorrectSquare": 1,
+                  "diagonalsAllowed": true
+                },
+                "questionRank": 1
+              },
+              {
+                "playerId": "marjo",
+                "player": "Marjo",
+                "answer": "Bottas voittaa Perezin | Molemmille Red Bulleille ei voittoa | Cadillacille enemmän pisteitä\nVoitto/paalu sprintissä eikä kisassa | Joku voittaa 1. mestaruuden | Kukaan ei jää aika-ajon 1. osioon aina\nEi podiumia ilman alle 30-vuotiaita | McLarenille puolet vähemmän | Verstappen voittaa sadekisan",
+                "points": 4,
+                "publishedPoints": 4,
+                "pointsDelta": 0,
+                "bingo": {
+                  "squares": [
+                    {
+                      "row": 1,
+                      "column": 1,
+                      "prediction": "Bottas voittaa Perezin",
+                      "correct": false
+                    },
+                    {
+                      "row": 1,
+                      "column": 2,
+                      "prediction": "Molemmille Red Bulleille ei voittoa",
+                      "correct": true
+                    },
+                    {
+                      "row": 1,
+                      "column": 3,
+                      "prediction": "Cadillacille enemmän pisteitä",
+                      "correct": false
+                    },
+                    {
+                      "row": 2,
+                      "column": 1,
+                      "prediction": "Voitto/paalu sprintissä eikä kisassa",
+                      "correct": false
+                    },
+                    {
+                      "row": 2,
+                      "column": 2,
+                      "prediction": "Joku voittaa 1. mestaruuden",
+                      "correct": true
+                    },
+                    {
+                      "row": 2,
+                      "column": 3,
+                      "prediction": "Kukaan ei jää aika-ajon 1. osioon aina",
+                      "correct": false
+                    },
+                    {
+                      "row": 3,
+                      "column": 1,
+                      "prediction": "Ei podiumia ilman alle 30-vuotiaita",
+                      "correct": true
+                    },
+                    {
+                      "row": 3,
+                      "column": 2,
+                      "prediction": "McLarenille puolet vähemmän",
+                      "correct": false
+                    },
+                    {
+                      "row": 3,
+                      "column": 3,
+                      "prediction": "Verstappen voittaa sadekisan",
+                      "correct": true
+                    }
+                  ],
+                  "validGrid": true,
+                  "numberCorrect": 4,
+                  "lines": 0,
+                  "calculatedPoints": 4,
+                  "pointsPerCorrectSquare": 1,
+                  "diagonalsAllowed": true
+                },
+                "questionRank": 6
+              }
+            ]
+          }
+        ],
+        "maximumPoints": 314
+      },
+      "categories": [
+        {
+          "name": "Maailmanmestaruus 2026",
+          "questions": [
+            "Ketkä ovat kolme parasta kuljettajaa?\nKuka on 11. kuljettaja loppupisteissä?"
+          ],
+          "blocks": [
+            {
+              "table": {
+                "type": "answers",
+                "label": "Ketkä ovat kolme parasta kuljettajaa?\nKuka on 11. kuljettaja loppupisteissä?",
+                "columns": [
+                  {
+                    "label": "Pelaaja"
+                  },
+                  {
+                    "label": "Vastaus"
+                  },
+                  {
+                    "label": "Pisteet"
+                  }
+                ],
+                "rows": [
+                  {
+                    "player": "Oskari",
+                    "values": [
+                      {
+                        "player": "Oskari"
+                      },
+                      "1. Verstappen 2. Norris 3. Russell\n11. Alonso",
+                      7
+                    ]
+                  },
+                  {
+                    "player": "Ducky",
+                    "values": [
+                      {
+                        "player": "Ducky"
+                      },
+                      "1. Verstappen 2. Norris 3. Leclerc\n11. Gasly",
+                      6
+                    ]
+                  },
+                  {
+                    "player": "Annika",
+                    "values": [
+                      {
+                        "player": "Annika"
+                      },
+                      "1. Russell 2. Norris 3. Verstappen\n11. Lawson",
+                      7
+                    ]
+                  },
+                  {
+                    "player": "Santeri",
+                    "values": [
+                      {
+                        "player": "Santeri"
+                      },
+                      "1. Piastri 2. Russell 3. Verstappen\n11. Stroll",
+                      6
+                    ]
+                  },
+                  {
+                    "player": "Marjo",
+                    "values": [
+                      {
+                        "player": "Marjo"
+                      },
+                      "1. Piastri 2. Russell 3. Verstappen\n11. Bottas",
+                      6
+                    ]
+                  },
+                  {
+                    "player": "Kalle",
+                    "values": [
+                      {
+                        "player": "Kalle"
+                      },
+                      "1. Leclerc 2. Piastri 3. Norris\n11. Hamilton",
+                      0
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Voitot",
+          "questions": [
+            "Kuka voittaa eniten kilpailuja ja kuinka monta?\nKetkä kaikki voittavat vähintään yhden kilpailun?"
+          ],
+          "blocks": [
+            {
+              "table": {
+                "type": "answers",
+                "label": "Kuka voittaa eniten kilpailuja ja kuinka monta?\nKetkä kaikki voittavat vähintään yhden kilpailun?",
+                "columns": [
+                  {
+                    "label": "Pelaaja"
+                  },
+                  {
+                    "label": "Vastaus"
+                  },
+                  {
+                    "label": "Pisteet"
+                  }
+                ],
+                "rows": [
+                  {
+                    "player": "Oskari",
+                    "values": [
+                      {
+                        "player": "Oskari"
+                      },
+                      "1. Verstappen (7)\nPiastri, Norris, Russell, Leclerc",
+                      7
+                    ]
+                  },
+                  {
+                    "player": "Ducky",
+                    "values": [
+                      {
+                        "player": "Ducky"
+                      },
+                      "1. Verstappen (18)\nPiastri, Norris, Leclerc, Hamilton",
+                      7
+                    ]
+                  },
+                  {
+                    "player": "Annika",
+                    "values": [
+                      {
+                        "player": "Annika"
+                      },
+                      "1. Norris (8)\nVerstappen, Russell, Leclerc, Hülkenberg, Bottas",
+                      7
+                    ]
+                  },
+                  {
+                    "player": "Santeri",
+                    "values": [
+                      {
+                        "player": "Santeri"
+                      },
+                      "1. Piastri (7)\nNorris, Russell, Verstappen, Leclerc, Alonso",
+                      7
+                    ]
+                  },
+                  {
+                    "player": "Marjo",
+                    "values": [
+                      {
+                        "player": "Marjo"
+                      },
+                      "1. Piastri (8)\nNorris, Russell, Verstappen, Leclerc, Alonso",
+                      8
+                    ]
+                  },
+                  {
+                    "player": "Kalle",
+                    "values": [
+                      {
+                        "player": "Kalle"
+                      },
+                      "1. Piastri (6)\nVerstappen, Leclerc, Hamilton",
+                      3
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Podiumit",
+          "questions": [
+            "Kuka saa eniten podiumeja ja kuinka monta?\nKetkä kaikki ovat vähintään kerran podiumilla?"
+          ],
+          "blocks": [
+            {
+              "table": {
+                "type": "answers",
+                "label": "Kuka saa eniten podiumeja ja kuinka monta?\nKetkä kaikki ovat vähintään kerran podiumilla?",
+                "columns": [
+                  {
+                    "label": "Pelaaja"
+                  },
+                  {
+                    "label": "Vastaus"
+                  },
+                  {
+                    "label": "Pisteet"
+                  }
+                ],
+                "rows": [
+                  {
+                    "player": "Oskari",
+                    "values": [
+                      {
+                        "player": "Oskari"
+                      },
+                      "1. Norris (19)\nPiastri, Russell, Antonelli, Verstappen, Leclerc",
+                      14
+                    ]
+                  },
+                  {
+                    "player": "Ducky",
+                    "values": [
+                      {
+                        "player": "Ducky"
+                      },
+                      "1. Verstappen (18)\nPiastri, Norris, Russell, Leclerc, Hamilton",
+                      19
+                    ]
+                  },
+                  {
+                    "player": "Annika",
+                    "values": [
+                      {
+                        "player": "Annika"
+                      },
+                      "1. Russell (15)\nNorris, Verstappen, Leclerc, Hamilton, Sainz, Hülkenberg, Bottas, Perez",
+                      5
+                    ]
+                  },
+                  {
+                    "player": "Santeri",
+                    "values": [
+                      {
+                        "player": "Santeri"
+                      },
+                      "1. Verstappen (15)\nPiastri, Norris, Russell, Antonelli, Hadjar, Leclerc, Hamilton, Alonso, Sainz, Gasly",
+                      21
+                    ]
+                  },
+                  {
+                    "player": "Marjo",
+                    "values": [
+                      {
+                        "player": "Marjo"
+                      },
+                      "1. Norris (15)\nPiastri, Russell, Antonelli, Verstappen, Leclerc, Alonso, Bottas",
+                      12
+                    ]
+                  },
+                  {
+                    "player": "Kalle",
+                    "values": [
+                      {
+                        "player": "Kalle"
+                      },
+                      "1. Piastri (15)\nNorris, Verstappen, Leclerc, Hamilton",
+                      9
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Paalupaikat",
+          "questions": [
+            "Ketkä kolme saavat eniten paalupaikkoja?\nKuka keskikastin kuljettajista pääsee lähimmäs paalupaikkaa?\n(Muut tallit paitsi McLaren, Mercedes, Red Bull ja Ferrari)"
+          ],
+          "blocks": [
+            {
+              "table": {
+                "type": "answers",
+                "label": "Ketkä kolme saavat eniten paalupaikkoja?\nKuka keskikastin kuljettajista pääsee lähimmäs paalupaikkaa?\n(Muut tallit paitsi McLaren, Mercedes, Red Bull ja Ferrari)",
+                "columns": [
+                  {
+                    "label": "Pelaaja"
+                  },
+                  {
+                    "label": "Vastaus"
+                  },
+                  {
+                    "label": "Pisteet"
+                  }
+                ],
+                "rows": [
+                  {
+                    "player": "Oskari",
+                    "values": [
+                      {
+                        "player": "Oskari"
+                      },
+                      "Piastri (0), Norris (4), Verstappen (3)\nAlbon",
+                      7
+                    ]
+                  },
+                  {
+                    "player": "Ducky",
+                    "values": [
+                      {
+                        "player": "Ducky"
+                      },
+                      "Piastri (0), Norris (4), Verstappen (3)\nSainz",
+                      7
+                    ]
+                  },
+                  {
+                    "player": "Annika",
+                    "values": [
+                      {
+                        "player": "Annika"
+                      },
+                      "Norris (4), Russell (6), Bottas (0)\nAlonso",
+                      10
+                    ]
+                  },
+                  {
+                    "player": "Santeri",
+                    "values": [
+                      {
+                        "player": "Santeri"
+                      },
+                      "Piastri (0), Verstappen (3), Russell (6)\nSainz",
+                      9
+                    ]
+                  },
+                  {
+                    "player": "Marjo",
+                    "values": [
+                      {
+                        "player": "Marjo"
+                      },
+                      "Piastri (0), Norris (4), Russell (6)\nAlonso",
+                      10
+                    ]
+                  },
+                  {
+                    "player": "Kalle",
+                    "values": [
+                      {
+                        "player": "Kalle"
+                      },
+                      "Piastri (0), Norris (4), Verstappen (3)\nOcon",
+                      7
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Nopeimmat kierrokset ja sprintit",
+          "questions": [
+            "Ketkä kolme ajavat eniten nopeimpia kierroksia?\nKetkä ovat kolme parasta sprinteissä?"
+          ],
+          "blocks": [
+            {
+              "table": {
+                "type": "answers",
+                "label": "Ketkä kolme ajavat eniten nopeimpia kierroksia?\nKetkä ovat kolme parasta sprinteissä?",
+                "columns": [
+                  {
+                    "label": "Pelaaja"
+                  },
+                  {
+                    "label": "Vastaus"
+                  },
+                  {
+                    "label": "Pisteet"
+                  }
+                ],
+                "rows": [
+                  {
+                    "player": "Oskari",
+                    "values": [
+                      {
+                        "player": "Oskari"
+                      },
+                      "Piastri (0), Norris (2), Verstappen (3)\n1. Verstappen 2. Piastri 3. Russell",
+                      8
+                    ]
+                  },
+                  {
+                    "player": "Ducky",
+                    "values": [
+                      {
+                        "player": "Ducky"
+                      },
+                      "Norris (2), Verstappen (3), Leclerc (4)\n1. Verstappen 2. Norris 3. Russell",
+                      15
+                    ]
+                  },
+                  {
+                    "player": "Annika",
+                    "values": [
+                      {
+                        "player": "Annika"
+                      },
+                      "Verstappen (3), Leclerc (4), Perez (0)\n1. Sainz 2. Hamilton 3. Norris",
+                      11
+                    ]
+                  },
+                  {
+                    "player": "Santeri",
+                    "values": [
+                      {
+                        "player": "Santeri"
+                      },
+                      "Norris (2), Verstappen (3), Leclerc (4)\n1. Piastri 2. Verstappen 3. Sainz",
+                      9
+                    ]
+                  },
+                  {
+                    "player": "Marjo",
+                    "values": [
+                      {
+                        "player": "Marjo"
+                      },
+                      "Piastri (0), Norris (2), Verstappen (3)\n1. Verstappen 2. Antonelli 3. Piastri",
+                      5
+                    ]
+                  },
+                  {
+                    "player": "Kalle",
+                    "values": [
+                      {
+                        "player": "Kalle"
+                      },
+                      "Piastri (0), Verstappen (3), Leclerc (4)\n1. Verstappen 2. Piastri 3. Leclerc",
+                      10
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Tallit",
+          "questions": [
+            "Mitkä ovat viisi parasta tallia?\nMikä talli saa vähiten pisteitä ja montako?"
+          ],
+          "blocks": [
+            {
+              "table": {
+                "type": "answers",
+                "label": "Mitkä ovat viisi parasta tallia?\nMikä talli saa vähiten pisteitä ja montako?",
+                "columns": [
+                  {
+                    "label": "Pelaaja"
+                  },
+                  {
+                    "label": "Vastaus"
+                  },
+                  {
+                    "label": "Pisteet"
+                  }
+                ],
+                "rows": [
+                  {
+                    "player": "Oskari",
+                    "values": [
+                      {
+                        "player": "Oskari"
+                      },
+                      "1. McLaren 2. Red Bull 3. Mercedes 4. Ferrari 5. Williams\n11. Alpine (8)",
+                      8
+                    ]
+                  },
+                  {
+                    "player": "Ducky",
+                    "values": [
+                      {
+                        "player": "Ducky"
+                      },
+                      "1. McLaren 2. Red Bull 3. Mercedes 4. Ferrari 5. Aston Martin\n11. Alpine (10)",
+                      8
+                    ]
+                  },
+                  {
+                    "player": "Annika",
+                    "values": [
+                      {
+                        "player": "Annika"
+                      },
+                      "1. Mercedes 2. Red Bull 3. McLaren 4. Aston Martin 5. Ferrari\n11. Audi (5)",
+                      10
+                    ]
+                  },
+                  {
+                    "player": "Santeri",
+                    "values": [
+                      {
+                        "player": "Santeri"
+                      },
+                      "1. Mercedes 2. McLaren 3. Ferrari 4. Aston Martin 5. Red Bull\n11. Racing Bulls (6)",
+                      9
+                    ]
+                  },
+                  {
+                    "player": "Marjo",
+                    "values": [
+                      {
+                        "player": "Marjo"
+                      },
+                      "1. McLaren 2. Mercedes 3. Red Bull 4. Ferrari 5. Aston Martin\n11. Audi (6)",
+                      9
+                    ]
+                  },
+                  {
+                    "player": "Kalle",
+                    "values": [
+                      {
+                        "player": "Kalle"
+                      },
+                      "1. McLaren 2. Red Bull 3. Ferrari 4. Williams 5. Mercedes\n11. ()",
+                      8
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Tallikaverit",
+          "questions": [
+            "Kuka voittaa tallikaverinsa useimmin aika-ajoissa?\nKuka voittaa tallikaverinsa useimmin kilpailuissa?\nMinkä tallin kuljettajien piste-ero on suurin (%)?\n(Kun molemmat ovat osallistuneet aika-ajoon ja kilpailuun)"
+          ],
+          "blocks": [
+            {
+              "table": {
+                "type": "answers",
+                "label": "Kuka voittaa tallikaverinsa useimmin aika-ajoissa?\nKuka voittaa tallikaverinsa useimmin kilpailuissa?\nMinkä tallin kuljettajien piste-ero on suurin (%)?\n(Kun molemmat ovat osallistuneet aika-ajoon ja kilpailuun)",
+                "columns": [
+                  {
+                    "label": "Pelaaja"
+                  },
+                  {
+                    "label": "Vastaus"
+                  },
+                  {
+                    "label": "Pisteet"
+                  }
+                ],
+                "rows": [
+                  {
+                    "player": "Oskari",
+                    "values": [
+                      {
+                        "player": "Oskari"
+                      },
+                      "A: Verstappen (16-6) = +10\nK: Verstappen (19-4) = +15\nRed Bull",
+                      26
+                    ]
+                  },
+                  {
+                    "player": "Ducky",
+                    "values": [
+                      {
+                        "player": "Ducky"
+                      },
+                      "A: Verstappen (16-6) = +10\nK: Verstappen (19-4) = +15\nRed Bull",
+                      26
+                    ]
+                  },
+                  {
+                    "player": "Annika",
+                    "values": [
+                      {
+                        "player": "Annika"
+                      },
+                      "A: Gasly (18-5) = +13\nK: Ocon (7-10) = -3\nRed Bull",
+                      11
+                    ]
+                  },
+                  {
+                    "player": "Santeri",
+                    "values": [
+                      {
+                        "player": "Santeri"
+                      },
+                      "A: Russell (10-13) = -3\nK: Verstappen (19-4) = +15\nAlpine",
+                      12
+                    ]
+                  },
+                  {
+                    "player": "Marjo",
+                    "values": [
+                      {
+                        "player": "Marjo"
+                      },
+                      "A: Lawson (10-10) = +0\nK: Ocon (7-10) = -3\nAlpine",
+                      -3
+                    ]
+                  },
+                  {
+                    "player": "Kalle",
+                    "values": [
+                      {
+                        "player": "Kalle"
+                      },
+                      "A: Verstappen (16-6) = +10\nK: Leclerc (10-13) = -3\nRed Bull",
+                      8
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Keskeytykset",
+          "questions": [
+            "Ketkä kolme keskeyttävät useimmin?\nKuinka monta kilpailua ilman yhtäkään keskeytystä?\nMikä on suurin määrä keskeytyksiä yhdessä kilpailussa?\n(Riittää kun ajaa yli 90% kisapituudesta)"
+          ],
+          "blocks": [
+            {
+              "table": {
+                "type": "answers",
+                "label": "Ketkä kolme keskeyttävät useimmin?\nKuinka monta kilpailua ilman yhtäkään keskeytystä?\nMikä on suurin määrä keskeytyksiä yhdessä kilpailussa?\n(Riittää kun ajaa yli 90% kisapituudesta)",
+                "columns": [
+                  {
+                    "label": "Pelaaja"
+                  },
+                  {
+                    "label": "Vastaus"
+                  },
+                  {
+                    "label": "Pisteet"
+                  }
+                ],
+                "rows": [
+                  {
+                    "player": "Oskari",
+                    "values": [
+                      {
+                        "player": "Oskari"
+                      },
+                      "Stroll (14), Alonso (9), Colapinto (3)\nIlman: 3\nEniten: 8",
+                      27
+                    ]
+                  },
+                  {
+                    "player": "Ducky",
+                    "values": [
+                      {
+                        "player": "Ducky"
+                      },
+                      "Albon (8), Lindblad (5), Ocon (1)\nIlman: 6\nEniten: 3",
+                      14
+                    ]
+                  },
+                  {
+                    "player": "Annika",
+                    "values": [
+                      {
+                        "player": "Annika"
+                      },
+                      "Lindblad (5), Bearman (6), Bortoleto (3)\nIlman: 3\nEniten: 5",
+                      15
+                    ]
+                  },
+                  {
+                    "player": "Santeri",
+                    "values": [
+                      {
+                        "player": "Santeri"
+                      },
+                      "Hamilton (1), Lindblad (5), Colapinto (3)\nIlman: 3\nEniten: 7",
+                      13
+                    ]
+                  },
+                  {
+                    "player": "Marjo",
+                    "values": [
+                      {
+                        "player": "Marjo"
+                      },
+                      "Lindblad (5), Bearman (6), Colapinto (3)\nIlman: 3\nEniten: 6",
+                      15
+                    ]
+                  },
+                  {
+                    "player": "Kalle",
+                    "values": [
+                      {
+                        "player": "Kalle"
+                      },
+                      "Bottas (12), Perez (6)\nIlman: 3\nEniten: 11",
+                      19
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Kehitys",
+          "questions": [
+            "Mikä talli kehittyy eniten kaudesta 2025?\nKetkä 3 kuljettajaa kehittyvät eniten kaudesta 2025?\nKuka kuljettajista kehittyy vähiten kaudesta 2025?"
+          ],
+          "blocks": [
+            {
+              "table": {
+                "type": "answers",
+                "label": "Mikä talli kehittyy eniten kaudesta 2025?\nKetkä 3 kuljettajaa kehittyvät eniten kaudesta 2025?\nKuka kuljettajista kehittyy vähiten kaudesta 2025?",
+                "columns": [
+                  {
+                    "label": "Pelaaja"
+                  },
+                  {
+                    "label": "Vastaus"
+                  },
+                  {
+                    "label": "Pisteet"
+                  }
+                ],
+                "rows": [
+                  {
+                    "player": "Oskari",
+                    "values": [
+                      {
+                        "player": "Oskari"
+                      },
+                      "1. Audi\n1. Hülkenberg 2. Colapinto 3. Bortoleto\n22. Norris",
+                      0
+                    ]
+                  },
+                  {
+                    "player": "Ducky",
+                    "values": [
+                      {
+                        "player": "Ducky"
+                      },
+                      "1. Audi\n1. Leclerc 2. Lawson 3. Verstappen\n22. Piastri",
+                      0
+                    ]
+                  },
+                  {
+                    "player": "Annika",
+                    "values": [
+                      {
+                        "player": "Annika"
+                      },
+                      "1. Red Bull\n1.",
+                      0
+                    ]
+                  },
+                  {
+                    "player": "Santeri",
+                    "values": [
+                      {
+                        "player": "Santeri"
+                      },
+                      "1. Aston Martin\n1. Hülkenberg 2. Gasly 3. Alonso\n22. Verstappen",
+                      3
+                    ]
+                  },
+                  {
+                    "player": "Marjo",
+                    "values": [
+                      {
+                        "player": "Marjo"
+                      },
+                      "1. Racing Bulls\n1. Piastri 2. Russell 3. Norris\n22. Verstappen",
+                      0
+                    ]
+                  },
+                  {
+                    "player": "Kalle",
+                    "values": [
+                      {
+                        "player": "Kalle"
+                      },
+                      "1. Alpine\n1. Albon 2. Hamilton 3. Hadjar\n22. Alonso",
+                      8
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Muutokset",
+          "questions": [
+            "Minkä kolmen tallin kuljettajat vaihtuvat?\nKuinka monta uutta kuljettajaa ajaa kauden 2026 jälkeen?\nKuinka monta eri kuljettajaa ajaa kaudella 2026?"
+          ],
+          "blocks": [
+            {
+              "table": {
+                "type": "answers",
+                "label": "Minkä kolmen tallin kuljettajat vaihtuvat?\nKuinka monta uutta kuljettajaa ajaa kauden 2026 jälkeen?\nKuinka monta eri kuljettajaa ajaa kaudella 2026?",
+                "columns": [
+                  {
+                    "label": "Pelaaja"
+                  },
+                  {
+                    "label": "Vastaus"
+                  },
+                  {
+                    "label": "Pisteet"
+                  }
+                ],
+                "rows": [
+                  {
+                    "player": "Oskari",
+                    "values": [
+                      {
+                        "player": "Oskari"
+                      },
+                      "Williams (0), Racing Bulls (), Aston Martin (0)\nUudet: 2\nEri: 24",
+                      0
+                    ]
+                  },
+                  {
+                    "player": "Ducky",
+                    "values": [
+                      {
+                        "player": "Ducky"
+                      },
+                      "Red Bull (0), Ferrari (0), Audi (0)\nUudet: 3\nEri: 23",
+                      0
+                    ]
+                  },
+                  {
+                    "player": "Annika",
+                    "values": [
+                      {
+                        "player": "Annika"
+                      },
+                      "Aston Martin (0), Audi (0), Alpine (0)\nUudet: 3\nEri: 23",
+                      0
+                    ]
+                  },
+                  {
+                    "player": "Santeri",
+                    "values": [
+                      {
+                        "player": "Santeri"
+                      },
+                      "Ferrari (0), Racing Bulls (), Audi (0)\nUudet: 2\nEri: 22",
+                      0
+                    ]
+                  },
+                  {
+                    "player": "Marjo",
+                    "values": [
+                      {
+                        "player": "Marjo"
+                      },
+                      "Ferrari (0), Aston Martin (0), Alpine (0)\nUudet: 4\nEri: 23",
+                      0
+                    ]
+                  },
+                  {
+                    "player": "Kalle",
+                    "values": [
+                      {
+                        "player": "Kalle"
+                      },
+                      "Ferrari (0), Aston Martin (0), Audi (0)\nUudet: 4\nEri: 23",
+                      0
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "name": "Bingo",
+          "questions": [
+            "Laita haluamasi tapahtumat 3x3 ruudukkoon haluamaasi järjestykseen."
+          ],
+          "blocks": [
+            {
+              "table": {
+                "type": "answers",
+                "label": "Laita haluamasi tapahtumat 3x3 ruudukkoon haluamaasi järjestykseen.",
+                "columns": [
+                  {
+                    "label": "Pelaaja"
+                  },
+                  {
+                    "label": "Vastaus"
+                  },
+                  {
+                    "label": "Pisteet"
+                  }
+                ],
+                "rows": [
+                  {
+                    "player": "Ducky",
+                    "values": [
+                      {
+                        "player": "Ducky"
+                      },
+                      "Voitto/paalu sprintissä eikä kisassa | Cadillacille enemmän pisteitä | McLarenille ei puolet vähemmän\nKaikille moottoreille podium | Bottas ei voita Pereziä | Ei podiumia ilman alle 30-vuotiaita\nMolemmille Red Bulleille voitto | 5 kisassa sama tai eri voittaja | Joku jää aina aika-ajon 1. osioon",
+                      9
+                    ]
+                  },
+                  {
+                    "player": "Annika",
+                    "values": [
+                      {
+                        "player": "Annika"
+                      },
+                      "Kaikille moottoreille ei podiumia | Cadillacille vähemmän pisteitä | Joku jää aina aika-ajon 1. osioon\nEi podiumia ilman alle 30-vuotiaita | Bottas voittaa Perezin | Ferrarille ei tuplahylkäystai keskeytys\nVerstappen voittaa sadekisan | Molemmille Red Bulleille voitto | Kukaan ei voita 1. mestaruutta",
+                      16
+                    ]
+                  },
+                  {
+                    "player": "Santeri",
+                    "values": [
+                      {
+                        "player": "Santeri"
+                      },
+                      "Kaikille moottoreille podium | Bottas voittaa Perezin | Ei podiumia ilman alle 30-vuotiaita\n5 kisassa ei samaa tai eri voittajaa | McLarenille ei puolet vähemmän | Cadillacille vähemmän pisteitä\nMolemmille Red Bulleille ei voittoa | Ferrarille tuplahylkäystai keskeytys | Kukaan ei jää aika-ajon 1. osioon aina",
+                      15
+                    ]
+                  },
+                  {
+                    "player": "Oskari",
+                    "values": [
+                      {
+                        "player": "Oskari"
+                      },
+                      "Kukaan ei voita 1. mestaruutta | Joku jää aina aika-ajon 1. osioon | Ferrarille ei tuplahylkäystai keskeytys\nMcLarenille ei puolet vähemmän | Kaikille moottoreille ei podiumia | Cadillacille vähemmän pisteitä\nVoitto/paalu sprintissä eikä kisassa | Podium ilman alle 30-vuotiaita | Bottas voittaa Perezin",
+                      10
+                    ]
+                  },
+                  {
+                    "player": "Kalle",
+                    "values": [
+                      {
+                        "player": "Kalle"
+                      },
+                      "Bottas voittaa Perezin | Verstappen voittaa sadekisan | Ferrarille ei tuplahylkäystai keskeytys\nMcLarenille ei puolet vähemmän | Molemmille Red Bulleille ei voittoa | Kaikille moottoreille ei podiumia\nCadillacille enemmän pisteitä | Kellekään ei vain sprintti- paalu/voitto | Podium ilman alle 30-vuotiaita",
+                      16
+                    ]
+                  },
+                  {
+                    "player": "Marjo",
+                    "values": [
+                      {
+                        "player": "Marjo"
+                      },
+                      "Bottas voittaa Perezin | Molemmille Red Bulleille ei voittoa | Cadillacille enemmän pisteitä\nVoitto/paalu sprintissä eikä kisassa | Joku voittaa 1. mestaruuden | Kukaan ei jää aika-ajon 1. osioon aina\nEi podiumia ilman alle 30-vuotiaita | McLarenille puolet vähemmän | Verstappen voittaa sadekisan",
+                      4
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
     {
       "year": 2025,
       "standings": [
@@ -10615,6 +13113,11 @@
       "base": 267,
       "bingo": 49,
       "total": 316
+    },
+    "2026": {
+      "base": 265,
+      "bingo": 49,
+      "total": 314
     }
   }
 }

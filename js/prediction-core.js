@@ -6,6 +6,7 @@ var PredictionCore = (() => {
   const questions = c => c.stages.flatMap(s => s.questions);
   function validateConfig(c) {
     assert(c && c.schemaVersion === 1, 'Tuntematon kysymystiedoston versio.');
+    assert(c.maximumPoints===undefined||(Number.isFinite(c.maximumPoints)&&c.maximumPoints>0),'Virheelliset maksimipisteet.');
     assert(c.collectionMode === undefined || ['setup','open'].includes(c.collectionMode), 'Tuntematon kauden tila.');
     assert(Number.isInteger(c.season) && c.season >= 2020 && c.season <= 2100, 'Virheellinen kausi.');
     assert(typeof c.revision === 'string' && /^[a-zA-Z0-9_-]{1,40}$/.test(c.revision), 'Virheellinen revision tunniste.');
@@ -81,14 +82,45 @@ var PredictionCore = (() => {
     submissions.forEach(s=>validateAnswers(c,s.answers));
     if(final) qs.forEach(q=>assert(typeof correct[q.number]==='string' && correct[q.number].trim(),`Oikea vastaus puuttuu: ${q.number}`));
     const standings = final ? submissions.map(s=>({player:s.playerName,points:qs.reduce((n,q)=>n+score(s,q),0),percent:null})).sort((a,b)=>b.points-a.points || a.player.localeCompare(b.player,'fi')) : [];
+    standings.forEach(s=>{const sub=submissions.find(p=>p.playerName===s.player);s.countback={first:0,second:0,third:0};qs.forEach(q=>{const rank=1+submissions.filter(p=>score(p,q)>score(sub,q)).length;if(rank<=3)s.countback[['first','second','third'][rank-1]]++;});if(Number.isFinite(c.maximumPoints)&&c.maximumPoints>0)s.percent=Math.round(s.points/c.maximumPoints*10000)/100;});
     standings.forEach((s,i)=>s.rank=i>0&&s.points===standings[i-1].points?standings[i-1].rank:i+1);
     const stages=[...c.stages,{title:'Bingo',questions:[qs[qs.length-1]]}];
-    return {year:c.season,status:final?'final':'predictions',standings,archiveIntro:final?'Vahvistetut tulokset.':'Ennustukset on julkaistu. Pisteitä ei ole vielä vahvistettu.',categories:stages.map(stage=>({name:stage.title,questions:stage.questions.map(q=>q.text),blocks:stage.questions.flatMap(q=>[
+    const archive={year:c.season,status:final?'final':'predictions',standings:standings.map(r=>({...r,playerId:submissions.find(s=>s.playerName===r.player).playerId})),questions:qs.map(q=>({id:`${c.season}-q${q.number}`,number:q.number,topic:c.stages.find(stage=>stage.questions.some(x=>x.number===q.number))?.title||'Bingo',text:q.text,scoring:{applied:q.scoring},correctAnswer:correct[q.number]||'',answers:submissions.map(s=>({playerId:s.playerId,player:s.playerName,answer:q.number===c.bingo.number?bingoText(s.answers):q.fields.map(f=>`${f.label||''} ${Array.isArray(s.answers[f.name])?s.answers[f.name].join(', '):s.answers[f.name]??''}`.trim()).join('\n'),points:final?score(s,q):null}))}))};
+    return {archive,year:c.season,status:final?'final':'predictions',standings,archiveIntro:final?'Vahvistetut tulokset.':'Ennustukset on julkaistu. Pisteitä ei ole vielä vahvistettu.',categories:stages.map(stage=>({name:stage.title,questions:stage.questions.map(q=>q.text),blocks:stage.questions.flatMap(q=>[
       {note:`${q.number}. ${q.text} — Pisteytys: ${q.scoring}`},
       {table:{type:'answers',label:q.text,columns:[{label:'Pelaaja'},{label:q.text,question:q.text},{label:'Pisteet'}],rows:submissions.map(s=>({player:s.playerName,values:[{player:s.playerName},q.number===c.bingo.number?bingoText(s.answers):answerText(q,s.answers),final?score(s,q):null]}))}},
       ...(final?[{note:'Oikea vastaus: '+correct[q.number]}]:[])
     ])}))};
   }
-  return {validateConfig,validateAnswers,fields,questions,answerText,bingoText,buildSeason};
+  function validateSeason(season, players) {
+    assert(season && Number.isInteger(season.year) && ['final','predictions'].includes(season.status), 'Virheellinen kausi.');
+    assert(Array.isArray(players) && players.every(p=>p && /^[a-z][a-z0-9_-]*$/.test(p.id) && typeof p.name==='string' && p.name.trim()), 'Virheelliset pelaajat.');
+    assert(new Set(players.map(p=>p.id)).size===players.length && new Set(players.map(p=>p.name)).size===players.length, 'Pelaaja toistuu.');
+    const known=new Set(players.map(p=>p.name));
+    assert(Array.isArray(season.standings) && Array.isArray(season.categories), 'Kauden taulukot puuttuvat.');
+    assert(season.status!=='predictions'||!season.standings.length,'Ennustuksilla ei voi olla sijoituksia.');
+    assert(new Set(season.standings.map(r=>r.player)).size===season.standings.length,'Pelaaja toistuu tuloksissa.');
+    season.standings.forEach(r=>assert(known.has(r.player)&&Number.isFinite(r.points)&&Number.isInteger(r.rank)&&r.rank>0&&(r.percent==null||Number.isFinite(r.percent)), 'Virheellinen tulosrivi.'));
+    season.categories.forEach(c=>{
+      assert(typeof c.name==='string'&&Array.isArray(c.questions)&&c.questions.every(q=>typeof q==='string')&&Array.isArray(c.blocks),'Virheellinen kategoria.');
+      c.blocks.forEach(b=>{
+        if(b.note!==undefined)assert(typeof b.note==='string','Virheellinen huomautus.');
+        if(!b.table)return;
+        const t=b.table;assert(Array.isArray(t.columns)&&Array.isArray(t.rows),'Virheellinen taulukko.');
+        t.rows.forEach(r=>assert(known.has(r.player)&&Array.isArray(r.values)&&r.values.length===t.columns.length&&r.values.every(v=>v===null||typeof v==='string'||typeof v==='number'&&Number.isFinite(v)||v&&known.has(v.player)), 'Virheellinen vastausrivi.'));
+      });
+    });
+    if(season.archive){
+      const a=season.archive;
+      assert(a.year===season.year&&a.status===season.status&&Array.isArray(a.questions)&&Array.isArray(a.standings),'Virheellinen arkisto.');
+      assert(JSON.stringify(a.standings.map(({playerId,...r})=>r))===JSON.stringify(season.standings),'Arkiston tulokset eroavat kauden tuloksista.');
+      a.questions.forEach(q=>{
+        assert(typeof q.id==='string'&&Number.isInteger(q.number)&&typeof q.topic==='string'&&typeof q.text==='string'&&typeof q.scoring?.applied==='string'&&typeof q.correctAnswer==='string'&&Array.isArray(q.answers),'Virheellinen arkistokysymys.');
+        q.answers.forEach(r=>assert(players.some(p=>p.id===r.playerId&&p.name===r.player)&&typeof r.answer==='string'&&(season.status==='final'?Number.isFinite(r.points):r.points===null),'Virheellinen arkistovastaus.'));
+      });
+    }
+    return season;
+  }
+  return {validateSeason,validateConfig,validateAnswers,fields,questions,answerText,bingoText,buildSeason};
 })();
 if (typeof module !== 'undefined') module.exports = PredictionCore;
