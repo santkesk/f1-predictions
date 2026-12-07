@@ -1127,6 +1127,169 @@
       "description": "Paljonko pisteitä kukin kuljettaja saavutti kauden aikana.",
       "seasons": [
         {
+          "year": 2026,
+          "tableClass": "drivers-championship-2026-table",
+          "columns": [
+            "Sija",
+            "Kuljettaja",
+            "Talli",
+            "Pisteet"
+          ],
+          "rows": [
+            [
+              1,
+              "Kimi Antonelli",
+              "Mercedes",
+              442
+            ],
+            [
+              2,
+              "Max Verstappen",
+              "Red Bull",
+              341
+            ],
+            [
+              3,
+              "George Russell",
+              "Mercedes",
+              294
+            ],
+            [
+              4,
+              "Lando Norris",
+              "McLaren",
+              284
+            ],
+            [
+              5,
+              "Lewis Hamilton",
+              "Ferrari",
+              283
+            ],
+            [
+              6,
+              "Charles Leclerc",
+              "Ferrari",
+              262
+            ],
+            [
+              7,
+              "Oscar Piastri",
+              "McLaren",
+              200
+            ],
+            [
+              8,
+              "Isack Hadjar *",
+              "Red Bull",
+              130
+            ],
+            [
+              9,
+              "Liam Lawson",
+              "Red Bull / Racing Bulls",
+              91
+            ],
+            [
+              10,
+              "Pierre Gasly",
+              "Alpine",
+              54
+            ],
+            [
+              11,
+              "Arvid Lindblad",
+              "Racing Bulls",
+              38
+            ],
+            [
+              12,
+              "Franco Colapinto",
+              "Alpine",
+              35
+            ],
+            [
+              13,
+              "Oliver Bearman",
+              "Haas",
+              24
+            ],
+            [
+              14,
+              "Gabriel Bortoleto",
+              "Audi",
+              15
+            ],
+            [
+              15,
+              "Nico Hülkenberg",
+              "Audi",
+              14
+            ],
+            [
+              16,
+              "Carlos Sainz",
+              "Williams",
+              11
+            ],
+            [
+              17,
+              "Esteban Ocon *",
+              "Haas",
+              7
+            ],
+            [
+              18,
+              "Fernando Alonso",
+              "Aston Martin",
+              7
+            ],
+            [
+              19,
+              "Alexander Albon",
+              "Williams",
+              5
+            ],
+            [
+              20,
+              "Yuki Tsunoda *",
+              "Racing Bulls",
+              1
+            ],
+            [
+              21,
+              "Ryō Hirakawa *",
+              "Haas",
+              1
+            ],
+            [
+              22,
+              "Lance Stroll",
+              "Aston Martin",
+              0
+            ],
+            [
+              23,
+              "Valtteri Bottas",
+              "Cadillac",
+              0
+            ],
+            [
+              24,
+              "Sergio Pérez",
+              "Cadillac",
+              0
+            ],
+            [
+              25,
+              "Rafael Câmara *",
+              "Haas",
+              0
+            ]
+          ],
+          "raceCount": 23
+        },
+        {
           "year": 2025,
           "tableClass": "drivers-championship-2025-table",
           "columns": [
@@ -1198,7 +1361,7 @@
             ],
             [
               11,
-              "Nico Hulkenberg",
+              "Nico Hülkenberg",
               "Sauber Ferrari",
               51
             ],
@@ -1228,7 +1391,7 @@
             ],
             [
               16,
-              "Lance Stroll",
+              "Lance Stroll *",
               "Aston Martin Mercedes",
               33
             ],
@@ -1252,17 +1415,18 @@
             ],
             [
               20,
-              "Franco Colapinto",
+              "Franco Colapinto *",
               "Alpine Renault",
               0
             ],
             [
               21,
-              "Jack Doohan",
+              "Jack Doohan *",
               "Alpine Renault",
               0
             ]
-          ]
+          ],
+          "raceCount": 24
         },
         {
           "year": 2024,
@@ -1300,7 +1464,7 @@
             ],
             [
               5,
-              "Carlos Sainz",
+              "Carlos Sainz *",
               "Ferrari",
               290
             ],
@@ -1318,7 +1482,7 @@
             ],
             [
               8,
-              "Sergio Perez",
+              "Sergio Pérez",
               "Red Bull Honda RBPT",
               152
             ],
@@ -1336,7 +1500,7 @@
             ],
             [
               11,
-              "Nico Hulkenberg",
+              "Nico Hülkenberg",
               "Haas Ferrari",
               41
             ],
@@ -1354,37 +1518,37 @@
             ],
             [
               14,
-              "Esteban Ocon",
+              "Esteban Ocon *",
               "Alpine Renault",
               23
             ],
             [
               15,
-              "Kevin Magnussen",
+              "Kevin Magnussen *",
               "Haas Ferrari",
               16
             ],
             [
               16,
-              "Alexander Albon",
+              "Alexander Albon *",
               "Williams Mercedes",
               12
             ],
             [
               17,
-              "Daniel Ricciardo",
+              "Daniel Ricciardo *",
               "RB Honda RBPT",
               12
             ],
             [
               18,
-              "Oliver Bearman",
+              "Oliver Bearman *",
               "Haas Ferrari",
               7
             ],
             [
               19,
-              "Franco Colapinto",
+              "Franco Colapinto *",
               "Williams Mercedes",
               5
             ],
@@ -1396,7 +1560,7 @@
             ],
             [
               21,
-              "Liam Lawson",
+              "Liam Lawson *",
               "RB Honda RBPT",
               4
             ],
@@ -1408,161 +1572,18 @@
             ],
             [
               23,
-              "Logan Sargeant",
+              "Logan Sargeant *",
               "Williams Mercedes",
               0
             ],
             [
               24,
-              "Jack Doohan",
+              "Jack Doohan *",
               "Alpine Renault",
               0
             ]
-          ]
-        },
-        {
-          "year": 2023,
-          "tableClass": "drivers-championship-2023-table",
-          "columns": [
-            "Sija",
-            "Kuljettaja",
-            "Talli",
-            "Pisteet"
           ],
-          "rows": [
-            [
-              1,
-              "Max Verstappen",
-              "Red Bull Honda RBPT",
-              575
-            ],
-            [
-              2,
-              "Sergio Perez",
-              "Red Bull Honda RBPT",
-              285
-            ],
-            [
-              3,
-              "Lewis Hamilton",
-              "Mercedes",
-              234
-            ],
-            [
-              4,
-              "Fernando Alonso",
-              "Aston Martin Mercedes",
-              206
-            ],
-            [
-              5,
-              "Charles Leclerc",
-              "Ferrari",
-              206
-            ],
-            [
-              6,
-              "Lando Norris",
-              "McLaren Mercedes",
-              205
-            ],
-            [
-              7,
-              "Carlos Sainz",
-              "Ferrari",
-              200
-            ],
-            [
-              8,
-              "George Russell",
-              "Mercedes",
-              175
-            ],
-            [
-              9,
-              "Oscar Piastri",
-              "McLaren Mercedes",
-              97
-            ],
-            [
-              10,
-              "Lance Stroll",
-              "Aston Martin Mercedes",
-              74
-            ],
-            [
-              11,
-              "Pierre Gasly",
-              "Alpine Renault",
-              62
-            ],
-            [
-              12,
-              "Esteban Ocon",
-              "Alpine Renault",
-              58
-            ],
-            [
-              13,
-              "Alexander Albon",
-              "Williams Mercedes",
-              27
-            ],
-            [
-              14,
-              "Yuki Tsunoda",
-              "AlphaTauri Honda RBPT",
-              17
-            ],
-            [
-              15,
-              "Valtteri Bottas",
-              "Alfa Romeo Ferrari",
-              10
-            ],
-            [
-              16,
-              "Nico Hulkenberg",
-              "Haas Ferrari",
-              9
-            ],
-            [
-              17,
-              "Daniel Ricciardo",
-              "AlphaTauri Honda RBPT",
-              6
-            ],
-            [
-              18,
-              "Zhou Guanyu",
-              "Alfa Romeo Ferrari",
-              6
-            ],
-            [
-              19,
-              "Kevin Magnussen",
-              "Haas Ferrari",
-              3
-            ],
-            [
-              20,
-              "Liam Lawson",
-              "AlphaTauri Honda RBPT",
-              2
-            ],
-            [
-              21,
-              "Logan Sargeant",
-              "Williams Mercedes",
-              1
-            ],
-            [
-              22,
-              "Nyck De Vries",
-              "AlphaTauri Honda RBPT",
-              0
-            ]
-          ]
+          "raceCount": 24
         }
       ]
     },
@@ -1571,6 +1592,66 @@
       "title": "Voitot ja podiumit",
       "description": "Kuinka monta voittoa ja podiumia kukin kuljettaja saavutti kauden aikana.",
       "seasons": [
+        {
+          "year": 2026,
+          "tableClass": "wins-and-podiums-2026-table",
+          "columns": [
+            "Kuljettaja",
+            "Talli",
+            "Voitot",
+            "Podiumit"
+          ],
+          "rows": [
+            [
+              "Kimi Antonelli",
+              "Mercedes",
+              10,
+              18
+            ],
+            [
+              "Max Verstappen",
+              "Red Bull",
+              5,
+              14
+            ],
+            [
+              "George Russell",
+              "Mercedes",
+              3,
+              9
+            ],
+            [
+              "Lando Norris",
+              "McLaren",
+              3,
+              7
+            ],
+            [
+              "Lewis Hamilton",
+              "Ferrari",
+              1,
+              7
+            ],
+            [
+              "Charles Leclerc",
+              "Ferrari",
+              1,
+              6
+            ],
+            [
+              "Oscar Piastri",
+              "McLaren",
+              0,
+              5
+            ],
+            [
+              "Isack Hadjar *",
+              "Red Bull",
+              0,
+              3
+            ]
+          ]
+        },
         {
           "year": 2025,
           "tableClass": "wins-and-podiums-2025-table",
@@ -1624,7 +1705,7 @@
               2
             ],
             [
-              "Nico Hulkenberg",
+              "Nico Hülkenberg",
               "Sauber",
               0,
               1
@@ -1666,10 +1747,10 @@
               13
             ],
             [
-              "Carlos Sainz",
+              "Carlos Sainz *",
               "Ferrari",
               2,
-              8
+              9
             ],
             [
               "Oscar Piastri",
@@ -1690,91 +1771,13 @@
               4
             ],
             [
-              "Sergio Perez",
+              "Sergio Pérez",
               "Red Bull",
               0,
               4
             ],
             [
-              "Esteban Ocon",
-              "Alpine",
-              0,
-              1
-            ],
-            [
-              "Pierre Gasly",
-              "Alpine",
-              0,
-              1
-            ]
-          ]
-        },
-        {
-          "year": 2023,
-          "tableClass": "wins-and-podiums-2023-table",
-          "columns": [
-            "Kuljettaja",
-            "Talli",
-            "Voitot",
-            "Podiumit"
-          ],
-          "rows": [
-            [
-              "Max Verstappen",
-              "Red Bull",
-              19,
-              21
-            ],
-            [
-              "Sergio Perez",
-              "Red Bull",
-              2,
-              9
-            ],
-            [
-              "Carlos Sainz",
-              "Ferrari",
-              1,
-              3
-            ],
-            [
-              "Fernando Alonso",
-              "Aston Martin",
-              0,
-              8
-            ],
-            [
-              "Lando Norris",
-              "McLaren",
-              0,
-              7
-            ],
-            [
-              "Lewis Hamilton",
-              "Mercedes",
-              0,
-              6
-            ],
-            [
-              "Charles Leclerc",
-              "Ferrari",
-              0,
-              6
-            ],
-            [
-              "Oscar Piastri",
-              "McLaren",
-              0,
-              2
-            ],
-            [
-              "George Russell",
-              "Mercedes",
-              0,
-              2
-            ],
-            [
-              "Esteban Ocon",
+              "Esteban Ocon *",
               "Alpine",
               0,
               1
@@ -1794,6 +1797,72 @@
       "title": "Paalupaikat ja nopeimmat kierrokset",
       "description": "Kuinka monta paalupaikkaa ja nopeinta kierrosta kukin kuljettaja saavutti kauden aikana.",
       "seasons": [
+        {
+          "year": 2026,
+          "tableClass": "poles-and-fastestlaps-2026-table",
+          "columns": [
+            "Kuljettaja",
+            "Talli",
+            "Paalupaikat",
+            "NKt"
+          ],
+          "rows": [
+            [
+              "Kimi Antonelli",
+              "Mercedes",
+              7,
+              9
+            ],
+            [
+              "George Russell",
+              "Mercedes",
+              6,
+              2
+            ],
+            [
+              "Lando Norris",
+              "McLaren",
+              4,
+              2
+            ],
+            [
+              "Max Verstappen",
+              "Red Bull",
+              3,
+              3
+            ],
+            [
+              "Lewis Hamilton",
+              "Ferrari",
+              1,
+              2
+            ],
+            [
+              "Isack Hadjar *",
+              "Red Bull",
+              1,
+              0
+            ],
+            [
+              "Pierre Gasly",
+              "Alpine",
+              1,
+              0
+            ],
+            [
+              "Charles Leclerc",
+              "Ferrari",
+              0,
+              4
+            ],
+            [
+              "Liam Lawson",
+              "Red Bull / Racing Bulls",
+              0,
+              1
+            ]
+          ]
+        },
         {
           "year": 2025,
           "tableClass": "poles-and-fastestlaps-2025-table",
@@ -1901,7 +1970,7 @@
               2
             ],
             [
-              "Carlos Sainz",
+              "Carlos Sainz *",
               "Ferrari",
               1,
               1
@@ -1913,104 +1982,26 @@
               1
             ],
             [
-              "Sergio Perez",
+              "Sergio Pérez",
               "Red Bull",
               0,
               1
             ],
             [
-              "Daniel Ricciardo",
+              "Daniel Ricciardo *",
               "RB",
               0,
               1
             ],
             [
-              "Esteban Ocon",
+              "Esteban Ocon *",
               "Alpine",
               0,
               1
             ],
             [
-              "Kevin Magnussen",
+              "Kevin Magnussen *",
               "Haas",
-              0,
-              1
-            ]
-          ]
-        },
-        {
-          "year": 2023,
-          "tableClass": "poles-and-fastestlaps-2023-table",
-          "columns": [
-            "Kuljettaja",
-            "Talli",
-            "Paalupaikat",
-            "NKt"
-          ],
-          "rows": [
-            [
-              "Max Verstappen",
-              "Red Bull",
-              12,
-              9
-            ],
-            [
-              "Charles Leclerc",
-              "Ferrari",
-              5,
-              0
-            ],
-            [
-              "Sergio Perez",
-              "Red Bull",
-              2,
-              2
-            ],
-            [
-              "Carlos Sainz",
-              "Ferrari",
-              2,
-              0
-            ],
-            [
-              "Lewis Hamilton",
-              "Mercedes",
-              0,
-              4
-            ],
-            [
-              "Oscar Piastri",
-              "McLaren",
-              0,
-              2
-            ],
-            [
-              "Zhou Guanyu",
-              "Alfa Romeo",
-              0,
-              1
-            ],
-            [
-              "George Russell",
-              "Mercedes",
-              0,
-              1
-            ],
-            [
-              "Fernando Alonso",
-              "Aston Martin",
-              0,
-              1
-            ],
-            [
-              "Yuki Tsunoda",
-              "AlphaTauri",
-              0,
-              1
-            ],
-            [
-              "Lando Norris",
-              "McLaren",
               0,
               1
             ]
@@ -2023,6 +2014,90 @@
       "title": "Sprintit",
       "description": "Kuinka kukin kuljettaja pärjäsi sprinttikilpailuissa kauden aikana.",
       "seasons": [
+        {
+          "year": 2026,
+          "tableClass": "sprints-2026-table",
+          "columns": [
+            "Kuljettaja",
+            "Talli",
+            "Voitot",
+            "Pisteet"
+          ],
+          "rows": [
+            [
+              "George Russell",
+              "Mercedes",
+              3,
+              34
+            ],
+            [
+              "Charles Leclerc",
+              "Ferrari",
+              0,
+              34
+            ],
+            [
+              "Lando Norris",
+              "McLaren",
+              1,
+              33
+            ],
+            [
+              "Kimi Antonelli",
+              "Mercedes",
+              1,
+              31
+            ],
+            [
+              "Lewis Hamilton",
+              "Ferrari",
+              0,
+              27
+            ],
+            [
+              "Oscar Piastri",
+              "McLaren",
+              0,
+              21
+            ],
+            [
+              "Max Verstappen",
+              "Red Bull",
+              1,
+              20
+            ],
+            [
+              "Liam Lawson",
+              "Red Bull / Racing Bulls",
+              0,
+              7
+            ],
+            [
+              "Oliver Bearman",
+              "Haas",
+              0,
+              4
+            ],
+            [
+              "Nico Hülkenberg",
+              "Audi",
+              0,
+              2
+            ],
+            [
+              "Pierre Gasly",
+              "Alpine",
+              0,
+              2
+            ],
+            [
+              "Arvid Lindblad",
+              "Racing Bulls",
+              0,
+              1
+            ]
+          ]
+        },
         {
           "year": 2025,
           "tableClass": "sprints-2025-table",
@@ -2100,7 +2175,7 @@
               4
             ],
             [
-              "Lance Stroll",
+              "Lance Stroll *",
               "Aston Martin",
               0,
               4
@@ -2160,7 +2235,7 @@
               29
             ],
             [
-              "Carlos Sainz",
+              "Carlos Sainz *",
               "Ferrari",
               0,
               28
@@ -2184,19 +2259,19 @@
               16
             ],
             [
-              "Sergio Perez",
+              "Sergio Pérez",
               "Red Bull",
               0,
               14
             ],
             [
-              "Daniel Ricciardo",
+              "Daniel Ricciardo *",
               "RB",
               0,
               5
             ],
             [
-              "Nico Hulkenberg",
+              "Nico Hülkenberg",
               "Haas",
               0,
               5
@@ -2208,7 +2283,7 @@
               2
             ],
             [
-              "Kevin Magnussen",
+              "Kevin Magnussen *",
               "Haas",
               0,
               2
@@ -2216,108 +2291,6 @@
             [
               "Yuki Tsunoda",
               "RB",
-              0,
-              1
-            ]
-          ]
-        },
-        {
-          "year": 2023,
-          "tableClass": "sprints-2023-table",
-          "columns": [
-            "Kuljettaja",
-            "Talli",
-            "Voitot",
-            "Pisteet"
-          ],
-          "rows": [
-            [
-              "Max Verstappen",
-              "Red Bull",
-              4,
-              45
-            ],
-            [
-              "Sergio Perez",
-              "Red Bull",
-              1,
-              25
-            ],
-            [
-              "Carlos Sainz",
-              "Ferrari",
-              0,
-              22
-            ],
-            [
-              "Lando Norris",
-              "McLaren",
-              0,
-              21
-            ],
-            [
-              "Charles Leclerc",
-              "Ferrari",
-              0,
-              21
-            ],
-            [
-              "George Russell",
-              "Mercedes",
-              0,
-              18
-            ],
-            [
-              "Lewis Hamilton",
-              "Mercedes",
-              0,
-              17
-            ],
-            [
-              "Oscar Piastri",
-              "McLaren",
-              1,
-              15
-            ],
-            [
-              "Fernando Alonso",
-              "Aston Martin",
-              0,
-              8
-            ],
-            [
-              "Pierre Gasly",
-              "Alpine",
-              0,
-              8
-            ],
-            [
-              "Lance Stroll",
-              "Aston Martin",
-              0,
-              6
-            ],
-            [
-              "Yuki Tsunoda",
-              "AlphaTauri",
-              0,
-              3
-            ],
-            [
-              "Nico Hulkenberg",
-              "Haas",
-              0,
-              3
-            ],
-            [
-              "Alexander Albon",
-              "Williams",
-              0,
-              2
-            ],
-            [
-              "Esteban Ocon",
-              "Alpine",
               0,
               1
             ]
@@ -2330,6 +2303,72 @@
       "title": "Tallien maailmanmestaruus",
       "description": "Paljonko pisteitä kukin talli saavutti kauden aikana.",
       "seasons": [
+        {
+          "year": 2026,
+          "tableClass": "constructors-championship-2026-table",
+          "columns": [
+            "Sija",
+            "Talli",
+            "Pisteet"
+          ],
+          "rows": [
+            [
+              1,
+              "Mercedes",
+              736
+            ],
+            [
+              2,
+              "Ferrari",
+              545
+            ],
+            [
+              3,
+              "Red Bull",
+              485
+            ],
+            [
+              4,
+              "McLaren",
+              484
+            ],
+            [
+              5,
+              "Racing Bulls",
+              116
+            ],
+            [
+              6,
+              "Alpine",
+              89
+            ],
+            [
+              7,
+              "Haas",
+              32
+            ],
+            [
+              8,
+              "Audi",
+              29
+            ],
+            [
+              9,
+              "Williams",
+              16
+            ],
+            [
+              10,
+              "Aston Martin",
+              7
+            ],
+            [
+              11,
+              "Cadillac",
+              0
+            ]
+          ]
+        },
         {
           "year": 2025,
           "tableClass": "constructors-championship-2025-table",
@@ -2451,67 +2490,6 @@
               4
             ]
           ]
-        },
-        {
-          "year": 2023,
-          "tableClass": "constructors-championship-2023-table",
-          "columns": [
-            "Sija",
-            "Talli",
-            "Pisteet"
-          ],
-          "rows": [
-            [
-              1,
-              "Red Bull Honda RBPT",
-              860
-            ],
-            [
-              2,
-              "Mercedes",
-              409
-            ],
-            [
-              3,
-              "Ferrari",
-              406
-            ],
-            [
-              4,
-              "McLaren Mercedes",
-              302
-            ],
-            [
-              5,
-              "Aston Martin Mercedes",
-              280
-            ],
-            [
-              6,
-              "Alpine Renault",
-              120
-            ],
-            [
-              7,
-              "Williams Mercedes",
-              28
-            ],
-            [
-              8,
-              "AlphaTauri Honda RBPT",
-              25
-            ],
-            [
-              9,
-              "Alfa Romeo Ferrari",
-              16
-            ],
-            [
-              10,
-              "Haas Ferrari",
-              12
-            ]
-          ]
         }
       ]
     },
@@ -2520,6 +2498,84 @@
       "title": "Tallikaverit aika-ajoissa",
       "description": "Kuinka tallikaverit pärjäsivät toisiaan vastaan aika-ajoissa kauden aikana.",
       "seasons": [
+        {
+          "year": 2026,
+          "tableClass": "teammates-qualifying-2026-table",
+          "columns": [
+            "Talli",
+            "Kuljettaja",
+            "Tulos",
+            "Kuljettaja"
+          ],
+          "rows": [
+            [
+              "Mercedes",
+              "Kimi Antonelli",
+              "13:10",
+              "George Russell"
+            ],
+            [
+              "Ferrari",
+              "Charles Leclerc",
+              "13:10",
+              "Lewis Hamilton"
+            ],
+            [
+              "Red Bull",
+              "Max Verstappen",
+              "16:6",
+              "Isack Hadjar *, Liam Lawson"
+            ],
+            [
+              "McLaren",
+              "Lando Norris",
+              "15:8",
+              "Oscar Piastri"
+            ],
+            [
+              "Racing Bulls",
+              "Arvid Lindblad",
+              "13:10",
+              "Liam Lawson, Yuki Tsunoda *"
+            ],
+            [
+              "Alpine",
+              "Pierre Gasly",
+              "18:5",
+              "Franco Colapinto"
+            ],
+            [
+              "Haas",
+              "Oliver Bearman",
+              "17:5",
+              "Esteban Ocon *, Ryō Hirakawa *, Rafael Câmara *"
+            ],
+            [
+              "Audi",
+              "Nico Hülkenberg",
+              "13:10",
+              "Gabriel Bortoleto"
+            ],
+            [
+              "Williams",
+              "Alexander Albon",
+              "4:18",
+              "Carlos Sainz"
+            ],
+            [
+              "Aston Martin",
+              "Fernando Alonso",
+              "19:2",
+              "Lance Stroll"
+            ],
+            [
+              "Cadillac",
+              "Sergio Pérez",
+              "12:11",
+              "Valtteri Bottas"
+            ]
+          ]
+        },
         {
           "year": 2025,
           "tableClass": "teammates-qualifying-2025-table",
@@ -2580,7 +2636,7 @@
             ],
             [
               "Williams",
-              "Alex Albon",
+              "Alexander Albon",
               "9:14",
               "Carlos Sainz"
             ],
@@ -2618,7 +2674,7 @@
               "Red Bull",
               "Max Verstappen",
               "23:1",
-              "Sergio Perez"
+              "Sergio Pérez"
             ],
             [
               "Mercedes",
@@ -2652,7 +2708,7 @@
             ],
             [
               "Williams",
-              "Alex Albon",
+              "Alexander Albon",
               "21:2",
               "Logan Sargeant, Franco Colapinto"
             ],
@@ -2663,78 +2719,6 @@
               "Zhou Guanyu"
             ]
           ]
-        },
-        {
-          "year": 2023,
-          "tableClass": "teammates-qualifying-2023-table",
-          "columns": [
-            "Talli",
-            "Kuljettaja",
-            "Tulos",
-            "Kuljettaja"
-          ],
-          "rows": [
-            [
-              "Red Bull",
-              "Max Verstappen",
-              "19:2",
-              "Sergio Perez"
-            ],
-            [
-              "Mercedes",
-              "George Russell",
-              "10:11",
-              "Lewis Hamilton"
-            ],
-            [
-              "Ferrari",
-              "Charles Leclerc",
-              "14:7",
-              "Carlos Sainz"
-            ],
-            [
-              "McLaren",
-              "Oscar Piastri",
-              "6:15",
-              "Lando Norris"
-            ],
-            [
-              "Aston Martin",
-              "Lance Stroll",
-              "3:18",
-              "Fernando Alonso"
-            ],
-            [
-              "Alpine",
-              "Esteban Ocon",
-              "9:12",
-              "Pierre Gasly"
-            ],
-            [
-              "Williams",
-              "Alex Albon",
-              "21:0",
-              "Logan Sargeant"
-            ],
-            [
-              "AlphaTauri",
-              "Nyck de Vries, Daniel Ricciardo, Liam Lawson",
-              "6:15",
-              "Yuki Tsunoda"
-            ],
-            [
-              "Alfa Romeo",
-              "Valtteri Bottas",
-              "14:7",
-              "Zhou Guanyu"
-            ],
-            [
-              "Haas",
-              "Kevin Magnussen",
-              "7:14",
-              "Nico Hülkenberg"
-            ]
-          ]
         }
       ]
     },
@@ -2743,6 +2727,84 @@
       "title": "Tallikaverit kilpailuissa",
       "description": "Kuinka tallikaverit pärjäsivät toisiaan vastaan kilpailuissa kauden aikana.",
       "seasons": [
+        {
+          "year": 2026,
+          "tableClass": "teammates-race-2026-table",
+          "columns": [
+            "Talli",
+            "Kuljettaja",
+            "Tulos",
+            "Kuljettaja"
+          ],
+          "rows": [
+            [
+              "Mercedes",
+              "Kimi Antonelli",
+              "17:6",
+              "George Russell"
+            ],
+            [
+              "Ferrari",
+              "Charles Leclerc",
+              "10:13",
+              "Lewis Hamilton"
+            ],
+            [
+              "Red Bull",
+              "Max Verstappen",
+              "19:4",
+              "Isack Hadjar *, Liam Lawson"
+            ],
+            [
+              "McLaren",
+              "Lando Norris",
+              "13:9",
+              "Oscar Piastri"
+            ],
+            [
+              "Racing Bulls",
+              "Arvid Lindblad",
+              "6:17",
+              "Liam Lawson, Yuki Tsunoda *"
+            ],
+            [
+              "Alpine",
+              "Pierre Gasly",
+              "13:9",
+              "Franco Colapinto"
+            ],
+            [
+              "Haas",
+              "Oliver Bearman",
+              "14:8",
+              "Esteban Ocon *, Ryō Hirakawa *, Rafael Câmara *"
+            ],
+            [
+              "Audi",
+              "Nico Hülkenberg",
+              "13:10",
+              "Gabriel Bortoleto"
+            ],
+            [
+              "Williams",
+              "Alexander Albon",
+              "9:14",
+              "Carlos Sainz"
+            ],
+            [
+              "Aston Martin",
+              "Fernando Alonso",
+              "12:4",
+              "Lance Stroll"
+            ],
+            [
+              "Cadillac",
+              "Sergio Pérez",
+              "16:5",
+              "Valtteri Bottas"
+            ]
+          ]
+        },
         {
           "year": 2025,
           "tableClass": "teammates-race-2025-table",
@@ -2803,7 +2865,7 @@
             ],
             [
               "Williams",
-              "Alex Albon",
+              "Alexander Albon",
               "14:9",
               "Carlos Sainz"
             ],
@@ -2841,7 +2903,7 @@
               "Red Bull",
               "Max Verstappen",
               "23:1",
-              "Sergio Perez"
+              "Sergio Pérez"
             ],
             [
               "Mercedes",
@@ -2875,7 +2937,7 @@
             ],
             [
               "Williams",
-              "Alex Albon",
+              "Alexander Albon",
               "15:8",
               "Logan Sargeant, Franco Colapinto"
             ],
@@ -2886,78 +2948,6 @@
               "Zhou Guanyu"
             ]
           ]
-        },
-        {
-          "year": 2023,
-          "tableClass": "teammates-race-2023-table",
-          "columns": [
-            "Talli",
-            "Kuljettaja",
-            "Tulos",
-            "Kuljettaja"
-          ],
-          "rows": [
-            [
-              "Red Bull",
-              "Max Verstappen",
-              "19:2",
-              "Sergio Perez"
-            ],
-            [
-              "Mercedes",
-              "George Russell",
-              "7:14",
-              "Lewis Hamilton"
-            ],
-            [
-              "Ferrari",
-              "Charles Leclerc",
-              "11:10",
-              "Carlos Sainz"
-            ],
-            [
-              "McLaren",
-              "Oscar Piastri",
-              "5:16",
-              "Lando Norris"
-            ],
-            [
-              "Aston Martin",
-              "Lance Stroll",
-              "3:17",
-              "Fernando Alonso"
-            ],
-            [
-              "Alpine",
-              "Esteban Ocon",
-              "9:11",
-              "Pierre Gasly"
-            ],
-            [
-              "Williams",
-              "Alex Albon",
-              "16:4",
-              "Logan Sargeant"
-            ],
-            [
-              "AlphaTauri",
-              "Nyck de Vries, Daniel Ricciardo, Liam Lawson",
-              "9:12",
-              "Yuki Tsunoda"
-            ],
-            [
-              "Alfa Romeo",
-              "Valtteri Bottas",
-              "13:8",
-              "Zhou Guanyu"
-            ],
-            [
-              "Haas",
-              "Kevin Magnussen",
-              "9:12",
-              "Nico Hülkenberg"
-            ]
-          ]
         }
       ]
     },
@@ -2966,6 +2956,142 @@
       "title": "Keskeytykset",
       "description": "Kuinka monta kertaa kukin kuljettaja keskeytti kilpailun kauden aikana.",
       "seasons": [
+        {
+          "year": 2026,
+          "tableClass": "retirements-2026-table",
+          "columns": [
+            "Kuljettaja",
+            "Talli",
+            "Keskeytykset"
+          ],
+          "rows": [
+            [
+              "Lance Stroll",
+              "Aston Martin",
+              14
+            ],
+            [
+              "Valtteri Bottas",
+              "Cadillac",
+              12
+            ],
+            [
+              "Fernando Alonso",
+              "Aston Martin",
+              9
+            ],
+            [
+              "Alexander Albon",
+              "Williams",
+              8
+            ],
+            [
+              "Oliver Bearman",
+              "Haas",
+              6
+            ],
+            [
+              "Sergio Pérez",
+              "Cadillac",
+              6
+            ],
+            [
+              "Arvid Lindblad",
+              "Racing Bulls",
+              5
+            ],
+            [
+              "Lando Norris",
+              "McLaren",
+              4
+            ],
+            [
+              "Max Verstappen",
+              "Red Bull",
+              4
+            ],
+            [
+              "Nico Hülkenberg",
+              "Audi",
+              4
+            ],
+            [
+              "Carlos Sainz",
+              "Williams",
+              3
+            ],
+            [
+              "Charles Leclerc",
+              "Ferrari",
+              3
+            ],
+            [
+              "Franco Colapinto",
+              "Alpine",
+              3
+            ],
+            [
+              "Gabriel Bortoleto",
+              "Audi",
+              3
+            ],
+            [
+              "George Russell",
+              "Mercedes",
+              3
+            ],
+            [
+              "Oscar Piastri",
+              "McLaren",
+              3
+            ],
+            [
+              "Isack Hadjar *",
+              "Red Bull",
+              2
+            ],
+            [
+              "Pierre Gasly",
+              "Alpine",
+              2
+            ],
+            [
+              "Esteban Ocon *",
+              "Haas",
+              1
+            ],
+            [
+              "Kimi Antonelli",
+              "Mercedes",
+              1
+            ],
+            [
+              "Lewis Hamilton",
+              "Ferrari",
+              1
+            ],
+            [
+              "Liam Lawson",
+              "Red Bull / Racing Bulls",
+              1
+            ],
+            [
+              "Rafael Câmara *",
+              "Haas",
+              0
+            ],
+            [
+              "Ryō Hirakawa *",
+              "Haas",
+              0
+            ],
+            [
+              "Yuki Tsunoda *",
+              "Racing Bulls",
+              0
+            ]
+          ]
+        },
         {
           "year": 2025,
           "tableClass": "retirements-2025-table",
@@ -3026,7 +3152,7 @@
               2
             ],
             [
-              "Jack Doohan",
+              "Jack Doohan *",
               "Alpine",
               2
             ],
@@ -3036,7 +3162,7 @@
               2
             ],
             [
-              "Nico Hulkenberg",
+              "Nico Hülkenberg",
               "Sauber",
               2
             ],
@@ -3061,7 +3187,7 @@
               1
             ],
             [
-              "Lance Stroll",
+              "Lance Stroll *",
               "Aston Martin",
               1
             ],
@@ -3071,7 +3197,7 @@
               1
             ],
             [
-              "Franco Colapinto",
+              "Franco Colapinto *",
               "Alpine",
               1
             ],
@@ -3097,7 +3223,7 @@
               6
             ],
             [
-              "Alexander Albon",
+              "Alexander Albon *",
               "Williams",
               6
             ],
@@ -3107,7 +3233,7 @@
               5
             ],
             [
-              "Carlos Sainz",
+              "Carlos Sainz *",
               "Ferrari",
               3
             ],
@@ -3117,7 +3243,7 @@
               3
             ],
             [
-              "Franco Colapinto",
+              "Franco Colapinto *",
               "Williams",
               3
             ],
@@ -3142,17 +3268,17 @@
               2
             ],
             [
-              "Esteban Ocon",
+              "Esteban Ocon *",
               "Alpine",
               2
             ],
             [
-              "Kevin Magnussen",
+              "Kevin Magnussen *",
               "Haas",
               2
             ],
             [
-              "Daniel Ricciardo",
+              "Daniel Ricciardo *",
               "RB",
               2
             ],
@@ -3162,7 +3288,7 @@
               2
             ],
             [
-              "Logan Sargeant",
+              "Logan Sargeant *",
               "Williams",
               2
             ],
@@ -3177,7 +3303,7 @@
               1
             ],
             [
-              "Liam Lawson",
+              "Liam Lawson *",
               "RB",
               1
             ],
@@ -3202,145 +3328,161 @@
               0
             ],
             [
-              "Oliver Bearman",
+              "Oliver Bearman *",
               "Haas",
               0
             ],
             [
-              "Jack Doohan",
-              "RB",
-              0
-            ]
-          ]
-        },
-        {
-          "year": 2023,
-          "tableClass": "retirements-2023-table",
-          "columns": [
-            "Kuljettaja",
-            "Talli",
-            "Keskeytykset"
-          ],
-          "rows": [
-            [
-              "Logan Sargeant",
-              "Williams",
-              7
-            ],
-            [
-              "Esteban Ocon",
+              "Jack Doohan *",
               "Alpine",
-              7
-            ],
-            [
-              "Kevin Magnussen",
-              "Haas",
-              5
-            ],
-            [
-              "Charles Leclerc",
-              "Ferrari",
-              5
-            ],
-            [
-              "Lance Stroll",
-              "Aston Martin",
-              4
-            ],
-            [
-              "Alexander Albon",
-              "Williams",
-              4
-            ],
-            [
-              "George Russell",
-              "Mercedes",
-              4
-            ],
-            [
-              "Oscar Piastri",
-              "McLaren",
-              3
-            ],
-            [
-              "Carlos Sainz",
-              "Ferrari",
-              3
-            ],
-            [
-              "Pierre Gasly",
-              "Alpine",
-              3
-            ],
-            [
-              "Zhou Guanyu",
-              "Alfa Romeo",
-              3
-            ],
-            [
-              "Yuki Tsunoda",
-              "AlphaTauri",
-              3
-            ],
-            [
-              "Valtteri Bottas",
-              "Alfa Romeo",
-              3
-            ],
-            [
-              "Nick De Vries",
-              "AlphaTauri",
-              2
-            ],
-            [
-              "Nico Hülkenberg",
-              "Haas",
-              2
-            ],
-            [
-              "Sergio Perez",
-              "Red Bull",
-              2
-            ],
-            [
-              "Lewis Hamilton",
-              "Mercedes",
-              2
-            ],
-            [
-              "Fernando Alonso",
-              "Aston Martin",
-              2
-            ],
-            [
-              "Lando Norris",
-              "McLaren",
-              1
-            ],
-            [
-              "Max Verstappen",
-              "Red Bull",
-              0
-            ],
-            [
-              "Liam Lawson",
-              "AlphaTauri",
-              0
-            ],
-            [
-              "Daniel Ricciardo",
-              "AlphaTauri",
               0
             ]
           ]
         }
-      ]
+      ],
+      "note": "2026: 0 kilpailua ilman keskeytyksiä · enintään 7 keskeytystä yhdessä kilpailussa."
     },
     {
       "id": "kausitilasto-9",
       "title": "Kuljettajien kehitys",
       "description": "Kuinka kukin kuljettaja kehittyi edelliseen kauteen verrattuna.",
       "seasons": [
+        {
+          "year": 2026,
+          "tableClass": "drivers-improvement-2026-table",
+          "columns": [
+            "Kuljettaja",
+            "Kehitys",
+            "Muutokset edellisestä kaudesta"
+          ],
+          "rows": [
+            [
+              "Kimi Antonelli",
+              "+195 %",
+              ""
+            ],
+            [
+              "Isack Hadjar",
+              "+155 %",
+              "eri talli (-3); ei ajanut koko kautta 2026"
+            ],
+            [
+              "Pierre Gasly",
+              "+145 %",
+              ""
+            ],
+            [
+              "Liam Lawson",
+              "+139 %",
+              "vaihtoi tallia kesken kauden 2026"
+            ],
+            [
+              "Franco Colapinto",
+              "+100 %",
+              "ei ajanut koko kautta 2025"
+            ],
+            [
+              "Lewis Hamilton",
+              "+81 %",
+              ""
+            ],
+            [
+              "Charles Leclerc",
+              "+8 %",
+              ""
+            ],
+            [
+              "George Russell",
+              "-8 %",
+              ""
+            ],
+            [
+              "Max Verstappen",
+              "-19 %",
+              ""
+            ],
+            [
+              "Gabriel Bortoleto",
+              "-21 %",
+              ""
+            ],
+            [
+              "Lando Norris",
+              "-33 %",
+              ""
+            ],
+            [
+              "Oliver Bearman",
+              "-41 %",
+              ""
+            ],
+            [
+              "Oscar Piastri",
+              "-51 %",
+              ""
+            ],
+            [
+              "Nico Hülkenberg",
+              "-73 %",
+              ""
+            ],
+            [
+              "Esteban Ocon",
+              "-82 %",
+              "ei ajanut koko kautta 2026"
+            ],
+            [
+              "Carlos Sainz",
+              "-83 %",
+              ""
+            ],
+            [
+              "Fernando Alonso",
+              "-88 %",
+              ""
+            ],
+            [
+              "Alexander Albon",
+              "-93 %",
+              ""
+            ],
+            [
+              "Yuki Tsunoda",
+              "-97 %",
+              "ei ajanut koko kautta 2026; vaihtoi tallia"
+            ],
+            [
+              "Lance Stroll",
+              "-100 %",
+              ""
+            ],
+            [
+              "Arvid Lindblad",
+              "-",
+              "tulokas"
+            ],
+            [
+              "Ryō Hirakawa",
+              "-",
+              "tulokas; ei ajanut koko kautta 2026"
+            ],
+            [
+              "Valtteri Bottas",
+              "-",
+              "ei ajanut kaudella 2025"
+            ],
+            [
+              "Sergio Pérez",
+              "-",
+              "ei ajanut kaudella 2025"
+            ],
+            [
+              "Rafael Câmara",
+              "-",
+              "tulokas; ei ajanut koko kautta 2026"
+            ]
+          ]
+        },
         {
           "year": 2025,
           "tableClass": "drivers-improvement-2025-table",
@@ -3351,14 +3493,24 @@
           ],
           "rows": [
             [
+              "Liam Lawson",
+              "+850 %",
+              "vaihtoi tallia kesken kauden (ei ajanut koko kautta)"
+            ],
+            [
               "Alexander Albon",
               "+508 %",
-              ""
+              "ei ajanut koko kautta 2024"
+            ],
+            [
+              "Oliver Bearman",
+              "+486 %",
+              "(ei ajanut koko kautta)"
             ],
             [
               "Esteban Ocon",
               "+65 %",
-              "eri talli (-2)"
+              "eri talli (-2); ei ajanut koko kautta 2024"
             ],
             [
               "Oscar Piastri",
@@ -3368,7 +3520,7 @@
             [
               "Lance Stroll",
               "+38 %",
-              ""
+              "ei ajanut koko kautta 2025"
             ],
             [
               "George Russell",
@@ -3376,7 +3528,7 @@
               ""
             ],
             [
-              "Nico Hulkenberg",
+              "Nico Hülkenberg",
               "+24 %",
               "eri talli (-2)"
             ],
@@ -3389,6 +3541,11 @@
               "Yuki Tsunoda",
               "+10 %",
               "vaihtoi tallia kesken kauden"
+            ],
+            [
+              "Jack Doohan",
+              "0 %",
+              "(ei ajanut koko kautta)"
             ],
             [
               "Max Verstappen",
@@ -3418,27 +3575,12 @@
             [
               "Carlos Sainz",
               "-78 %",
-              "eri talli (-3)"
-            ],
-            [
-              "Liam Lawson",
-              "+850 %",
-              "vaihtoi tallia kesken kauden (ei ajanut koko kautta)"
-            ],
-            [
-              "Oliver Bearman",
-              "+486 %",
-              "(ei ajanut koko kautta)"
+              "eri talli (-3); ei ajanut koko kautta 2024"
             ],
             [
               "Franco Colapinto",
               "-100 %",
               "eri talli (-1) (ei ajanut koko kautta)"
-            ],
-            [
-              "Jack Doohan",
-              "-",
-              "(ei ajanut koko kautta)"
             ],
             [
               "Kimi Antonelli",
@@ -3469,7 +3611,7 @@
             [
               "Kevin Magnussen",
               "+433 %",
-              ""
+              "ei ajanut koko kautta 2024"
             ],
             [
               "Nico Hülkenberg",
@@ -3485,6 +3627,11 @@
               "Daniel Ricciardo",
               "+100 %",
               "(ei ajanut koko kautta)"
+            ],
+            [
+              "Liam Lawson",
+              "+100 %",
+              "ei ajanut koko kautta 2024"
             ],
             [
               "Lando Norris",
@@ -3504,7 +3651,7 @@
             [
               "Carlos Sainz",
               "+45 %",
-              ""
+              "ei ajanut koko kautta 2024"
             ],
             [
               "George Russell",
@@ -3532,19 +3679,19 @@
               ""
             ],
             [
-              "Sergio Perez",
-              "-46 %",
+              "Sergio Pérez",
+              "-47 %",
               ""
             ],
             [
               "Alexander Albon",
               "-56 %",
-              ""
+              "ei ajanut koko kautta 2024"
             ],
             [
               "Esteban Ocon",
               "-60 %",
-              ""
+              "ei ajanut koko kautta 2024"
             ],
             [
               "Fernando Alonso",
@@ -3557,135 +3704,106 @@
               ""
             ],
             [
+              "Valtteri Bottas",
+              "-100 %",
+              ""
+            ],
+            [
               "Logan Sargeant",
               "-100 %",
               "(ei ajanut koko kautta)"
             ],
             [
-              "Valtteri Bottas",
-              "-100 %",
-              ""
-            ]
-          ]
-        },
-        {
-          "year": 2023,
-          "tableClass": "drivers-improvement-2023-table",
-          "columns": [
-            "Kuljettaja",
-            "Kehitys",
-            "Muutokset edellisestä kaudesta"
-          ],
-          "rows": [
-            [
-              "Alexander Albon",
-              "+575 %",
-              ""
-            ],
-            [
-              "Lance Stroll",
-              "+311 %",
-              ""
-            ],
-            [
-              "Pierre Gasly",
-              "+170 %",
-              "eri talli (+3)"
-            ],
-            [
-              "Fernando Alonso",
-              "+154 %",
-              "eri talli (-1)"
-            ],
-            [
-              "Lando Norris",
-              "+68 %",
-              ""
-            ],
-            [
-              "Yuki Tsunoda",
-              "+42 %",
-              ""
-            ],
-            [
-              "Max Verstappen",
-              "+27 %",
-              ""
-            ],
-            [
-              "Zhou Guanyu",
-              "+0 %",
-              ""
-            ],
-            [
-              "Lewis Hamilton",
-              "-3 %",
-              ""
-            ],
-            [
-              "Sergio Perez",
-              "-7 %",
-              ""
-            ],
-            [
-              "Carlos Sainz",
-              "-19 %",
-              ""
-            ],
-            [
-              "Charles Leclerc",
-              "-33 %",
-              ""
-            ],
-            [
-              "George Russell",
-              "-36 %",
-              ""
-            ],
-            [
-              "Esteban Ocon",
-              "-37 %",
-              ""
-            ],
-            [
-              "Valtteri Bottas",
-              "-80 %",
-              ""
-            ],
-            [
-              "Daniel Ricciardo",
-              "-84 %",
-              "eri talli (-3) (ei ajanut koko kautta)"
-            ],
-            [
-              "Kevin Magnussen",
-              "-88 %",
-              ""
-            ],
-            [
-              "Oscar Piastri",
+              "Oliver Bearman",
               "-",
-              ""
+              "ei ajanut koko kautta 2024"
             ],
             [
-              "Nico Hülkenberg",
+              "Franco Colapinto",
               "-",
-              ""
+              "ei ajanut koko kautta 2024"
             ],
             [
-              "Logan Sargeant",
+              "Jack Doohan",
               "-",
-              ""
+              "ei ajanut koko kautta 2024"
             ]
           ]
         }
-      ]
+      ],
+      "note": "Kehitys on laskettu MM-pisteistä."
     },
     {
       "id": "kausitilasto-10",
       "title": "Tallien kehitys",
       "description": "Kuinka kukin talli kehittyi edelliseen kauteen verrattuna.",
       "seasons": [
+        {
+          "year": 2026,
+          "tableClass": "constructors-improvement-2026-table",
+          "columns": [
+            "Talli",
+            "Kehitys",
+            "Muutokset edellisestä kaudesta"
+          ],
+          "rows": [
+            [
+              "Alpine",
+              "+305 %",
+              ""
+            ],
+            [
+              "Mercedes",
+              "+57 %",
+              ""
+            ],
+            [
+              "Ferrari",
+              "+37 %",
+              ""
+            ],
+            [
+              "Racing Bulls",
+              "+26 %",
+              "uusi kuljettaja (tulokas)"
+            ],
+            [
+              "Red Bull",
+              "+8 %",
+              "kuljettajamuutoksia"
+            ],
+            [
+              "McLaren",
+              "-42 %",
+              ""
+            ],
+            [
+              "Haas",
+              "-59 %",
+              "kuljettajamuutoksia"
+            ],
+            [
+              "Audi",
+              "-59 %",
+              "entinen Sauber"
+            ],
+            [
+              "Williams",
+              "-88 %",
+              ""
+            ],
+            [
+              "Aston Martin",
+              "-92 %",
+              ""
+            ],
+            [
+              "Cadillac",
+              "-",
+              "uusi talli"
+            ]
+          ]
+        },
         {
           "year": 2025,
           "tableClass": "constructors-improvement-2025-table",
@@ -3804,67 +3922,6 @@
             [
               "Sauber",
               "-75 %",
-              ""
-            ]
-          ]
-        },
-        {
-          "year": 2023,
-          "tableClass": "constructors-improvement-2023-table",
-          "columns": [
-            "Talli",
-            "Kehitys",
-            "Muutokset edellisestä kaudesta"
-          ],
-          "rows": [
-            [
-              "Aston Martin",
-              "+409 %",
-              "uusi kuljettaja"
-            ],
-            [
-              "Williams",
-              "+250 %",
-              "uusi kuljettaja (tulokas)"
-            ],
-            [
-              "McLaren",
-              "+90 %",
-              "uusi kuljettaja (tulokas)"
-            ],
-            [
-              "Red Bull",
-              "+13 %",
-              ""
-            ],
-            [
-              "Mercedes",
-              "-21 %",
-              ""
-            ],
-            [
-              "Ferrari",
-              "-28 %",
-              ""
-            ],
-            [
-              "AlphaTauri",
-              "-29 %",
-              "uusi kuljettaja (tulokas)"
-            ],
-            [
-              "Alpine",
-              "-31 %",
-              "uusi kuljettaja"
-            ],
-            [
-              "Haas",
-              "-68 %",
-              "uusi kuljettaja"
-            ],
-            [
-              "Alfa Romeo",
-              "-71 %",
               ""
             ]
           ]
