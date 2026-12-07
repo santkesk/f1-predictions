@@ -83,15 +83,19 @@
       ticks.flatMap(t=>[svg('line',{class:'chart-grid',x1:48,x2:775,y1:Y(t),y2:Y(t)}),svg('text',{x:36,y:Y(t)+4,'text-anchor':'end'},pct?percent(t):t)]),
       years.map(y=>svg('text',{x:X(y),y:282,'text-anchor':'middle'},y)),
       players.map(p=>{
-        const nodes=[];let previous=null;
+        const nodes=[];let previous=null,previousYear=null;
         years.forEach(year=>{
           const entry=p.history.find(r=>r.year===year);
-          if(!entry){previous=null;return;}
-          const v=entry[metric];if(v===null||v===undefined){previous=null;return;}
+          if(!entry)return;
+          const v=entry[metric];if(v===null||v===undefined)return;
           const point=[X(year),Y(v)];
-          if(previous)nodes.push(svg('path',{class:'chart-line',d:`M ${previous[0]} ${previous[1]} L ${point[0]} ${point[1]}`}));
+          if(previous){
+            const gap=year-previousYear>1;
+            nodes.push(svg('path',{class:'chart-line',d:`M ${previous[0]} ${previous[1]} L ${point[0]} ${point[1]}`,'stroke-dasharray':gap?'1 7':'none','stroke-linecap':'round'},
+              gap?svg('title',{},`${p.name} · ${previousYear}–${year}: välissä ei tulosta`):''));
+          }
           nodes.push(svg('circle',{class:'chart-point',cx:point[0],cy:point[1],r:5},svg('title',{},`${p.name} · ${year}: ${pct?percent(v):v}`)));
-          previous=point;
+          previous=point;previousYear=year;
         });
         return svg('g',{'data-series':p.name,style:`--series:${playerToken(p.id)}`},nodes);
       }));
@@ -101,7 +105,7 @@
       const show=button.getAttribute('aria-pressed')!=='true';button.setAttribute('aria-pressed',String(show));
       graph.querySelectorAll('[data-series]').forEach(group=>{if(group.dataset.series===button.dataset.toggleSeries)group.classList.toggle('series-off',!show);});
     });
-    return el('div',{class:'chart-box'},legendEl,el('div',{class:'chart-scroll'},graph));
+    return el('div',{class:'chart-box'},legendEl,el('div',{class:'chart-scroll'},graph),el('p',{class:'stats-note'},'Pisteviiva yhdistää tulokset niiden kausien yli, joilta pelaajalla ei ole tulosta.'));
   }
   function barChart(standings){
     const max=Math.max(1,...standings.map(r=>r.points));
