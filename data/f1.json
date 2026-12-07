@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "source": "Career and constructor statistics checked against Formula1.com on 2026-11-18, through 2026 Sao Paulo GP. Team history uses explicitly separated constructor eras. Owner-supplied 2027 roster retained.",
+  "source": "Career and constructor statistics updated against Formula1.com on 2026-12-07, through the 2026 Abu Dhabi GP (2026 season complete). Team history uses explicitly separated constructor eras. Owner-supplied 2027 roster retained.",
   "referenceSeason": 2027,
   "teams": [
     {
@@ -12,28 +12,28 @@
       "activeYears": "Mercedes 2010– · tallihistoria 1970–",
       "overviewStats": {
         "Maailmanmestaruudet": 9,
-        "Voitot": 134,
-        "Podiumit": 317,
-        "Paalupaikat": 147,
-        "Nopeimmat kierrokset": 116
+        "Voitot": 135,
+        "Podiumit": 320,
+        "Paalupaikat": 148,
+        "Nopeimmat kierrokset": 117
       },
       "achievementHeading": "Saavutukset (tallihistoria yhteensä)",
       "achievements": {
         "Maailmanmestaruudet": 11,
-        "Voitot": 166,
-        "Podiumit": 428,
-        "Paalupaikat": 169,
-        "Nopeimmat kierrokset": 140
+        "Voitot": 167,
+        "Podiumit": 431,
+        "Paalupaikat": 170,
+        "Nopeimmat kierrokset": 141
       },
       "drivers": [
         {
           "name": "Kimi Antonelli",
           "careerStats": {
             "Maailmanmestaruudet": 1,
-            "Voitot": 9,
-            "Podiumit": 19,
+            "Voitot": 10,
+            "Podiumit": 21,
             "Paalupaikat": 7,
-            "Nopeimmat kierrokset": 11
+            "Nopeimmat kierrokset": 12
           },
           "statsSource": "https://www.formula1.com/en/drivers/kimi-antonelli"
         },
@@ -42,8 +42,8 @@
           "careerStats": {
             "Maailmanmestaruudet": 0,
             "Voitot": 8,
-            "Podiumit": 32,
-            "Paalupaikat": 12,
+            "Podiumit": 33,
+            "Paalupaikat": 13,
             "Nopeimmat kierrokset": 13
           },
           "statsSource": "https://www.formula1.com/en/drivers/george-russell"
@@ -80,39 +80,39 @@
           ],
           [
             "Voitot",
-            134,
+            135,
             8,
             1,
             0,
             23,
-            166
+            167
           ],
           [
             "Podiumit",
-            317,
+            320,
             15,
             4,
             15,
             77,
-            428
+            431
           ],
           [
             "Paalupaikat",
-            147,
+            148,
             5,
             1,
             2,
             14,
-            169
+            170
           ],
           [
             "Nopeimmat kierrokset",
-            116,
+            117,
             4,
             0,
             0,
             20,
-            140
+            141
           ]
         ]
       },
@@ -204,28 +204,28 @@
       "activeYears": "Red Bull 2005– · tallihistoria 1997–",
       "overviewStats": {
         "Maailmanmestaruudet": 6,
-        "Voitot": 133,
-        "Podiumit": 312,
-        "Paalupaikat": 113,
-        "Nopeimmat kierrokset": 104
+        "Voitot": 135,
+        "Podiumit": 314,
+        "Paalupaikat": 115,
+        "Nopeimmat kierrokset": 105
       },
       "achievementHeading": "Saavutukset (tallihistoria yhteensä)",
       "achievements": {
         "Maailmanmestaruudet": 6,
-        "Voitot": 134,
-        "Podiumit": 319,
-        "Paalupaikat": 114,
-        "Nopeimmat kierrokset": 104
+        "Voitot": 136,
+        "Podiumit": 321,
+        "Paalupaikat": 116,
+        "Nopeimmat kierrokset": 105
       },
       "drivers": [
         {
           "name": "Max Verstappen",
           "careerStats": {
             "Maailmanmestaruudet": 4,
-            "Voitot": 74,
-            "Podiumit": 139,
-            "Paalupaikat": 50,
-            "Nopeimmat kierrokset": 38
+            "Voitot": 76,
+            "Podiumit": 141,
+            "Paalupaikat": 51,
+            "Nopeimmat kierrokset": 39
           },
           "statsSource": "https://www.formula1.com/en/drivers/max-verstappen"
         },
@@ -235,7 +235,7 @@
             "Maailmanmestaruudet": 0,
             "Voitot": 0,
             "Podiumit": 4,
-            "Paalupaikat": 0,
+            "Paalupaikat": 1,
             "Nopeimmat kierrokset": 0
           },
           "statsSource": "https://www.formula1.com/en/drivers/isack-hadjar"
@@ -266,31 +266,31 @@
           ],
           [
             "Voitot",
-            133,
+            135,
             0,
             1,
-            134
+            136
           ],
           [
             "Podiumit",
-            312,
+            314,
             2,
             5,
-            319
+            321
           ],
           [
             "Paalupaikat",
-            113,
+            115,
             0,
             1,
-            114
+            116
           ],
           [
             "Nopeimmat kierrokset",
-            104,
+            105,
             0,
             0,
-            104
+            105
           ]
         ]
       },
@@ -321,7 +321,7 @@
       "overviewStats": {
         "Maailmanmestaruudet": 10,
         "Voitot": 206,
-        "Podiumit": 566,
+        "Podiumit": 570,
         "Paalupaikat": 181,
         "Nopeimmat kierrokset": 186
       },
@@ -329,7 +329,7 @@
       "achievements": {
         "Maailmanmestaruudet": 10,
         "Voitot": 206,
-        "Podiumit": 566,
+        "Podiumit": 570,
         "Paalupaikat": 181,
         "Nopeimmat kierrokset": 186
       },
@@ -339,7 +339,7 @@
           "careerStats": {
             "Maailmanmestaruudet": 1,
             "Voitot": 14,
-            "Podiumit": 50,
+            "Podiumit": 51,
             "Paalupaikat": 20,
             "Nopeimmat kierrokset": 20
           },
@@ -350,7 +350,7 @@
           "careerStats": {
             "Maailmanmestaruudet": 0,
             "Voitot": 9,
-            "Podiumit": 28,
+            "Podiumit": 31,
             "Paalupaikat": 6,
             "Nopeimmat kierrokset": 9
           },
@@ -385,7 +385,7 @@
         "Voitot": 0,
         "Podiumit": 1,
         "Paalupaikat": 0,
-        "Nopeimmat kierrokset": 0
+        "Nopeimmat kierrokset": 1
       },
       "achievementHeading": "Saavutukset (tallihistoria yhteensä)",
       "achievements": {
@@ -393,7 +393,7 @@
         "Voitot": 2,
         "Podiumit": 6,
         "Paalupaikat": 1,
-        "Nopeimmat kierrokset": 4
+        "Nopeimmat kierrokset": 5
       },
       "drivers": [
         {
@@ -403,7 +403,7 @@
             "Voitot": 0,
             "Podiumit": 0,
             "Paalupaikat": 0,
-            "Nopeimmat kierrokset": 0
+            "Nopeimmat kierrokset": 1
           },
           "statsSource": "https://www.formula1.com/en/drivers/liam-lawson"
         },
@@ -477,12 +477,12 @@
           ],
           [
             "Nopeimmat kierrokset",
-            0,
+            1,
             1,
             2,
             1,
             0,
-            4
+            5
           ]
         ]
       },
@@ -3907,9 +3907,9 @@
     "modifications": "Pienennetty ja muunnettu WebP-muotoon; esityksessä tummennus ja responsiivinen rajaus."
   },
   "statistics": {
-    "checkedAt": "2026-11-18",
-    "checkedLabel": "18.11.2026",
-    "throughLabel": "São Paulon GP 8.11.2026 asti",
+    "checkedAt": "2026-12-07",
+    "checkedLabel": "7.12.2026",
+    "throughLabel": "Kauden 2026 loppuun (Abu Dhabin GP 6.12.2026)",
     "method": "Vain Formula 1:n MM-sarjan Grand Prix -tilastot. Tallien mestaruudet ovat valmistajien mestaruuksia, kuljettajien mestaruudet henkilökohtaisia. Podiumit tarkoittavat yksittäisiä sijoituksia kolmen parhaan joukkoon.",
     "detail": "Tallien luvut on laskettu Formula1.comin kilpailutuloksista ja paalupaikka- sekä nopein kierros -arkistoista. Kaksoispodium on kaksi podiumia. Sprinttien voittoja ja podiumeja ei lasketa mukaan. Kuljettajien uratilastot perustuvat F1:n kuljettajaprofiileihin; nopeimmat kierrokset on laskettu tulosarkistosta. Tallin historian yhteissumma sisältää vain taulukossa mainitut nimet ja vuodet. Jaetulla autolla saavutettu tulos lasketaan tallille kerran. Saman tallin jakama nopein kierros lasketaan kerran kilpailua kohti. Tallien luvut perustuvat kilpailukohtaiseen arkistoon, joten ne voivat poiketa F1:n profiilien koontiluvuista.",
     "sources": [
