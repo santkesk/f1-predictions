@@ -52,7 +52,9 @@
     });
     bingo.querySelector('.stage-kicker').textContent=`OSIO ${totalStages} / ${totalStages}`;
     bingo.querySelector('.bingo-container>p').textContent=`${config.bingo.number}. ${config.bingo.instructions}`;
-    bingo.querySelector('#bingo-event-list').replaceChildren(...config.bingo.scenarios.map(scenario=>el('button',{class:'bingo-event-option','data-scenario':scenario,type:'button'},scenario)));
+    bingo.querySelector('#bingo-event-list').replaceChildren(...config.bingo.scenarios.map(scenario=>
+      el('button',{class:'bingo-event-option','data-scenario':scenario,type:'button'},
+        el('span',{class:'bingo-event-statement'},scenario))));
     const bingoScore=bingo.querySelector('.points-info p');
     config.bingo.scoring.forEach((line,index)=>{if(index)bingoScore.append(el('br'));bingoScore.append(line);});
     bingo.removeAttribute('data-render');
@@ -60,6 +62,7 @@
     document.querySelector('main>h1').textContent=`Ennustukset ${config.season}`;
     const intro=document.querySelector('main>p');intro.textContent=`Tee ennustuksesi Formula 1 -kaudesta ${config.season} vaihe vaiheelta. Voit siirtyä osioiden välillä vapaasti ja muuttaa vastauksiasi ennen tallennusta. Luonnos tallentuu tähän selaimeen. Lähetä valmis ennustus järjestäjälle viimeisessä vaiheessa.`;
     document.querySelector('.progress-heading .eyebrow').textContent=`KISASUUNNITELMA / ${config.season}`;
+    setupPredictionHistory(config,f1);
     setupPredictionUI(config,colors);
     window.setupPredictionSubmission(config, data.players, connection);
     form.hidden=false;
@@ -68,6 +71,87 @@
     form.hidden=true;
     app.showError(error,document.querySelectorAll('[data-render="prediction-status"]'));
   }
+
+// History is read from the same source as Tietopankki; answers stay in place.
+function setupPredictionHistory(config, f1) {
+  const year=config.season-1;
+  const rows=n=>f1.historicalResults.find(c=>c.id===`kausitilasto-${n}`)?.seasons.find(s=>s.year===year)?.rows||[];
+  const sorted=(n,column)=>[...rows(n)].sort((a,b)=>Number(b[column])-Number(a[column]));
+  const countRows=(n,column,limit=Infinity)=>sorted(n,column).filter(r=>Number(r[column])>0).slice(0,limit).map(r=>[r[0],r[column]]);
+  function block(title,columns,values) {
+    return el('section',{class:'prediction-history-topic'},el('h4',{},title),
+      values.length?el('div',{class:'history-table-scroll',tabindex:'0',role:'region','aria-label':`${title} ${year}`},
+        el('table',{},el('caption',{class:'sr-only'},`${title} ${year}`),
+          el('thead',{},el('tr',{},columns.map(c=>el('th',{scope:'col'},c)))),
+          el('tbody',{},values.map(row=>el('tr',{},row.map((v,i)=>el(i===0?'th':'td',i===0?{scope:'row'}:{},v??'–')))))))
+        :el('p',{class:'history-note'},'Tietoja ei ole saatavilla.'));
+  }
+  function comparisons(n,title) {
+    const ranked=rows(n).map(r=>{
+      const [a,b]=String(r[2]).split(':').map(Number);
+      return {difference:Math.abs(a-b),values:[a>=b?r[1]:r[3],`${Math.max(a,b)}–${Math.min(a,b)}`,Math.abs(a-b)]};
+    }).filter(r=>Number.isFinite(r.difference)).sort((a,b)=>b.difference-a.difference);
+    // Include tied scores at the cutoff; no arbitrary tie-break between equal results.
+    const cutoff=ranked[Math.min(2,ranked.length-1)]?.difference;
+    return block(title,['Kuljettaja','Voitot–häviöt','Erotus'],ranked.filter(r=>r.difference>=cutoff).map(r=>r.values));
+  }
+  const championship=rows(1),teams=rows(5);
+  const content={
+    'championship-questions':()=>[
+      block('1. MM-sarjan kolme parasta',['Sija','Kuljettaja','Pisteet'],championship.filter(r=>r[0]<=3).map(r=>[r[0],r[1],r[3]])),
+      block('2. MM-sarjan sijat 8–12',['Sija','Kuljettaja','Pisteet'],championship.filter(r=>r[0]>=8&&r[0]<=12).map(r=>[r[0],r[1],r[3]]))],
+    'win-questions':()=>[block('3–4. Kilpailuvoittajat',['Kuljettaja','Voitot'],countRows(2,2))],
+    'podium-questions':()=>[block('5–6. Podiumille ajaneet',['Kuljettaja','Podiumit'],countRows(2,3))],
+    'pole-questions':()=>[
+      block('7. Eniten paalupaikkoja: kolme parasta',['Kuljettaja','Paalupaikat'],countRows(3,2,3)),
+      block('8. Keskikastin parhaat aika-ajosijat',['Kuljettaja','Paras lähtösija'],year===2026?[['Pierre Gasly','1.'],['Liam Lawson','5.'],['Nico Hülkenberg','6.']]:[])],
+    'fastestlap_and_sprint-questions':()=>[
+      block('9. Nopeimmat kierrokset: kolme parasta',['Kuljettaja','Nopeimmat kierrokset'],countRows(3,3,3)),
+      block('10. Sprinttien kolme parasta',['Kuljettaja','Pisteet','Voitot'],rows(4).slice(0,3).map(r=>[r[0],r[3],r[2]]))],
+    'team-questions':()=>[
+      block('11. Kolme parasta tallia',['Sija','Talli','Pisteet'],teams.slice(0,3)),
+      block('12. Kolme viimeistä tallia',['Sija','Talli','Pisteet'],teams.slice(-3))],
+    'teammates-questions':()=>[
+      comparisons(6,'13. Suurimmat aika-ajojen voitto–häviö-erot'),
+      comparisons(7,'14. Suurimmat kilpailujen voitto–häviö-erot'),
+      block('15. Kolme suurinta tallikaverien piste-eroa',['Talli','Piste-ero'],year===2026?[['Aston Martin','100 %'],['Haas','71 %'],['Red Bull','62 %']]:[]),
+      el('p',{class:'history-note'},'Tasatulokset mukana. Usean kuljettajan yhteinen rivi on yhdistetty tallikaverivertailu.')],
+    'retirement-questions':()=>[
+      block('16. Eniten keskeytyksiä: kolme parasta',['Kuljettaja','Keskeytykset'],countRows(8,2,3)),
+      block('17–18. Kilpailujen keskeytykset',['Tilasto','Määrä'],year===2026?[['Kilpailuja ilman keskeytyksiä',0],['Eniten keskeytyksiä yhdessä kilpailussa',7]]:[])],
+    'improvement-questions':()=>[
+      block('19. Kaikkien tallien kehitys',['Talli','Kehitys','Huomio'],rows(10)),
+      block('20–21. Kaikkien kuljettajien kehitys',['Kuljettaja','Kehitys','Huomio'],rows(9))],
+    'changes-questions':()=>[
+      block('22. Kuljettajavaihdokset seuraavalle kaudelle',['Talli','Vaihdos'],year===2026?[['Haas','Esteban Ocon → Rafael Camara']]:[]),
+      block('23–24. Kuljettajamäärät',['Tilasto','Määrä'],year===2026?[['Uusia kuljettajia seuraavalle kaudelle',1],['Kaudella ajaneita eri kuljettajia',25]]:[])],
+    'bingo':()=>config.bingo.scenarios.map(statement=>el('section',{class:'prediction-history-topic'},
+      el('h4',{},statement),el('p',{class:'history-note'},config.bingo.scenarioHints?.[statement]||'Taustatietoa ei ole saatavilla.')))
+  };
+  const panels=[];
+  let expanded=false;
+  function sync() {
+    form.closest('main').classList.toggle('history-expanded',expanded);
+    panels.forEach(({stage,button,panel})=>{
+      stage.classList.toggle('has-open-history',expanded);
+      button.setAttribute('aria-expanded',String(expanded));panel.hidden=!expanded;
+    });
+  }
+  [...config.stages,{id:'bingo',title:'Bingo'}].forEach(stageConfig=>{
+    const stage=document.getElementById(stageConfig.id),id=`${stageConfig.id}-history`;
+    const button=el('button',{type:'button',class:'prediction-history-toggle','aria-expanded':'false','aria-controls':id},
+      el('span',{'aria-hidden':'true',class:'history-info-icon'},'i'),'Viime kauden tilastot',el('span',{'aria-hidden':'true',class:'history-chevron'},'⌄'));
+    const close=el('button',{type:'button',class:'history-close','aria-label':'Sulje tilastot'},'Sulje');
+    const panel=el('aside',{id,class:'prediction-history',hidden:true,'aria-labelledby':id+'-title'},
+      el('div',{class:'history-heading'},el('h3',{id:id+'-title'},stageConfig.id==='bingo'?'Viime kauden tapahtumat':`${stageConfig.title} · ${year}`),close),
+      content[stageConfig.id]?.()||el('p',{},'Tietoja ei ole saatavilla.'),
+      stageConfig.id!=='bingo'?el('p',{class:'history-note'},'* = ei osallistunut kaikkiin kauden kilpailuihin.'):null,
+      el('a',{class:'history-archive-link',href:app.url('seasonsinfo.html'),target:'_blank',rel:'noopener'},'Kaikki tilastot: Viime kaudet (uusi välilehti)'));
+    stage.querySelector('h2').after(button,panel);panels.push({stage,button,panel});
+    button.addEventListener('click',()=>{expanded=!expanded;sync();});
+    close.addEventListener('click',()=>{expanded=false;sync();button.focus({preventScroll:true});});
+  });
+}
 
 function setupPredictionUI(config, colors) {
   const form = document.getElementById('predictionForm');

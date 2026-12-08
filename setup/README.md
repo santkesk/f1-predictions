@@ -2,13 +2,13 @@
 
 This is a free Google Apps Script receiver for the existing GitHub Pages form. The spreadsheet stays private. Players use their name and an organizer-issued code, not a Google login. The code grants permission to submit for that player; share it privately. No Google credentials belong in the website.
 
-## Update an existing 2027 spreadsheet (roster revision 2027-v2)
+## Update an existing 2027 spreadsheet (bingo revision 2027-v3)
 
 1. Replace the entire Apps Script Code.gs with Code.gs from this updated ZIP. Save.
-2. Run **updateSeasonForSetup** (not setupSeason). It moves the old Settings, Questions, Options, Submissions, Scores and Correct tabs to dated `_archive_...` tabs, preserving the existing submission and its original questions together. It creates fresh active tabs with the requested roster/year changes. **Players_2027 and its private codes are preserved.** The earlier submission is retained in the archive; it is not counted as a prediction for the revised questions. Players submit again once the season opens.
+2. Run **updateSeasonForSetup** (not setupSeason). It moves the old Settings, Questions, Options, Submissions, Scores and Correct tabs to dated `_archive_...` tabs, preserving the existing submission and its original questions together. It creates fresh active tabs with the updated 2027 roster, question limits and bingo statements with background notes. **Players_2027 and its private codes are preserved.** The earlier submission is retained in the archive; it is not counted as a prediction for the revised questions. Players submit again once the season opens.
 3. Choose **Deploy → Manage deployments → Edit → New version → Deploy** to update the existing /exec URL. No new URL is necessary.
-4. Keep the season in **setup** mode while bingo is unfinished. Both the website and updated receiver reject submissions in this mode. No test answer can freeze the unfinished questions. Existing sample bingo statements remain visible only for preview.
-5. Later edit the bingo/scenarios and any remaining questions in Sheets, export the question file, and give it to the website maintainer. When everything is ready, run **openSeason** to lock the questions and open collection, export the question file again, and publish that final file on the website. The frontend stays paused until its file also says `collectionMode: "open"`.
+4. Keep the season in **setup** mode while reviewing the questions. Both the website and updated receiver reject submissions in this mode. No test answer can freeze the unfinished questions. The 12 new bingo statements and their background notes are available in the preview.
+5. Review the bingo/scenarios and any remaining questions in Sheets, export the question file, and give it to the website maintainer. When everything is ready, run **openSeason** to lock the questions and open collection, export the question file again, and publish that final file on the website. The frontend stays paused until its file also says `collectionMode: "open"`.
 
 The update function is safe to rerun once this exact revision is already in setup mode: it leaves the current tables untouched. To intentionally revise another already-open season, use a new revision identifier first. If migration fails while creating fresh tables, it restores the original active tabs. Keep the archive tabs as your backup.
 
@@ -23,7 +23,7 @@ The update function is safe to rerun once this exact revision is already in setu
 7. Export **F1 Ennustukset → Vie kysymystiedosto** and use that file as the website's `data/seasons/2027.json`. This ensures the form and the server use identical questions and choices.
 8. In `Players_2027`, distribute each person's **private_code** individually. Keep their IDs and names unchanged. Set enabled to the boolean FALSE to revoke a code. Codes can be rotated by replacing them with a new long random value. Never add codes to GitHub, URLs, or question/result exports.
 
-The downloaded initial questions preserve the existing website questions. They are a TEMPLATE, not a verified 2027 roster: review driver choices, references to 2025, counts, and bingo statements before opening predictions.
+The downloaded initial questions match the website’s 2027 configuration, including the organizer-provided roster, bingo statements and background notes. Review the configuration before opening predictions.
 
 ## Tabs
 

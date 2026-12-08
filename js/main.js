@@ -75,7 +75,7 @@
       const countdownHeading = document.querySelector('#countdown-heading');
       if (kicker) kicker.replaceChildren(el('span', {class:'signal'}), ` FORMULA 1 / KAUSI ${season}`);
       if (heading) heading.replaceChildren(String(season), el('span', {class:'hero-period'}, '.'));
-      if (countdownHeading) countdownHeading.textContent = `Aikaa kauden ${season} alkuun:`;
+      if (countdownHeading) countdownHeading.textContent = `Aikaa kauden ${season} ennustusten sulkeutumiseen:`;
       const target = new Date(data.prediction.deadline).getTime();
       if (!Number.isFinite(target)) throw new Error('Invalid prediction deadline');
       const fields = ['days','hours','minutes','seconds'].map(id => document.getElementById(id));

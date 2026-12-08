@@ -17,7 +17,7 @@
   let playerByName=new Map();
   function playerLink(name){
     const player=playerByName.get(name);
-    if(!player)return name;
+    if(!player || player.count===0)return name;
     return el('a',{class:'player-link',href:url(`Players/${player.id}.html`),style:{'--player':playerToken(player.id)}},el('span',{class:'player-dot','aria-hidden':'true'}),name);
   }
   function cellContent(value){
@@ -130,7 +130,8 @@
     });
   }
   function renderStatistics(model){
-    const {players,seasons,years,completedYears,data}=model;
+    const {seasons,years,completedYears,data}=model;
+    const players=model.players.filter(p=>p.count>0);
     render('summary-metrics',metrics([['Päättyneet kaudet',String(completedYears.length)],['Pelaajat',String(players.length).padStart(2,'0')],['Eniten voittoja',Math.max(0,...players.map(p=>p.wins))]]));
     const rankingRows=players.map(p=>[playerLink(p.name),...years.map(y=>p.history.find(h=>h.year===y)?.rank??((data.participation?.[y]||[]).includes(p.name)?'✓':'–'))]);
     render('rankings',makeTable(['Pelaaja',...years],rankingRows,{id:'mainTable'},(value,i)=>i&&typeof value==='number'&&value<=3?{class:`rank-${value}`}:value==='✓'?{title:'Osallistuminen merkitty; sijoitus ei vielä saatavilla'}:{}));
@@ -269,8 +270,9 @@
     document.querySelector('#reset-filters').addEventListener('click',()=>{player.value=category.value=question.value='';drawCards();});
   }
   function renderPlayers(model){
-    document.querySelector('.stats-hero p').textContent=`${model.players.length} pelaajaa, ${model.seasons.length} päättynyttä kautta. Valitse pelaaja ja tutustu hänen ennustushistoriaansa.`;
-    render('players',el('div',{class:'players-grid'},[...model.players].sort((a,b)=>a.name.localeCompare(b.name,'fi')).map(p=>el('a',{class:'player-card',href:url(`Players/${p.id}.html`),style:{'--player':playerToken(p.id)}},
+    const players=model.players.filter(p=>p.count>0);
+    document.querySelector('.stats-hero p').textContent=`${players.length} pelaajaa, ${model.completedYears.length} päättynyttä kautta. Valitse pelaaja ja tutustu hänen ennustushistoriaansa.`;
+    render('players',el('div',{class:'players-grid'},[...players].sort((a,b)=>a.name.localeCompare(b.name,'fi')).map(p=>el('a',{class:'player-card',href:url(`Players/${p.id}.html`),style:{'--player':playerToken(p.id)}},
       el('div',{class:'player-card-top'},el('span',{class:'player-monogram'},p.name[0])),el('h2',{},p.name),el('div',{class:'player-mini'},[[p.wins,'voittoa'],[p.points,'pistettä'],[p.count,'kautta']].map(([v,label])=>el('span',{},el('strong',{},v),label))),el('span',{class:'player-cta'},'Pelaajan tilastot →')))));
   }
   async function renderProfile(model){

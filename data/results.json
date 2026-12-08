@@ -3,7 +3,7 @@
   "source": "Existing F1 Predictions website; source values preserved.",
   "prediction": {
     "season": 2027,
-    "deadline": "2027-03-12T16:00:00+02:00",
+    "deadline": "2027-02-22T00:00:00+02:00",
     "stages": [
       {
         "id": "championship-questions",
@@ -798,6 +798,36 @@
       "name": "Kalle",
       "overallPercent": 30,
       "totalMaximumPoints": 1609
+    },
+    {
+      "id": "leevi",
+      "name": "Leevi",
+      "overallPercent": null,
+      "totalMaximumPoints": 0
+    },
+    {
+      "id": "mari",
+      "name": "Mari",
+      "overallPercent": null,
+      "totalMaximumPoints": 0
+    },
+    {
+      "id": "edu",
+      "name": "Edu",
+      "overallPercent": null,
+      "totalMaximumPoints": 0
+    },
+    {
+      "id": "veera",
+      "name": "Veera",
+      "overallPercent": null,
+      "totalMaximumPoints": 0
+    },
+    {
+      "id": "venu",
+      "name": "Venu",
+      "overallPercent": null,
+      "totalMaximumPoints": 0
     }
   ],
   "overallOrder": [
