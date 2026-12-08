@@ -1945,3 +1945,11 @@ th[aria-sort=descending] .sort-btn:after {
  .story-question-header { padding:16px; }
  .story-bingo-cell { padding:10px 5px; font-size:.75rem; min-height:125px; }
 }
+
+
+.profile-metrics .metric--text strong {
+  font-size: 1.05rem;
+  line-height: 1.4;
+  letter-spacing: normal;
+  overflow-wrap: anywhere;
+}

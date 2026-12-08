@@ -273,17 +273,74 @@
     render('players',el('div',{class:'players-grid'},[...model.players].sort((a,b)=>a.name.localeCompare(b.name,'fi')).map(p=>el('a',{class:'player-card',href:url(`Players/${p.id}.html`),style:{'--player':playerToken(p.id)}},
       el('div',{class:'player-card-top'},el('span',{class:'player-monogram'},p.name[0])),el('h2',{},p.name),el('div',{class:'player-mini'},[[p.wins,'voittoa'],[p.points,'pistettä'],[p.count,'kautta']].map(([v,label])=>el('span',{},el('strong',{},v),label))),el('span',{class:'player-cta'},'Pelaajan tilastot →')))));
   }
-  function renderProfile(model){
+  async function renderProfile(model){
     const p=model.players.find(p=>p.id===document.body.dataset.id);if(!p)throw new Error('Pelaajaa ei löydy');
+    if(p.count===0){
+      render('player-profile',el('h1',{},'Pelaajaprofiili ei vielä saatavilla'),el('p',{},'Profiili julkaistaan ensimmäisen päättyneen ennustuskauden jälkeen.'),el('a',{href:url('players.html')},'Takaisin pelaajiin'));
+      return;
+    }
+    const archive=await app.load('prediction-archive');
+    const seasons=new Map(archive.seasons.filter(s=>s.status==='final').map(s=>[s.year,s]));
+    model.seasons.forEach(s=>{if(s.archive?.status==='final')seasons.set(s.year,s.archive);});
+    const bestSeasons=p.history.map(h=>{
+      const max=model.data.maximumPointsByYear?.[h.year]?.total || seasons.get(h.year)?.maximumPoints?.total;
+      return {year:h.year,percent:max>0?h.points/max*100:h.percent};
+    }).filter(h=>Number.isFinite(h.percent));
+    const bestPercent=Math.max(...bestSeasons.map(h=>h.percent));
+    const bestSeason=bestSeasons.length?`${bestSeasons.filter(h=>Math.abs(h.percent-bestPercent)<1e-9).map(h=>h.year).join(', ')} (${bestPercent.toLocaleString('fi-FI',{maximumFractionDigits:1})} %)`:'–';
+    const categories=new Map();let bingoTotal=0,bingoComplete=true;
+    for(const season of seasons.values()){
+      const seasonCategories=new Map();
+      for(const q of season.questions){
+        const topic=q.topic.replace(/\s+20\d{2}$/, '');
+        const totals=seasonCategories.get(topic)||new Map();
+        for(const a of q.answers){
+          if(!Number.isFinite(a.points))continue;
+          const id=a.playerId||model.players.find(player=>player.name===a.player)?.id||a.player;
+          if(id)totals.set(id,(totals.get(id)||0)+a.points);
+        }
+        seasonCategories.set(topic,totals);
+        const answer=q.answers.find(a=>a.playerId===p.id || a.player===p.name);
+        if(!answer)continue;
+        if(q.topic==='Bingo'){
+          const b=answer.bingo;
+          if(!b?.validGrid){bingoComplete=false;}
+          else{
+            const cells=[...b.squares].sort((a,b)=>a.row-b.row||a.column-b.column);
+            const lines=[];for(let i=0;i<3;i++)lines.push([i*3,i*3+1,i*3+2],[i,i+3,i+6]);
+            if(b.diagonalsAllowed)lines.push([0,4,8],[2,4,6]);
+            bingoTotal+=lines.filter(line=>line.every(i=>cells[i]?.correct===true)).length;
+          }
+        }
+      }
+      // Compare category totals within each season so scoring scales cannot dominate.
+      for(const [topic,totals] of seasonCategories){
+        if(!totals.has(p.id))continue;
+        const opponents=[...totals].filter(([id])=>id!==p.id).map(([,points])=>points);
+        if(!opponents.length)continue;
+        const points=totals.get(p.id);
+        const rate=opponents.reduce((sum,other)=>sum+(points>other?1:points===other?0.5:0),0)/opponents.length;
+        const stats=categories.get(topic)||{topic,totalRate:0,seasons:0};
+        stats.totalRate+=rate;stats.seasons++;
+        categories.set(topic,stats);
+      }
+    }
+    const categoryStats=[...categories.values()].map(c=>({...c,rate:c.totalRate/c.seasons}));
+    const established=categoryStats.filter(c=>c.seasons>=2);
+    const eligible=established.length?established:categoryStats;
+    const bestRate=Math.max(...eligible.map(c=>c.rate));
+    const strongest=eligible.length?eligible.filter(c=>Math.abs(c.rate-bestRate)<1e-9).map(c=>`${c.topic} · ${(c.rate*100).toLocaleString('fi-FI',{maximumFractionDigits:1})} %${c.seasons===1?' (1 kausi)':''}`).join(', '):'–';
     const color={'--player':playerToken(p.id)};
     document.title=`F1 Ennustukset - ${p.name}`;
     const years=p.history.map(r=>r.year);const subtitle=years.length?`${Math.min(...years)}–${Math.max(...years)} · Päättyneet kaudet`:'Ei päättyneitä kausia';
     const profile=el('div',{class:'profile-hero',style:color},el('span',{class:'eyebrow'},'PELAAJAPROFIILI'),el('div',{class:'profile-heading'},el('span',{class:'player-monogram'},p.name[0]),el('div',{},el('h1',{},p.name),el('p',{},subtitle))));
-    const playerMetrics=metrics([['Voitot',p.wins],['Podiumit',p.podiums],['Pisteet',p.points],['Osuus maksimipisteistä',percent(p.overallPercent)],['Pisteet / vuosi',p.average],['Kaudet',p.count],['Paras sijoitus',p.best===null?'–':`${p.best}.`],['2. / 3. sijat',`${p.second} / ${p.third}`],['Kysymysvoitot',p.questionWins],['Kys. 2. / 3. sijat',`${p.questionSeconds} / ${p.questionThirds}`]],'profile-metrics',color);
+    const playerMetrics=metrics([['Kaudet',p.count],['Paras sijoitus',p.best===null?'–':`${p.best}.`],['Keskimääräinen sijoitus',p.count?(p.history.reduce((sum,row)=>sum+row.rank,0)/p.count).toLocaleString('fi-FI',{minimumFractionDigits:1,maximumFractionDigits:1}):'–'],['Paras kausi',bestSeason],['Voitot',p.wins],['Podiumit',p.podiums],['Pisteet',p.points],['Pisteet / vuosi',p.average],['Osuus maksimipisteistä',percent(p.overallPercent)],['Kysymysvoitot',p.questionWins],['Vahvin kategoria',strongest],['Bingot yhteensä',bingoComplete?bingoTotal:'–']],'profile-metrics',color);
+    playerMetrics.children[3].classList.add('metric--text');
+    playerMetrics.children[10].classList.add('metric--text');
     const history=section('Kausihistoria',scroll(makeTable(['Kausi','Sijoitus','Pisteet','Osuus maksimipisteistä','Vastaukset'],p.history.map(row=>[row.year,`${row.rank}.`,row.points,percent(row.percent),el('a',{href:resultLink(`year=${row.year}&player=${encodeURIComponent(p.name)}`)},'Katso vastaukset →')]),{},(_,i)=>i===0?{tag:'th',scope:'row'}:{}),'Kausihistoria'));
     const ongoing=Object.entries(model.data.participation||{}).filter(([y,names])=>names.includes(p.name)&&!years.includes(Number(y))).map(([year])=>el('p',{class:'stats-note'},`${year}: osallistuminen merkitty alkuperäisiin tilastoihin; lopputulosta ei vielä ole aineistossa.`));
     const links=el('div',{class:'stats-links'},el('a',{href:resultLink(`player=${encodeURIComponent(p.name)}`)},el('span',{},'ARKISTO'),el('strong',{},'Kaikki pelaajan vastaukset →')),el('a',{href:url('players.html')},el('span',{},'PELAAJAT'),el('strong',{},'Takaisin pelaajiin →')));
-    render('player-profile',profile,playerMetrics,history,ongoing,section('Sijoitukset vuosittain',chart(model,[p],'rank')),section('Pisteet vuosittain',chart(model,[p],'points')),section('Osuus maksimipisteistä',chart(model,[p],'percent')),links);
+    render('player-profile',profile,playerMetrics,el('p',{class:'stats-note'},'Paras kausi: suurin osuus kauden maksimipisteistä. Vahvin kategoria: keskimääräinen osuus voitetuista vastustajista kategoriassa, tasapelit puolikkaina. Jokainen kausi painaa yhtä paljon. Mukana ovat vähintään kahden kauden kategoriat, jos niitä on. Prosentti kuvaa menestystä muihin nähden, ei vastausten oikeellisuutta. Bingot yhteensä: täydet rivit kauden sääntöjen mukaan.'),history,ongoing,section('Sijoitukset vuosittain',chart(model,[p],'rank')),section('Pisteet vuosittain',chart(model,[p],'points')),section('Osuus maksimipisteistä',chart(model,[p],'percent')),links);
   }
   function photoCredit(team){
     const c=team.imageCredit;if(!c)return null;
@@ -342,7 +399,8 @@
       const model=gameModel(await app.load('results'));
       const eyebrow=document.querySelector('.stats-hero .eyebrow');
       if(eyebrow&&model.years.length)eyebrow.textContent=`${eyebrow.textContent.split(' / ')[0]} / ${model.years[0]}–${model.years.at(-1)}`;
-      if(page==='statistics')renderStatistics(model);else if(page==='results')await renderArchive(model);else if(page==='players')renderPlayers(model);else if(page==='player-profile')renderProfile(model);
+      if(page==='statistics')renderStatistics(model);else if(page==='results')await renderArchive(model);else if(page==='players')renderPlayers(model);else if(page==='player-profile')await renderProfile(model);
     }
   }catch(error){app.showError(error);}
 })();
+
