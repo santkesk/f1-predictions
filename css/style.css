@@ -43,7 +43,9 @@
   --shade-medium: #0008;
   --shade-strong: #000b;
   --success: #9de9bc;
-  --danger: #ff9ca2;
+  --danger: #ffd166;
+  --error-text: #ffd166;
+  --error-background: #302713;
   --team-mclaren: #ff8700;
   --team-ferrari: #f23a45;
   --team-mercedes: #25dbc6;
@@ -1238,10 +1240,10 @@ input[type=radio] {
 .data-error {
   padding: var(--space-md);
   margin: var(--space-md) 0;
-  border: 1px solid var(--red);
+  border: 1px solid var(--error-text);
   border-radius: var(--radius-md);
-  color: var(--text);
-  background: var(--panel);
+  color: var(--error-text);
+  background: var(--error-background);
 }
 
 .hub-item {

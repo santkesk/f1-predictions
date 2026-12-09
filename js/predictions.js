@@ -147,7 +147,7 @@ function setupPredictionHistory(config, f1) {
       content[stageConfig.id]?.()||el('p',{},'Tietoja ei ole saatavilla.'),
       stageConfig.id!=='bingo'?el('p',{class:'history-note'},'* = ei osallistunut kaikkiin kauden kilpailuihin.'):null,
       el('a',{class:'history-archive-link',href:app.url('seasonsinfo.html'),target:'_blank',rel:'noopener'},'Kaikki tilastot: Viime kaudet (uusi välilehti)'));
-    stage.querySelector('h2').after(button,panel);panels.push({stage,button,panel});
+    stage.querySelector('.section-content').after(button,panel);panels.push({stage,button,panel});
     button.addEventListener('click',()=>{expanded=!expanded;sync();});
     close.addEventListener('click',()=>{expanded=false;sync();button.focus({preventScroll:true});});
   });
